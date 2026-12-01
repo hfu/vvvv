@@ -1,4 +1,9 @@
-# Transcription index
+# Data — transcription index
+
+*New here? Start with the [home page](../README.md) for the story, or
+the [guide](../guide.md) if you are judging whether to run a workshop
+like this. This page is the raw material itself: every sheet's
+readings, sector by sector.*
 
 Every annotated sheet from the Vientiane field mapping workshop
 (19 November 2026), transcribed and — where two teams covered the same

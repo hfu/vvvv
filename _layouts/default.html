@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="{{ '/' | relative_url }}">From paper back to the map</a>
+    <nav class="site-nav">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/guide.html' | relative_url }}">Can we do this?</a>
+      <a href="{{ '/data/statistics.html' | relative_url }}">Results</a>
+      <a href="{{ '/METHODOLOGY.html' | relative_url }}">Method</a>
+      <a href="{{ '/DESIGN.html' | relative_url }}">Design</a>
+      <a href="{{ '/data/' | relative_url }}">Data</a>
+      <a href="{{ '/review.html' | relative_url }}">Review page</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap content">
+{{ content }}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Vientiane field mapping workshop, 19 November 2026 · Scans and data: this repository ·
+    Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> ·
+    Paper atlases printed with <a href="https://github.com/dwg7/zukaku">Zukaku</a></p>
+  </div>
+</footer>
+</body>
+</html>
