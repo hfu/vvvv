@@ -40,6 +40,13 @@ renders; row-level CSVs carry each annotation's position on the page
 - Team 6: [CSV](team6-B4/transcription-team6-B4.csv)
 - [Cross-check: counting conventions and building states](team6-B4/transcription-B4-team5-team6.md)
 
+## Statistics
+
+[Statistics — what this material adds to the map](statistics.md):
+118 buildings receive a `building:levels` value, out of 504 transcribed
+annotations (399 floor-count readings); the page also breaks down the
+210 review-queue items by reason.
+
 ## Upload proposals (all sectors)
 
 Per-sector proposal files — each holds the `building:levels` proposals
