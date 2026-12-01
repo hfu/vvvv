@@ -8,7 +8,8 @@ to OpenStreetMap.
   e.g. https://hfu.github.io/vvvv/src/team0.pdf
 - How the return trip works: [METHODOLOGY.md](METHODOLOGY.md)
 - Instructions for helper agents: [agent-prompts.md](agent-prompts.md)
-- Data produced so far: [data/](data/) — an inventory of the annotated
+- Data produced so far: [data/](data/) — start at the
+  [transcription index](data/index.md). An inventory of the annotated
   pages, the sector A2 reference implementation (team 0: transcription,
   georeferencing, building matches, upload proposals), the team 3
   cross-check of the same sector, and transcriptions of every remaining
