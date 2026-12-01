@@ -1,0 +1,33 @@
+id,team,sector,x_pct,y_pct,type,reading,confidence,comment
+F1,4,A3,8.7,9.3,level,3,medium,west edge building north
+F2,4,A3,15.6,11.2,level,2,high,west edge building
+F3,4,A3,10.5,15.5,name,Spa,high,English name plus Lao text in west edge building
+F4,4,A3,13.5,16.5,level,4,medium,in or beside the Spa building
+F5,4,A3,11.1,19.6,level,2,high,west edge building south
+F6,4,A3,32,19,outline,block outline,high,one large outline drawn around the whole block east of Rue de Saigon
+F7,4,A3,31.5,9.7,name,Hotel,high,top-centre building; plus Lao text
+F8,4,A3,32.1,12.2,level,3,high,top-centre building; team3 also 3
+F9,4,A3,38.7,14.3,level,unsure,low,narrow strip; written like 1 over 2
+F10,4,A3,39.3,17.1,level,3,high,building east-centre north; near team3 U6 (unsure glyph)
+F11,4,A3,25.5,16.3,level,3,medium,middle small unit; near team3 U5 boxed 3
+F12,4,A3,20.1,22.5,name,Hotel,high,west-centre building; plus Lao text and two X marks
+F13,4,A3,22.5,21.5,level,4,high,west-centre building; team3 also 4
+F14,4,A3,28.8,23.3,other,scribble,low,dense scribble in the centre small building; cf. team3 U8 star mark nearby
+F15,4,A3,36.3,24.6,note,Lao text,low,no digit; team3 reads 3 in this building
+F16,4,A3,44,24,note,Residential Building/space,high,use label written along the east side of the outlined block
+F17,4,A3,13.5,27.3,name,Guest house,high,written along the street south of the block
+F18,4,A3,15,33.7,level,5,high,building south of Rue Phnom Penh; team3 wrote 1+4 - the sum matches
+F19,4,A3,26.1,34.3,name,Commercial shop,high,plus Lao text
+F20,4,A3,13.5,42.4,name,Residential Building,high,use label in the southern complex
+F21,4,A3,13.5,44.3,level,4,medium,southern complex
+F22,4,A3,24,46.8,level,12?,low,rotated glyphs in the long narrow building; possibly 1 plus a mark; team3 reads 1 - disagreement
+F23,4,A3,30,45,name,Parking space,high,label for the strip beside the long building; plus Lao text
+F24,4,A3,12,60.8,level,3,high,building west of Nokeokoummane Road; team3 wrote 4/4/3 in it
+F25,4,A3,14.7,64.5,name,food garden,high,plus Lao text
+F26,4,A3,58,52.2,name,Museum (under construction),high,rotated; plus Lao text; team3 also Museum
+F27,4,A3,71.5,49.5,level,2,high,Museum north-east wing; team3 also 2
+F28,4,A3,27.6,83.5,level,4,high,Culture Hall; team3 also 4
+F29,4,A3,33.3,85,name,Culture Hall,high,plus Lao line; team3 also Culture Hall
+F30,4,A3,67,88,outline,plot outline,high,outline drawn around the south-east plot south of Samsenthai
+F31,4,A3,74.5,84.5,name,Pizza Hut,high,plus Lao text; team3 names the building Ice-cream Shop (cafe) - name disagreement
+F32,4,A3,67,82.8,level,1,medium,small mark inside the outlined plot

@@ -10,8 +10,10 @@ to OpenStreetMap.
 - Instructions for helper agents: [agent-prompts.md](agent-prompts.md)
 - Data produced so far: [data/](data/) — an inventory of the annotated
   pages, the sector A2 reference implementation (team 0: transcription,
-  georeferencing, building matches, upload proposals), and the team 3
-  cross-check of the same sector.
+  georeferencing, building matches, upload proposals), the team 3
+  cross-check of the same sector, and transcriptions of every remaining
+  annotated sheet: the A3, B2 and B4 pairs with their cross-checks, and
+  the single-witness sectors A1, A4, B1 and B3.
 
 The paper atlases were printed with
 [Zukaku](https://github.com/dwg7/zukaku). Uploads to OpenStreetMap are

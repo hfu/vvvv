@@ -1,0 +1,39 @@
+id,team,sector,x_pct,y_pct,type,reading,confidence,comment
+H1,2,B2,12.3,23,level,5,high,written 5. with a dot; building at west end of the subdivided row
+H2,2,B2,19,23.5,level,2,high,hand-drawn subdivision of the row part 1 of 7
+H3,2,B2,22.2,25,level,3,high,subdivision part 2 of 7
+H4,2,B2,24.8,26.5,level,2,high,subdivision part 3 of 7
+H5,2,B2,27.3,27.8,level,2,high,subdivision part 4 of 7
+H6,2,B2,29.7,28.7,level,2,high,subdivision part 5 of 7
+H7,2,B2,29.7,30.5,level,4,medium,subdivision part 6 of 7; small 4 below H6
+H8,2,B2,32.3,29.5,level,2,high,subdivision part 7 of 7
+H9,2,B2,41,31.5,level,4,high,shophouse row part 1 of 5; team0 also 4
+H10,2,B2,45.7,33.5,level,2,high,row part 2 of 5; team0 also 2
+H11,2,B2,51,35.5,level,3,high,row part 3 of 5; team0 also 3
+H12,2,B2,54.7,37,level,3,high,row part 4 of 5; team0 also 3
+H13,2,B2,58.5,38.5,level,4,high,row part 5 of 5; team0 also 4
+H14,2,B2,74.8,8.7,level,2,high,column of narrow buildings fronting the north-south street 1 of 11 (top)
+H15,2,B2,73.9,11,level,2,high,column 2 of 11
+H16,2,B2,72.7,14.3,level,2,high,column 3 of 11
+H17,2,B2,71.2,15.9,level,4,high,column 4 of 11; rotated digit
+H18,2,B2,70.3,19.2,level,1,high,column 5 of 11
+H19,2,B2,68.5,20,level,3,high,column 6 of 11
+H20,2,B2,67,22.5,level,4,high,column 7 of 11
+H21,2,B2,65.5,24.8,level,2,high,column 8 of 11
+H22,2,B2,64.9,26.8,level,3,high,column 9 of 11
+H23,2,B2,63.1,29.9,level,2,high,column 10 of 11
+H24,2,B2,61.9,31.6,level,4,high,column 11 of 11
+H25,2,B2,79.9,31.2,level,2,high,small building east of Nokeokoummane Road; team0 also 2
+H26,2,B2,88,14.9,name,Culture Hall,medium,off-sheet landmark label with Lao text; the building itself is on sector A3
+H27,2,B2,24.5,41.5,name,Mixay Temple,high,Lao name plus English; team0 wrote only Temple
+H28,2,B2,22.5,44.4,level,1,high,temple main hall
+H29,2,B2,69.1,43.9,level,3,high,grouped polygons outlined as one building; team0 also 3
+H30,2,B2,76.9,45.1,level,3,high,west part of the big building east of H29
+H31,2,B2,88.9,43.9,note,Under Construction / Not Sure,high,plus Lao text; east part of the same big building; team0 left it blank
+H32,2,B2,62.5,52,level,1,medium,row of narrow units south of Rue Setthathirath 1 of 7; small tick-shaped glyphs
+H33,2,B2,67.5,53.5,level,1,medium,row 2 of 7
+H34,2,B2,70.5,54.5,level,1,medium,row 3 of 7
+H35,2,B2,72,56,level,1,medium,row 4 of 7
+H36,2,B2,75,57.5,level,1,medium,row 5 of 7
+H37,2,B2,77.5,58.5,level,1,medium,row 6 of 7
+H38,2,B2,79.5,59.5,level,1,medium,row 7 of 7

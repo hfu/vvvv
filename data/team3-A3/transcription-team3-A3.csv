@@ -1,0 +1,24 @@
+id,team,sector,x_pct,y_pct,type,reading,confidence,comment
+U1,3,A3,18,13,level,2,high,west edge building north
+U2,3,A3,15.3,16.5,level,3,medium,west edge building; Lao-style glyph
+U3,3,A3,11.7,20.2,level,1,medium,west edge building
+U4,3,A3,31.5,11.2,level,3,high,big building at top centre; team4 also 3 and labels it Hotel
+U5,3,A3,28.8,15.5,outline,3,medium,hand-drawn rectangle (feature not printed?) with a 3 inside
+U6,3,A3,42.9,17.1,level,unsure,low,glyph between 2 and 5 in shape; team4 reads 3 nearby
+U7,3,A3,23.1,21.7,level,4,high,building west-centre; team4 also 4 and labels it Hotel
+U8,3,A3,29.4,25.8,other,star mark,medium,asterisk-like mark in a building; not a digit
+U9,3,A3,36.6,27.3,level,3,high,building east-centre; team4 wrote Lao text only here
+U10,3,A3,14.1,33.7,note,1+4,medium,rotated composite count; team4 reads plain 5 for the same building - the sum interpretation is confirmed
+U11,3,A3,22.5,34.9,level,1,medium,building south of Rue Phnom Penh
+U12,3,A3,18,38.4,other,crossed-out text,low,heavily scribbled-out writing; unread
+U13,3,A3,29.4,35.7,outline,7?,low,hand-drawn rectangle with a 7-like glyph inside
+U14,3,A3,28.5,45.6,level,1,medium,long narrow building; angle-shaped 1; team4 appears to write 12 (rotated) - disagreement
+U15,3,A3,9.3,60.1,level,4,high,building west of Nokeokoummane Road 1 of 3 glyphs; team4 labels the building food garden and writes one 3
+U16,3,A3,14.1,61.1,level,4,high,same building 2 of 3 glyphs
+U17,3,A3,14.7,63,level,3,medium,same building 3 of 3 glyphs
+U18,3,A3,59.5,54.9,level,2,high,Museum building; team4 also 2
+U19,3,A3,73.9,59.1,name,Museum,high,English name plus a Lao name line; team4 adds (under construction)
+U20,3,A3,18.3,89.1,level,4,high,Culture Hall; team4 also 4
+U21,3,A3,37.5,86.8,name,Culture Hall,high,English name plus Lao lines; team4 also Culture Hall
+U22,3,A3,82.3,84.9,level,1,high,south-east building; team4 outlines the plot and names it Pizza Hut - name disagreement
+U23,3,A3,84.1,90.7,name,Ice-cream Shop (cafe),high,English name note by the south-east building; see U22

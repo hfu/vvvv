@@ -1,0 +1,21 @@
+id,team,sector,x_pct,y_pct,type,reading,confidence,comment
+G1,0,B2,41,14.5,level,2,high,building at top centre
+G2,0,B2,55.5,13.5,name,W Hotel,high,name in the hotel building
+G3,0,B2,56,17.5,level,4,high,W Hotel building
+G4,0,B2,32.5,19.5,level,3,high,column of buildings west centre 1 of 4
+G5,0,B2,36,23.5,level,3,high,column 2 of 4
+G6,0,B2,34.5,27.5,level,2,high,column 3 of 4; bracketed together with G7
+G7,0,B2,34,30.5,level,2,high,column 4 of 4; bracketed together with G6
+G8,0,B2,51,26,level,2,high,building mid-right
+G9,0,B2,60,25.5,level,4,high,building east of the column 1 of 3; team2 surveyed this column fully (11 units)
+G10,0,B2,58.5,29,level,2,high,2 of 3
+G11,0,B2,57.5,33.5,level,4,high,3 of 3
+G12,0,B2,40.5,33,level,4,high,shophouse row part 1 of 5 (drawn divider); team2 also 4
+G13,0,B2,46,35,level,2,high,row part 2 of 5; team2 also 2
+G14,0,B2,51,37.5,level,3,high,row part 3 of 5; team2 also 3
+G15,0,B2,54.5,39,level,3,high,row part 4 of 5; team2 also 3
+G16,0,B2,58,41,level,4,high,row part 5 of 5; team2 also 4
+G17,0,B2,79.9,32,level,2,high,small building east of Nokeokoummane Road; team2 also 2
+G18,0,B2,70.9,42.6,level,3,high,several printed polygons outlined as one building; team2 also outlines it and reads 3
+G19,0,B2,61,44.4,other,check mark,medium,tick on Rue Setthathirath
+G20,0,B2,33.9,41.4,name,Temple,high,label for the temple complex; team2 names it Mixay Temple and gives the hall 1

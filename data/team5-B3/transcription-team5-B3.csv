@@ -1,0 +1,65 @@
+id,team,sector,x_pct,y_pct,type,reading,confidence,comment
+P1,5,B3,24.9,12.2,level,1,high,big building in the north-west
+P2,5,B3,19.3,16.3,note,Lao text (unread),low,faint Lao line in the same building
+P3,5,B3,48.9,16.9,level,1,high,building north-centre
+P4,5,B3,59.1,21.3,level,3,high,building east
+P5,5,B3,42.3,25.4,level,unsure,low,loop glyph (same form as P36 and P44); in a building that also carries a clear 1 (P6)
+P6,5,B3,39.9,27.9,level,1,high,same building as P5
+P7,5,B3,16.8,33.7,name,Hou (1),medium,1 Hou written in the building; House or guest house?
+P8,5,B3,9.3,33.7,name,Hou (1),low,second Hou building at the west edge; heavy scribbles
+P9,5,B3,79.3,10.9,level,unsure,low,curl glyph in the top building
+P10,5,B3,66.1,17.1,level,unsure,low,bold curl glyph in a small building
+P11,5,B3,68.5,34.3,level,2,high,big building south-centre
+P12,5,B3,79.1,37.6,level,2,medium,narrow strip east of P11
+P13,5,B3,82.9,39,level,2,high,narrow strip
+P14,5,B3,17.7,38.4,level,2,high,subdivided complex top strip
+P15,5,B3,19.5,39.4,name,Hou,medium,label in the complex top strip
+P16,5,B3,24.9,40.2,name,Govt. office,high,plus Lao; complex east strip
+P17,5,B3,16.2,41.4,level,3,high,complex part
+P18,5,B3,15.9,43.8,other,x mark,medium,complex part
+P19,5,B3,14.7,46.1,level,unsure,low,dark blob glyph; complex part
+P20,5,B3,13.2,48.3,level,1,high,complex part
+P21,5,B3,20.1,47.3,level,3,high,complex part
+P22,5,B3,11.1,51.7,level,unsure,low,loop glyph; complex part
+P23,5,B3,9.9,54.2,level,4,medium,crossed glyph; complex part
+P24,5,B3,22.5,59.6,other,x mark,medium,complex south part
+P25,5,B3,27.9,58.2,other,x mark,medium,complex south part
+P26,5,B3,30.9,60.6,other,x mark,medium,complex south part
+P27,5,B3,24.9,48.8,name,3 HOU,medium,annex strip east of the complex; a 3 with a HOU label
+P28,5,B3,22.5,53.2,level,2,high,annex strip
+P29,5,B3,21.3,55.7,level,3,high,annex strip
+P30,5,B3,24,65.5,level,2,medium,tiny building south of Rue Setthathirath; an x beside it
+P31,5,B3,29.1,68,level,1,high,small building cluster south
+P32,5,B3,30.9,69.9,name,ATM,high,two ATM labels (second at 33.9/71.4)
+P33,5,B3,32.7,68.9,level,2,high,the ATM building
+P34,5,B3,35.1,66,name,Shop.,high,label for the outlined building group
+P35,5,B3,17.4,71.9,name,Hotel,high,plus Lao; the big south-west building
+P36,5,B3,20.7,76.2,level,unsure,low,8-form loop glyph in the Hotel (same form as P5 and P44); FLAGGED - if it is an 8 it needs verification like the A2 exceptions
+P37,5,B3,18.3,81.2,level,4,medium,crossed glyph in the Hotel south part
+P38,5,B3,88.9,44.3,level,1,high,east-edge building
+P39,5,B3,90.7,48.8,level,4,medium,east-edge building
+P40,5,B3,81.1,52.7,level,unsure,low,loop glyph in a small building mid-east
+P41,5,B3,82.9,59.1,other,x mark,medium,tall narrow building
+P42,5,B3,67.9,60.1,level,4,medium,building south-centre
+P43,5,B3,75.7,63,level,1,high,same cluster
+P44,5,B3,79.6,68,level,unsure,low,8-form loop glyph in the big east building (same form as P5 and P36); plus circled Lao text; FLAGGED
+P45,5,B3,60.7,67,name,Shop.,high,plus Lao; hand-outlined building south-centre
+P46,5,B3,59.5,72.4,level,3,high,outlined shop building part
+P47,5,B3,66.1,74.3,level,3,high,inner building; an x at 67.3/71.9
+P48,5,B3,36.9,74.6,level,2,high,shophouse row south of Setthathirath 1
+P49,5,B3,39.9,76.2,level,2,high,row 2
+P50,5,B3,46.5,75.2,name,Cafe,high,row label 1
+P51,5,B3,47.1,79.9,level,2,high,the cafe building below its divider
+P52,5,B3,55.5,78.3,name,Cafe,high,row label 2
+P53,5,B3,53.1,82,level,2,high,second cafe building; plus Lao
+P54,5,B3,38.1,84.5,level,2,medium,middle tier curl
+P55,5,B3,39.9,86.2,level,4,medium,middle tier
+P56,5,B3,34.5,87.4,level,3,high,middle tier
+P57,5,B3,36.3,89,level,4,medium,middle tier
+P58,5,B3,33.3,90.7,level,4,medium,middle tier
+P59,5,B3,53.1,89.9,level,3,high,bottom row
+P60,5,B3,56.1,88.2,level,3,high,bottom row
+P61,5,B3,71.8,76.7,level,1,high,small cafe building south
+P62,5,B3,76.9,77.7,name,Cafe.,high,same building
+P63,5,B3,62.5,84.9,name,Services.,medium,building south-east centre
+P64,5,B3,60.7,83.5,level,2,high,the Services building; plus Lao
