@@ -1,0 +1,716 @@
+[
+ {
+  "id": "1",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "12",
+  "y_pct": "15",
+  "type": "level",
+  "reading": "5",
+  "confidence": "high",
+  "comment": "curly 5 (Arabic or Lao - same value)",
+  "lat": 17.967907,
+  "lon": 102.605018,
+  "ways": []
+ },
+ {
+  "id": "2",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "17",
+  "y_pct": "18",
+  "type": "level",
+  "reading": "4",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.96784,
+  "lon": 102.605099,
+  "ways": []
+ },
+ {
+  "id": "3",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "35",
+  "y_pct": "12",
+  "type": "level",
+  "reading": "2",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.96795,
+  "lon": 102.605399,
+  "ways": []
+ },
+ {
+  "id": "4",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "28",
+  "y_pct": "16",
+  "type": "name",
+  "reading": "RUBY",
+  "confidence": "high",
+  "comment": "shop name; level is id 5",
+  "lat": 17.967872,
+  "lon": 102.605281,
+  "ways": [
+   "922891465"
+  ]
+ },
+ {
+  "id": "5",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "27",
+  "y_pct": "19",
+  "type": "level",
+  "reading": "8-like glyph",
+  "confidence": "low",
+  "comment": "EXCEPTION: two-loop glyph reads as 8; implausible under 7-floor cap; recurs at ids 31 39 41",
+  "lat": 17.967811,
+  "lon": 102.605263,
+  "ways": []
+ },
+ {
+  "id": "6",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "36",
+  "y_pct": "26",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "Lao-style glyph",
+  "lat": 17.967657,
+  "lon": 102.605408,
+  "ways": []
+ },
+ {
+  "id": "7",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "43",
+  "y_pct": "27",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.96763,
+  "lon": 102.605523,
+  "ways": []
+ },
+ {
+  "id": "8",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "51",
+  "y_pct": "29",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.967582,
+  "lon": 102.605654,
+  "ways": [
+   "906928885"
+  ]
+ },
+ {
+  "id": "9",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "56",
+  "y_pct": "31",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.967536,
+  "lon": 102.605736,
+  "ways": [
+   "906928886"
+  ]
+ },
+ {
+  "id": "10",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "9",
+  "y_pct": "28",
+  "type": "level",
+  "reading": "4",
+  "confidence": "high",
+  "comment": "building cut by sheet edge",
+  "lat": 17.967638,
+  "lon": 102.604962,
+  "ways": [
+   "876617463"
+  ]
+ },
+ {
+  "id": "11",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "11",
+  "y_pct": "30",
+  "type": "level",
+  "reading": "5",
+  "confidence": "high",
+  "comment": "curly 5",
+  "lat": 17.967594,
+  "lon": 102.604993,
+  "ways": [
+   "876617462"
+  ]
+ },
+ {
+  "id": "12",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "14",
+  "y_pct": "33",
+  "type": "level",
+  "reading": "2",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.967529,
+  "lon": 102.605041,
+  "ways": [
+   "876617466"
+  ]
+ },
+ {
+  "id": "13",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "17",
+  "y_pct": "33",
+  "type": "level",
+  "reading": "2",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.967527,
+  "lon": 102.605091,
+  "ways": [
+   "876617454"
+  ]
+ },
+ {
+  "id": "14",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "27",
+  "y_pct": "36",
+  "type": "level",
+  "reading": "2",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.967456,
+  "lon": 102.605254,
+  "ways": [
+   "876617453"
+  ]
+ },
+ {
+  "id": "15",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "24",
+  "y_pct": "41",
+  "type": "level",
+  "reading": "2",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.967354,
+  "lon": 102.605202,
+  "ways": [
+   "876617452"
+  ]
+ },
+ {
+  "id": "16",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "22",
+  "y_pct": "47",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "Lao-style glyph",
+  "lat": 17.967231,
+  "lon": 102.605166,
+  "ways": [
+   "876617451"
+  ]
+ },
+ {
+  "id": "17",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "35",
+  "y_pct": "47",
+  "type": "name",
+  "reading": "MIMI",
+  "confidence": "high",
+  "comment": "shop name; level is id 18",
+  "lat": 17.96722,
+  "lon": 102.60538,
+  "ways": [
+   "876617459"
+  ]
+ },
+ {
+  "id": "18",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "37",
+  "y_pct": "50",
+  "type": "level",
+  "reading": "1",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.967156,
+  "lon": 102.605412,
+  "ways": [
+   "876617459"
+  ]
+ },
+ {
+  "id": "19",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "26",
+  "y_pct": "54",
+  "type": "arrow",
+  "reading": "-",
+  "confidence": "high",
+  "comment": "hand-drawn arrow along street pointing E/SE; not a level",
+  "lat": 17.967081,
+  "lon": 102.605228,
+  "ways": []
+ },
+ {
+  "id": "20",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "68",
+  "y_pct": "32",
+  "type": "name",
+  "reading": "Adidas",
+  "confidence": "high",
+  "comment": "shop name; level is id 21",
+  "lat": 17.967505,
+  "lon": 102.605933,
+  "ways": [
+   "906928880"
+  ]
+ },
+ {
+  "id": "21",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "66",
+  "y_pct": "36",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "Lao-style glyph",
+  "lat": 17.967424,
+  "lon": 102.605898,
+  "ways": []
+ },
+ {
+  "id": "22",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "49",
+  "y_pct": "55",
+  "type": "level",
+  "reading": "2",
+  "confidence": "high",
+  "comment": "rowhouse row 1 of 9 W to E",
+  "lat": 17.967041,
+  "lon": 102.605607,
+  "ways": [
+   "816933125"
+  ]
+ },
+ {
+  "id": "23",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "53",
+  "y_pct": "56",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "rowhouse row 2 of 9",
+  "lat": 17.967017,
+  "lon": 102.605673,
+  "ways": [
+   "816933124"
+  ]
+ },
+ {
+  "id": "24",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "55",
+  "y_pct": "56",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "rowhouse row 3 of 9",
+  "lat": 17.967016,
+  "lon": 102.605706,
+  "ways": [
+   "816933124"
+  ]
+ },
+ {
+  "id": "25",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "57",
+  "y_pct": "57",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "rowhouse row 4 of 9",
+  "lat": 17.966993,
+  "lon": 102.605738,
+  "ways": [
+   "816933122"
+  ]
+ },
+ {
+  "id": "26",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "59",
+  "y_pct": "57",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "rowhouse row 5 of 9",
+  "lat": 17.966991,
+  "lon": 102.605771,
+  "ways": [
+   "816933122"
+  ]
+ },
+ {
+  "id": "27",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "62",
+  "y_pct": "58",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "rowhouse row 6 of 9",
+  "lat": 17.966968,
+  "lon": 102.60582,
+  "ways": [
+   "816933121"
+  ]
+ },
+ {
+  "id": "28",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "65",
+  "y_pct": "59",
+  "type": "level",
+  "reading": "4",
+  "confidence": "high",
+  "comment": "rowhouse row 7 of 9",
+  "lat": 17.966945,
+  "lon": 102.605869,
+  "ways": [
+   "816933120"
+  ]
+ },
+ {
+  "id": "29",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "69",
+  "y_pct": "60",
+  "type": "level",
+  "reading": "3",
+  "confidence": "medium",
+  "comment": "small glyph; alternative reading is ?",
+  "lat": 17.96692,
+  "lon": 102.605935,
+  "ways": [
+   "816933119"
+  ]
+ },
+ {
+  "id": "30",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "72",
+  "y_pct": "61",
+  "type": "level",
+  "reading": "2",
+  "confidence": "high",
+  "comment": "rowhouse row 9 of 9",
+  "lat": 17.966897,
+  "lon": 102.605984,
+  "ways": [
+   "816933116"
+  ]
+ },
+ {
+  "id": "31",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "72",
+  "y_pct": "54",
+  "type": "level",
+  "reading": "8-like glyph",
+  "confidence": "low",
+  "comment": "EXCEPTION: same two-loop glyph family as id 5",
+  "lat": 17.967043,
+  "lon": 102.605987,
+  "ways": [
+   "816933126"
+  ]
+ },
+ {
+  "id": "32",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "82",
+  "y_pct": "58",
+  "type": "name",
+  "reading": "MANGO",
+  "confidence": "high",
+  "comment": "shop name; levels are ids 33-35",
+  "lat": 17.966951,
+  "lon": 102.60615,
+  "ways": [
+   "808014764"
+  ]
+ },
+ {
+  "id": "33",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "78",
+  "y_pct": "63",
+  "type": "level",
+  "reading": "4",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.96685,
+  "lon": 102.606082,
+  "ways": []
+ },
+ {
+  "id": "34",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "85",
+  "y_pct": "65",
+  "type": "level",
+  "reading": "4",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.966803,
+  "lon": 102.606196,
+  "ways": []
+ },
+ {
+  "id": "35",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "89",
+  "y_pct": "66",
+  "type": "level",
+  "reading": "4",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.966779,
+  "lon": 102.606262,
+  "ways": []
+ },
+ {
+  "id": "36",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "45",
+  "y_pct": "65",
+  "type": "level",
+  "reading": "3",
+  "confidence": "high",
+  "comment": "Lao-style glyph",
+  "lat": 17.966836,
+  "lon": 102.605536,
+  "ways": [
+   "816933117"
+  ]
+ },
+ {
+  "id": "37",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "53",
+  "y_pct": "67",
+  "type": "level",
+  "reading": "6",
+  "confidence": "medium",
+  "comment": "tall loopy 6 (or Lao - same value)",
+  "lat": 17.966788,
+  "lon": 102.605667,
+  "ways": [
+   "816933104"
+  ]
+ },
+ {
+  "id": "38",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "59",
+  "y_pct": "69",
+  "type": "level",
+  "reading": "4",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.966741,
+  "lon": 102.605765,
+  "ways": [
+   "816933103"
+  ]
+ },
+ {
+  "id": "39",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "57",
+  "y_pct": "72",
+  "type": "level",
+  "reading": "8-like glyph",
+  "confidence": "low",
+  "comment": "EXCEPTION: theta-shaped variant of the same glyph",
+  "lat": 17.96668,
+  "lon": 102.60573,
+  "ways": [
+   "816933105"
+  ]
+ },
+ {
+  "id": "40",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "53",
+  "y_pct": "77",
+  "type": "level",
+  "reading": "1",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.966579,
+  "lon": 102.605662,
+  "ways": [
+   "816933106"
+  ]
+ },
+ {
+  "id": "41",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "50",
+  "y_pct": "80",
+  "type": "level",
+  "reading": "8-like glyph",
+  "confidence": "low",
+  "comment": "EXCEPTION: clearest figure-8 form of the glyph",
+  "lat": 17.966519,
+  "lon": 102.605611,
+  "ways": [
+   "816933107"
+  ]
+ },
+ {
+  "id": "42",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "74",
+  "y_pct": "74",
+  "type": "level",
+  "reading": "5",
+  "confidence": "high",
+  "comment": "curly 5",
+  "lat": 17.966624,
+  "lon": 102.60601,
+  "ways": [
+   "808014766"
+  ]
+ },
+ {
+  "id": "43",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "85",
+  "y_pct": "79",
+  "type": "level",
+  "reading": "2",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.966511,
+  "lon": 102.606189,
+  "ways": [
+   "808014765"
+  ]
+ },
+ {
+  "id": "44",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "81",
+  "y_pct": "86",
+  "type": "level",
+  "reading": "4",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.966368,
+  "lon": 102.606119,
+  "ways": [
+   "808014769"
+  ]
+ },
+ {
+  "id": "45",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "80",
+  "y_pct": "90",
+  "type": "level",
+  "reading": "4",
+  "confidence": "high",
+  "comment": "",
+  "lat": 17.966286,
+  "lon": 102.6061,
+  "ways": [
+   "808014768"
+  ]
+ },
+ {
+  "id": "46",
+  "team": "0",
+  "sector": "A2",
+  "x_pct": "96",
+  "y_pct": "3",
+  "type": "other",
+  "reading": "cursive mark",
+  "confidence": "medium",
+  "comment": "probably the 0 of Team 0 in the header; not survey data",
+  "lat": 17.968087,
+  "lon": 102.606411,
+  "ways": [
+   "718048246"
+  ]
+ }
+]

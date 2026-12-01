@@ -1,0 +1,374 @@
+{
+ "proposals": [
+  {
+   "way": 808014765,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "43"
+   ],
+   "lat": 17.966511,
+   "lon": 102.606189,
+   "current": null
+  },
+  {
+   "way": 808014766,
+   "value": "5",
+   "conf": "high",
+   "evidence": [
+    "42"
+   ],
+   "lat": 17.966624,
+   "lon": 102.60601,
+   "current": null
+  },
+  {
+   "way": 808014768,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "45"
+   ],
+   "lat": 17.966286,
+   "lon": 102.6061,
+   "current": null
+  },
+  {
+   "way": 808014769,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "44"
+   ],
+   "lat": 17.966368,
+   "lon": 102.606119,
+   "current": null
+  },
+  {
+   "way": 816933103,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "38"
+   ],
+   "lat": 17.966741,
+   "lon": 102.605765,
+   "current": null
+  },
+  {
+   "way": 816933104,
+   "value": "6",
+   "conf": "medium",
+   "evidence": [
+    "37"
+   ],
+   "lat": 17.966788,
+   "lon": 102.605667,
+   "current": null
+  },
+  {
+   "way": 816933106,
+   "value": "1",
+   "conf": "high",
+   "evidence": [
+    "40"
+   ],
+   "lat": 17.966579,
+   "lon": 102.605662,
+   "current": null
+  },
+  {
+   "way": 816933116,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "30"
+   ],
+   "lat": 17.966897,
+   "lon": 102.605984,
+   "current": null
+  },
+  {
+   "way": 816933117,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "36"
+   ],
+   "lat": 17.966836,
+   "lon": 102.605536,
+   "current": null
+  },
+  {
+   "way": 816933119,
+   "value": "3",
+   "conf": "medium",
+   "evidence": [
+    "29"
+   ],
+   "lat": 17.96692,
+   "lon": 102.605935,
+   "current": null
+  },
+  {
+   "way": 816933120,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "28"
+   ],
+   "lat": 17.966945,
+   "lon": 102.605869,
+   "current": null
+  },
+  {
+   "way": 816933121,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "27"
+   ],
+   "lat": 17.966968,
+   "lon": 102.60582,
+   "current": null
+  },
+  {
+   "way": 816933122,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "25",
+    "26"
+   ],
+   "lat": 17.966993,
+   "lon": 102.605738,
+   "current": null
+  },
+  {
+   "way": 816933124,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "23",
+    "24"
+   ],
+   "lat": 17.967017,
+   "lon": 102.605673,
+   "current": null
+  },
+  {
+   "way": 816933125,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "22"
+   ],
+   "lat": 17.967041,
+   "lon": 102.605607,
+   "current": null
+  },
+  {
+   "way": 876617451,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "16"
+   ],
+   "lat": 17.967231,
+   "lon": 102.605166,
+   "current": null
+  },
+  {
+   "way": 876617452,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "15"
+   ],
+   "lat": 17.967354,
+   "lon": 102.605202,
+   "current": null
+  },
+  {
+   "way": 876617453,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "14"
+   ],
+   "lat": 17.967456,
+   "lon": 102.605254,
+   "current": null
+  },
+  {
+   "way": 876617454,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "13"
+   ],
+   "lat": 17.967527,
+   "lon": 102.605091,
+   "current": null
+  },
+  {
+   "way": 876617459,
+   "value": "1",
+   "conf": "high",
+   "evidence": [
+    "18"
+   ],
+   "lat": 17.967156,
+   "lon": 102.605412,
+   "current": null
+  },
+  {
+   "way": 876617462,
+   "value": "5",
+   "conf": "high",
+   "evidence": [
+    "11"
+   ],
+   "lat": 17.967594,
+   "lon": 102.604993,
+   "current": null
+  },
+  {
+   "way": 876617463,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "10"
+   ],
+   "lat": 17.967638,
+   "lon": 102.604962,
+   "current": null
+  },
+  {
+   "way": 876617466,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "12"
+   ],
+   "lat": 17.967529,
+   "lon": 102.605041,
+   "current": null
+  },
+  {
+   "way": 906928885,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "8"
+   ],
+   "lat": 17.967582,
+   "lon": 102.605654,
+   "current": null
+  },
+  {
+   "way": 906928886,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "9"
+   ],
+   "lat": 17.967536,
+   "lon": 102.605736,
+   "current": null
+  }
+ ],
+ "queue": [
+  {
+   "id": "1",
+   "reading": "5",
+   "lat": 17.967907,
+   "lon": 102.605018,
+   "reason": "no building polygon at this position"
+  },
+  {
+   "id": "2",
+   "reading": "4",
+   "lat": 17.96784,
+   "lon": 102.605099,
+   "reason": "no building polygon at this position"
+  },
+  {
+   "id": "3",
+   "reading": "2",
+   "lat": 17.96795,
+   "lon": 102.605399,
+   "reason": "no building polygon at this position"
+  },
+  {
+   "id": "5",
+   "reading": "8-like glyph",
+   "lat": 17.967811,
+   "lon": 102.605263,
+   "reason": "no building polygon at this position"
+  },
+  {
+   "id": "6",
+   "reading": "3",
+   "lat": 17.967657,
+   "lon": 102.605408,
+   "reason": "no building polygon at this position"
+  },
+  {
+   "id": "7",
+   "reading": "3",
+   "lat": 17.96763,
+   "lon": 102.605523,
+   "reason": "no building polygon at this position"
+  },
+  {
+   "id": "21",
+   "reading": "3",
+   "lat": 17.967424,
+   "lon": 102.605898,
+   "reason": "no building polygon at this position"
+  },
+  {
+   "id": "33",
+   "reading": "4",
+   "lat": 17.96685,
+   "lon": 102.606082,
+   "reason": "no building polygon at this position"
+  },
+  {
+   "id": "34",
+   "reading": "4",
+   "lat": 17.966803,
+   "lon": 102.606196,
+   "reason": "no building polygon at this position"
+  },
+  {
+   "id": "35",
+   "reading": "4",
+   "lat": 17.966779,
+   "lon": 102.606262,
+   "reason": "no building polygon at this position"
+  },
+  {
+   "id": "31",
+   "reading": "8-like glyph",
+   "lat": 17.967043,
+   "lon": 102.605987,
+   "reason": "exception glyph (8-like); held for cross-check with team3"
+  },
+  {
+   "id": "39",
+   "reading": "8-like glyph",
+   "lat": 17.96668,
+   "lon": 102.60573,
+   "reason": "exception glyph (8-like); held for cross-check with team3"
+  },
+  {
+   "id": "41",
+   "reading": "8-like glyph",
+   "lat": 17.966519,
+   "lon": 102.605611,
+   "reason": "exception glyph (8-like); held for cross-check with team3"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+id,team,sector,x_pct,y_pct,type,reading,confidence,comment
+T1,3,A2,33,10,level,2,high,small building at top edge east of Rue Tourane; team0 #3 also 2
+T2,3,A2,27,19,note,6+1,medium,rotated text along the RUBY building; possibly floors written as a sum; team0 wrote name RUBY plus an 8-like glyph here
+T3,3,A2,43,15,level,2,high,hand-drawn subdivision of one printed polygon - part 1 of 5
+T4,3,A2,46.5,16.5,level,2,high,subdivision part 2 of 5
+T5,3,A2,49,17.5,level,2,high,subdivision part 3 of 5
+T6,3,A2,51.5,18,level,2,high,subdivision part 4 of 5
+T7,3,A2,56,18.5,level,3,high,subdivision part 5 of 5
+T8,3,A2,62,10,level,3,medium,top edge building east of Chemin Haiphong
+T9,3,A2,66.5,11,level,2,medium,top edge building; looped curl glyph
+T10,3,A2,71,12.5,level,2,medium,top edge building
+T11,3,A2,86,10,level,2,medium,north-east top building
+T12,3,A2,84,14.5,level,3,medium,north-east top building
+T13,3,A2,34.5,25,level,3,high,Samsenthai north frontage row 1 of 4; team0 #6 also 3
+T14,3,A2,42,27,level,3,high,frontage row 2 of 4; team0 #7 also 3
+T15,3,A2,49,29,level,3,high,frontage row 3 of 4; team0 #8 also 3
+T16,3,A2,52.5,30.5,level,3,high,frontage row 4 of 4; team0 #9 also 3
+T17,3,A2,8,28,other,unsure,low,overwritten scribbled glyph at west edge; team0 #10 read 4
+T18,3,A2,12.5,30,level,2,high,west edge row; team0 #11 read 5 - disagreement
+T19,3,A2,16,32,level,2,high,west edge row; team0 #12/#13 read 2/2
+T20,3,A2,12,36.5,level,2,high,west edge row
+T21,3,A2,9,44,note,unsure,low,hand-drawn box with two stacked Lao glyphs; unread
+T22,3,A2,28,36.6,level,2,high,MIMI block west row top; team0 #14 also 2
+T23,3,A2,22.5,41.9,level,3,medium,MIMI block west row middle; team0 #15 read 2 - disagreement (values look swapped with T24)
+T24,3,A2,20.7,46.8,level,2,high,MIMI block west row bottom; team0 #16 read 3 - disagreement (see T23)
+T25,3,A2,35.1,40.4,level,3,high,narrow unit on east side of MIMI block 1 of 4; team0 did not annotate
+T26,3,A2,39,41.9,level,3,high,narrow unit 2 of 4
+T27,3,A2,41.1,42.6,level,3,high,narrow unit 3 of 4
+T28,3,A2,45.3,43.4,level,3,high,narrow unit 4 of 4
+T29,3,A2,76,17.5,note,Vacant Space,high,English note along the street by the empty plot
+T30,3,A2,72.7,21.5,outline,unsure,medium,hand-drawn rectangle with Lao text inside - a feature not on the printed map
+T31,3,A2,65.5,33.7,level,4,high,Adidas building hand-drawn subdivision part 1 of 5; team0 read the whole building as 3 - disagreement
+T32,3,A2,70,36.5,level,4,medium,Adidas subdivision part 2 of 5
+T33,3,A2,75,36,level,4,high,Adidas subdivision part 3 of 5
+T34,3,A2,77.8,37,level,4,high,Adidas subdivision part 4 of 5
+T35,3,A2,81.7,39.5,level,4,high,Adidas subdivision part 5 of 5
+T36,3,A2,62,38,note,unsure,high,word unsure plus Lao text along Samsenthai by the Adidas building
+T37,3,A2,82.3,23.3,level,1,high,building north of Samsenthai east side
+T38,3,A2,89.8,31,level,2,high,building north of Samsenthai east side
+T39,3,A2,54.7,43.8,level,3,high,rowhouse block upper unit; team0 annotated the lower row instead
+T40,3,A2,52.9,47.3,name,STB,medium,rotated letters in rowhouse block; possibly a shop sign
+T41,3,A2,60.1,45.8,level,3,high,rowhouse block upper unit
+T42,3,A2,64.3,48.3,level,4,medium,rowhouse block upper unit; scribbled 4
+T43,3,A2,67.9,50.7,level,4,high,rowhouse block upper unit
+T44,3,A2,73.3,52.7,level,8-like glyph,low,EXCEPTION: horizontal infinity-shaped glyph in the Rue de Saigon frontage building; team0 #31 wrote an 8-like glyph in the SAME building
+T45,3,A2,85.3,53.7,level,4,high,MANGO building north unit; team0 annotated south units as 4
+T46,3,A2,90.7,55.7,level,4,high,MANGO building north unit
+T47,3,A2,91.9,62,level,6,medium,MANGO south-east unit; written 9-shaped (rotated digit)
+T48,3,A2,21.6,53.7,note,Under Construction,high,rotated English note on the street south of the MIMI block
+T49,3,A2,24.3,56.7,note,unsure,low,Lao text below the Under Construction note; unread
+T50,3,A2,35.7,59.1,level,3,high,south block north row 1 of 4; team0 did not annotate this row
+T51,3,A2,40.5,60.6,level,3,high,south block north row 2 of 4
+T52,3,A2,45.5,62.5,level,3,high,south block north row 3 of 4
+T53,3,A2,51.5,64.2,level,2,high,south block north row 4 of 4
+T54,3,A2,58.4,66,level,3,high,south block north-east unit; near team0 #38 (read 4) - disagreement
+T55,3,A2,52.3,64.8,level,2,high,south block; near team0 #37 (read 6) - disagreement; position offset ~2 pct north of team0 digit
+T56,3,A2,57.1,72.4,level,4,high,south block Hengbounnoy frontage; SAME building as team0 #39 (8-like glyph) - team3 reads 4
+T57,3,A2,55.8,76.7,level,6,medium,south block; 9/6-shaped glyph; near team0 #40 (read 1)
+T58,3,A2,53.1,79.6,level,1,medium,south block; angle-shaped 1; near team0 #41 (8-like glyph)
+T59,3,A2,48,89.1,level,6,medium,tall narrow building at bottom edge; written 9/6-shaped
+T60,3,A2,71.5,70.5,level,5,high,south-east block large building; team0 #42 also 5
+T61,3,A2,87.7,75.8,level,3,high,south-east block big building east; near team0 #43
+T62,3,A2,90.7,76.9,level,2,high,south-east block; team0 #43 read 2 - agreement
+T63,3,A2,64,82.9,level,3,high,south-east block south-west building; team0 did not annotate
+T64,3,A2,60.7,88.6,level,2,high,small building at bottom; team0 did not annotate
+T65,3,A2,84.1,87.8,level,3,high,south-east block south cluster; team0 #44/#45 read 4/4 in this cluster
+T66,3,A2,77.5,89.5,level,3,high,south-east block south cluster
+T67,3,A2,82,90.7,level,1,high,south-east block south cluster
+T68,3,A2,79.6,92.8,level,4,medium,south-east block south cluster
