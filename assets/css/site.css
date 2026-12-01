@@ -1,0 +1,68 @@
+/* vvvv site — one stylesheet for every page, no dependencies. */
+:root {
+  --ink: #1a202c;
+  --muted: #5b6572;
+  --accent: #276749;
+  --accent-ink: #ffffff;
+  --line: #d8dde3;
+  --card: #f4f6f4;
+  --bg: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #e8eaed;
+    --muted: #9aa3ad;
+    --accent: #48bb78;
+    --accent-ink: #10241a;
+    --line: #3a4149;
+    --card: #1d232a;
+    --bg: #14181d;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.65;
+}
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.1rem; }
+
+/* header / navigation */
+.site-header { border-bottom: 3px solid var(--accent); padding: .9rem 0 .7rem; }
+.site-title { font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
+.site-nav { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin-top: .45rem; font-size: .95rem; }
+.site-nav a { color: var(--accent); text-decoration: none; }
+.site-nav a:hover { text-decoration: underline; }
+
+/* content */
+.content { padding-top: 1.4rem; padding-bottom: 2.5rem; }
+.content h1 { font-size: 1.7rem; line-height: 1.3; margin: .2rem 0 .8rem; }
+.content h2 { font-size: 1.25rem; margin: 1.9rem 0 .6rem; padding-bottom: .25rem; border-bottom: 1px solid var(--line); }
+.content h3 { font-size: 1.05rem; margin: 1.4rem 0 .4rem; }
+.content a { color: var(--accent); }
+.content img { max-width: 100%; }
+.content table { border-collapse: collapse; width: 100%; margin: .8rem 0; font-size: .93rem; display: block; overflow-x: auto; }
+.content th, .content td { border: 1px solid var(--line); padding: .4rem .55rem; text-align: left; vertical-align: top; }
+.content th { background: var(--card); }
+.content code { background: var(--card); padding: .1rem .3rem; border-radius: .25rem; font-size: .88em; }
+.content pre { background: var(--card); padding: .8rem; border-radius: .4rem; overflow-x: auto; }
+.content pre code { background: none; padding: 0; }
+.content blockquote { border-left: 3px solid var(--accent); margin: 1rem 0; padding: .2rem 0 .2rem 1rem; color: var(--muted); }
+
+/* landing-page building blocks (used in README.md via inline HTML) */
+.lede { font-size: 1.12rem; color: var(--muted); }
+.cards { display: grid; grid-template-columns: 1fr; gap: .9rem; margin: 1.2rem 0; }
+@media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: .6rem; padding: 1rem 1.1rem; }
+.card h3 { margin: .1rem 0 .45rem; font-size: 1.05rem; }
+.card p { margin: .3rem 0; }
+.card a { font-weight: 600; }
+.stats { display: flex; flex-wrap: wrap; gap: 1.4rem; margin: 1.1rem 0; }
+.stat b { display: block; font-size: 1.9rem; line-height: 1.1; color: var(--accent); }
+.stat span { color: var(--muted); font-size: .9rem; }
+
+/* footer */
+.site-footer { border-top: 1px solid var(--line); padding: 1rem 0 1.6rem; color: var(--muted); font-size: .88rem; }
+.site-footer a { color: var(--accent); }

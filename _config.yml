@@ -1,0 +1,10 @@
+title: "From paper back to the map — Vientiane building:levels"
+description: "Handwritten floor counts from a paper-map field workshop in Vientiane, returned to OpenStreetMap: what was done, how, and how you can do it too."
+
+# Wrap every Markdown page in the shared site layout (GitHub Pages
+# processes pages without front matter via its default plugins).
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
