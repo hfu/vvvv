@@ -1,0 +1,618 @@
+{
+ "proposals": [
+  {
+   "way": 770829140,
+   "value": "5",
+   "conf": "high",
+   "evidence": [
+    "6:K42"
+   ],
+   "lat": 17.964357,
+   "lon": 102.608394,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 770829142,
+   "value": "1",
+   "conf": "high",
+   "evidence": [
+    "6:K43",
+    "6:K48"
+   ],
+   "lat": 17.96451,
+   "lon": 102.60896,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772945716,
+   "value": "1",
+   "conf": "high",
+   "evidence": [
+    "6:K47"
+   ],
+   "lat": 17.964484,
+   "lon": 102.609177,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772945720,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "6:K45"
+   ],
+   "lat": 17.964571,
+   "lon": 102.609072,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772949258,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "6:K32"
+   ],
+   "lat": 17.965643,
+   "lon": 102.609183,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772949265,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "6:K27"
+   ],
+   "lat": 17.965544,
+   "lon": 102.609085,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772949266,
+   "value": "5",
+   "conf": "medium",
+   "evidence": [
+    "6:K26"
+   ],
+   "lat": 17.965556,
+   "lon": 102.609006,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772949271,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "6:K16"
+   ],
+   "lat": 17.965456,
+   "lon": 102.608749,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772949272,
+   "value": "5",
+   "conf": "high",
+   "evidence": [
+    "6:K18"
+   ],
+   "lat": 17.965354,
+   "lon": 102.608697,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772949273,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "6:K17"
+   ],
+   "lat": 17.965405,
+   "lon": 102.608723,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772949275,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "6:K19"
+   ],
+   "lat": 17.965314,
+   "lon": 102.608671,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772949276,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "6:K20"
+   ],
+   "lat": 17.965232,
+   "lon": 102.608636,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772949277,
+   "value": "4",
+   "conf": "medium",
+   "evidence": [
+    "5:J26"
+   ],
+   "lat": 17.965162,
+   "lon": 102.608576,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 772949278,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "5:J27"
+   ],
+   "lat": 17.965101,
+   "lon": 102.608533,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 773578376,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "5:J13",
+    "6:K8"
+   ],
+   "lat": 17.965433,
+   "lon": 102.608469,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 773578380,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "5:J19"
+   ],
+   "lat": 17.965209,
+   "lon": 102.608272,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 773578381,
+   "value": "5",
+   "conf": "medium",
+   "evidence": [
+    "6:K11"
+   ],
+   "lat": 17.96531,
+   "lon": 102.608076,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 773578385,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "5:J23"
+   ],
+   "lat": 17.965093,
+   "lon": 102.60807,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 773578389,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "6:K14"
+   ],
+   "lat": 17.96505,
+   "lon": 102.608223,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 773578390,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "6:K2"
+   ],
+   "lat": 17.965655,
+   "lon": 102.608576,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 773578391,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "5:J9",
+    "6:K3"
+   ],
+   "lat": 17.965663,
+   "lon": 102.608662,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 773578396,
+   "value": "4",
+   "conf": "medium",
+   "evidence": [
+    "5:J6"
+   ],
+   "lat": 17.965821,
+   "lon": 102.608552,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 773578403,
+   "value": "1",
+   "conf": "medium",
+   "evidence": [
+    "5:J5"
+   ],
+   "lat": 17.965735,
+   "lon": 102.608401,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 773578408,
+   "value": "1",
+   "conf": "medium",
+   "evidence": [
+    "5:J20"
+   ],
+   "lat": 17.965349,
+   "lon": 102.60797,
+   "current": null,
+   "sector": "B4"
+  },
+  {
+   "way": 773578414,
+   "value": "1",
+   "conf": "medium",
+   "evidence": [
+    "5:J4"
+   ],
+   "lat": 17.965814,
+   "lon": 102.608271,
+   "current": null,
+   "sector": "B4"
+  }
+ ],
+ "queue": [
+  {
+   "way": 334736751,
+   "id": "5:J14,5:J16,6:K9",
+   "reading": "3 (team 5); 5 (team 5); 3 (team 6)",
+   "lat": 17.965363,
+   "lon": 102.608433,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "way": 340443015,
+   "id": "6:K49,6:K52,6:K53",
+   "reading": "5 (team 6); 5 (team 6); 4 (team 6)",
+   "lat": 17.964388,
+   "lon": 102.608882,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "way": 772949263,
+   "id": "6:K23",
+   "reading": "2+1 / 3? (team 6)",
+   "lat": 17.965663,
+   "lon": 102.608915,
+   "reason": "unreadable / non-numeric level reading on this building"
+  },
+  {
+   "way": 773578377,
+   "id": "5:J12,6:K7",
+   "reading": "2 (team 5); 3+1 (team 6)",
+   "lat": 17.965506,
+   "lon": 102.608539,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "way": 773578378,
+   "id": "5:J11,6:K6",
+   "reading": "unsure (team 5); 2 (team 6)",
+   "lat": 17.965551,
+   "lon": 102.60857,
+   "reason": "unreadable / non-numeric level reading on this building"
+  },
+  {
+   "way": 773578379,
+   "id": "5:J18,6:K12,6:K13",
+   "reading": "3 (team 5); 3+1 (team 6); 3+1 (team 6)",
+   "lat": 17.96518,
+   "lon": 102.608221,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "way": 773578392,
+   "id": "5:J8,6:K4",
+   "reading": "2 (team 5); 3+1 (team 6)",
+   "lat": 17.965692,
+   "lon": 102.608702,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "way": 773578393,
+   "id": "5:J7,6:K5",
+   "reading": "4 (team 5); 4+1 (team 6)",
+   "lat": 17.965744,
+   "lon": 102.608758,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "way": 773578411,
+   "id": "5:J3",
+   "reading": "2? (team 5)",
+   "lat": 17.965964,
+   "lon": 102.608208,
+   "reason": "unreadable / non-numeric level reading on this building"
+  },
+  {
+   "way": 773578412,
+   "id": "5:J1,5:J2",
+   "reading": "unsure (team 5); 2? (team 5)",
+   "lat": 17.966038,
+   "lon": 102.607971,
+   "reason": "unreadable / non-numeric level reading on this building"
+  },
+  {
+   "id": "5:J22",
+   "reading": "unsure",
+   "lat": 17.965016,
+   "lon": 102.607945,
+   "reason": "no building polygon at this position (nearest building way 1467624361, 2.5 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "5:J24",
+   "reading": "2",
+   "lat": 17.965027,
+   "lon": 102.608143,
+   "reason": "no building polygon at this position (nearest building way 773578386, 0.3 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "5:J25",
+   "reading": "2",
+   "lat": 17.964982,
+   "lon": 102.608216,
+   "reason": "no building polygon at this position (nearest building way 773578389, 0.3 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "5:J29",
+   "reading": "2",
+   "lat": 17.964776,
+   "lon": 102.608352,
+   "reason": "no building polygon at this position",
+   "sector": "B4"
+  },
+  {
+   "id": "6:K24",
+   "reading": "4",
+   "lat": 17.965583,
+   "lon": 102.608808,
+   "reason": "no building polygon at this position (nearest building way 772949264, 1.3 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "6:K25",
+   "reading": "3+1",
+   "lat": 17.965507,
+   "lon": 102.608777,
+   "reason": "no building polygon at this position (nearest building way 772949269, 0.1 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "6:K29",
+   "reading": "3+1",
+   "lat": 17.965798,
+   "lon": 102.609014,
+   "reason": "no building polygon at this position (nearest building way 772949260, 5.2 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "6:K30",
+   "reading": "3+1",
+   "lat": 17.965774,
+   "lon": 102.609063,
+   "reason": "no building polygon at this position (nearest building way 772949260, 5.7 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "6:K33",
+   "reading": "3",
+   "lat": 17.965619,
+   "lon": 102.609249,
+   "reason": "no building polygon at this position (nearest building way 772949256, 0.5 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "6:K36",
+   "reading": "3+1",
+   "lat": 17.964785,
+   "lon": 102.609209,
+   "reason": "no building polygon at this position (nearest building way 772945721, 1.4 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "6:K38",
+   "reading": "1",
+   "lat": 17.964615,
+   "lon": 102.609101,
+   "reason": "no building polygon at this position (nearest building way 772945719, 1.7 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "6:K40",
+   "reading": "7 + …",
+   "lat": 17.964429,
+   "lon": 102.608237,
+   "reason": "no building polygon at this position (nearest building way 770829140, 2.1 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "6:K44",
+   "reading": "1",
+   "lat": 17.964607,
+   "lon": 102.609104,
+   "reason": "no building polygon at this position (nearest building way 772945720, 1.7 m away)",
+   "sector": "B4"
+  },
+  {
+   "id": "6:K51",
+   "reading": "4",
+   "lat": 17.964311,
+   "lon": 102.608679,
+   "reason": "no building polygon at this position (nearest building way 770829143, 6.0 m away)",
+   "sector": "B4"
+  },
+  {
+   "way": 334736751,
+   "id": "5:J15",
+   "reading": "Bank of Laos",
+   "lat": 17.965435,
+   "lon": 102.608287,
+   "reason": "name annotation on this building (not a level): plus a Lao line; written along the big bank building",
+   "sector": "B4"
+  },
+  {
+   "way": 773578379,
+   "id": "5:J17",
+   "reading": "Hou…",
+   "lat": 17.965227,
+   "lon": 102.608203,
+   "reason": "name annotation on this building (not a level): partial word in the building below the bank; team6 writes two small 3+1 here",
+   "sector": "B4"
+  },
+  {
+   "way": 1467624361,
+   "id": "5:J21",
+   "reading": "outline",
+   "lat": 17.965131,
+   "lon": 102.607939,
+   "reason": "outline annotation on this building (not a level): hand-drawn outline around a west building; no digit inside the outline itself",
+   "sector": "B4"
+  },
+  {
+   "way": 773578402,
+   "id": "6:K1",
+   "reading": "Demolished",
+   "lat": 17.965704,
+   "lon": 102.608468,
+   "reason": "note annotation on this building (not a level): rotated English plus underlined Lao; a building in the street-front row is demol",
+   "sector": "B4"
+  },
+  {
+   "way": 334736751,
+   "id": "6:K10",
+   "reading": "B02 (boxed)",
+   "lat": 17.965387,
+   "lon": 102.608341,
+   "reason": "note annotation on this building (not a level): hand-drawn box with B02 inside at the bank block; the writer's own code?; team5 ",
+   "sector": "B4"
+  },
+  {
+   "way": 772949277,
+   "id": "6:K21",
+   "reading": "Vacant space (3+1 / 4)",
+   "lat": 17.965165,
+   "lon": 102.60859,
+   "reason": "note annotation on this building (not a level): rotated; plus Lao; where team5 reads 4 and 3",
+   "sector": "B4"
+  },
+  {
+   "way": 772949267,
+   "id": "6:K28",
+   "reading": "unsure",
+   "lat": 17.9655,
+   "lon": 102.609158,
+   "reason": "note annotation on this building (not a level): the writer's own word unsure with an arrow; plus a fraction-like note",
+   "sector": "B4"
+  },
+  {
+   "way": 772955960,
+   "id": "6:K31",
+   "reading": "Vacant",
+   "lat": 17.965878,
+   "lon": 102.609292,
+   "reason": "name annotation on this building (not a level): rotated label in the north-east block",
+   "sector": "B4"
+  },
+  {
+   "way": 772949282,
+   "id": "6:K34",
+   "reading": "demolished / Vacant",
+   "lat": 17.965235,
+   "lon": 102.609033,
+   "reason": "note annotation on this building (not a level): arrow pointing to the unprinted gap plot mid-east; the building is gone",
+   "sector": "B4"
+  },
+  {
+   "way": 772949254,
+   "id": "6:K35",
+   "reading": "Temple Building",
+   "lat": 17.965321,
+   "lon": 102.609278,
+   "reason": "name annotation on this building (not a level): rotated notes in the south-east temple cluster; partly legible",
+   "sector": "B4"
+  },
+  {
+   "way": 772945720,
+   "id": "6:K37",
+   "reading": "Parking",
+   "lat": 17.964619,
+   "lon": 102.609245,
+   "reason": "name annotation on this building (not a level): label by the L-shaped building",
+   "sector": "B4"
+  },
+  {
+   "way": 772945720,
+   "id": "6:K46",
+   "reading": "Salon",
+   "lat": 17.96452,
+   "lon": 102.609175,
+   "reason": "name annotation on this building (not a level): small building east",
+   "sector": "B4"
+  },
+  {
+   "way": 340443015,
+   "id": "6:K50",
+   "reading": "Govt office (Traffic Police office)",
+   "lat": 17.964322,
+   "lon": 102.609074,
+   "reason": "name annotation on this building (not a level): plus Lao line; the big south-east building",
+   "sector": "B4"
+  }
+ ]
+}

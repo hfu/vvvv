@@ -1,0 +1,198 @@
+{
+ "proposals": [
+  {
+   "way": 374559003,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "L3",
+    "L11"
+   ],
+   "lat": 17.967625,
+   "lon": 102.604156,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 374559004,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "L1"
+   ],
+   "lat": 17.967803,
+   "lon": 102.603908,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 374559014,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "L4"
+   ],
+   "lat": 17.967548,
+   "lon": 102.603832,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 374559018,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "L10"
+   ],
+   "lat": 17.967519,
+   "lon": 102.604408,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 374559020,
+   "value": "4",
+   "conf": "medium",
+   "evidence": [
+    "L22"
+   ],
+   "lat": 17.967245,
+   "lon": 102.604456,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 374565110,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "L19"
+   ],
+   "lat": 17.967108,
+   "lon": 102.603895,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 876605303,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "L20"
+   ],
+   "lat": 17.967026,
+   "lon": 102.604116,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 876605310,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "L17"
+   ],
+   "lat": 17.967362,
+   "lon": 102.60428,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 876617449,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "L7"
+   ],
+   "lat": 17.967799,
+   "lon": 102.604559,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 876617450,
+   "value": "4",
+   "conf": "medium",
+   "evidence": [
+    "L8"
+   ],
+   "lat": 17.967691,
+   "lon": 102.604517,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 876617468,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "L9"
+   ],
+   "lat": 17.967614,
+   "lon": 102.60447,
+   "current": null,
+   "sector": "A1"
+  }
+ ],
+ "queue": [
+  {
+   "way": 374559021,
+   "id": "L14",
+   "reading": "unsure (team 0)",
+   "lat": 17.967508,
+   "lon": 102.604616,
+   "reason": "unreadable / non-numeric level reading on this building"
+  },
+  {
+   "way": 876617461,
+   "id": "L12,L13",
+   "reading": "4 (team 0); 3 (team 0)",
+   "lat": 17.967722,
+   "lon": 102.604716,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "id": "L6",
+   "reading": "4",
+   "lat": 17.968047,
+   "lon": 102.604699,
+   "reason": "no building polygon at this position (nearest building way 877586640, 3.0 m away)",
+   "sector": "A1"
+  },
+  {
+   "id": "L15",
+   "reading": "3",
+   "lat": 17.967449,
+   "lon": 102.604053,
+   "reason": "no building polygon at this position (nearest building way 876605307, 0.6 m away)",
+   "sector": "A1"
+  },
+  {
+   "way": 374559004,
+   "id": "L2",
+   "reading": "homedeal",
+   "lat": 17.967743,
+   "lon": 102.603976,
+   "reason": "name annotation on this building (not a level): cursive as written under L1; possibly a business name (Home Deal?)",
+   "sector": "A1"
+  },
+  {
+   "way": 876611918,
+   "id": "L18",
+   "reading": "parking",
+   "lat": 17.967214,
+   "lon": 102.604022,
+   "reason": "name annotation on this building (not a level): cursive label along the street strip",
+   "sector": "A1"
+  },
+  {
+   "way": 374559020,
+   "id": "L21",
+   "reading": "Commercial",
+   "lat": 17.967294,
+   "lon": 102.604517,
+   "reason": "name annotation on this building (not a level): big building south-east of the Hengboun junction",
+   "sector": "A1"
+  }
+ ]
+}

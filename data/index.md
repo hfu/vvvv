@@ -40,6 +40,27 @@ renders; row-level CSVs carry each annotation's position on the page
 - Team 6: [CSV](team6-B4/transcription-team6-B4.csv)
 - [Cross-check: counting conventions and building states](team6-B4/transcription-B4-team5-team6.md)
 
+## Upload proposals (all sectors)
+
+Per-sector proposal files — each holds the `building:levels` proposals
+for the review page plus the review queue (conflicts, exceptions,
+off-polygon readings with the nearest building and distance, and
+name/note annotations matched to a building) — and the georeferenced
+annotation tables they were built from:
+
+- A1: [proposals](proposals-A1.json) · [matches](match-A1.json)
+- A2: [proposals](team0-A2/proposals-team0-A2.json) ·
+  [matches](team0-A2/match-team0-A2.json)
+- A3: [proposals](proposals-A3.json) · [matches](match-A3.json)
+- A4: [proposals](proposals-A4.json) · [matches](match-A4.json)
+- B1: [proposals](proposals-B1.json) · [matches](match-B1.json)
+- B2: [proposals](proposals-B2.json) · [matches](match-B2.json)
+- B3: [proposals](proposals-B3.json) · [matches](match-B3.json)
+- B4: [proposals](proposals-B4.json) · [matches](match-B4.json)
+
+118 proposals in total; see METHODOLOGY.md, "Proposals for all
+sectors", for fit quality per sector.
+
 ## Single-witness sectors
 
 No second sheet exists for these; medium- and low-confidence readings

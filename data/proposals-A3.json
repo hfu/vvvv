@@ -1,0 +1,356 @@
+{
+ "proposals": [
+  {
+   "way": 39351531,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "3:U18",
+    "4:F27"
+   ],
+   "lat": 17.967027,
+   "lon": 102.607303,
+   "current": null,
+   "sector": "A3"
+  },
+  {
+   "way": 808014760,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "4:F24"
+   ],
+   "lat": 17.966943,
+   "lon": 102.606516,
+   "current": null,
+   "sector": "A3"
+  },
+  {
+   "way": 808014763,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "3:U15"
+   ],
+   "lat": 17.96696,
+   "lon": 102.606472,
+   "current": null,
+   "sector": "A3"
+  },
+  {
+   "way": 808017010,
+   "value": "4",
+   "conf": "medium",
+   "evidence": [
+    "4:F21"
+   ],
+   "lat": 17.967286,
+   "lon": 102.60655,
+   "current": null,
+   "sector": "A3"
+  },
+  {
+   "way": 808020195,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "3:U9",
+    "4:F10"
+   ],
+   "lat": 17.967622,
+   "lon": 102.60694,
+   "current": null,
+   "sector": "A3"
+  },
+  {
+   "way": 808020199,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "3:U4",
+    "4:F8"
+   ],
+   "lat": 17.967962,
+   "lon": 102.606865,
+   "current": null,
+   "sector": "A3"
+  },
+  {
+   "way": 974061701,
+   "value": "3",
+   "conf": "medium",
+   "evidence": [
+    "4:F1"
+   ],
+   "lat": 17.96802,
+   "lon": 102.606489,
+   "current": null,
+   "sector": "A3"
+  }
+ ],
+ "queue": [
+  {
+   "way": 718048247,
+   "id": "4:F9",
+   "reading": "unsure (team 4)",
+   "lat": 17.967891,
+   "lon": 102.606982,
+   "reason": "unreadable / non-numeric level reading on this building"
+  },
+  {
+   "way": 808014761,
+   "id": "3:U16,3:U17",
+   "reading": "4 (team 3); 3 (team 3)",
+   "lat": 17.966935,
+   "lon": 102.606551,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "way": 808017008,
+   "id": "3:U11,4:F18",
+   "reading": "1 (team 3); 5 (team 4)",
+   "lat": 17.967475,
+   "lon": 102.606703,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "way": 808017016,
+   "id": "4:F22",
+   "reading": "12? (team 4)",
+   "lat": 17.967225,
+   "lon": 102.606722,
+   "reason": "unreadable / non-numeric level reading on this building"
+  },
+  {
+   "way": 808020197,
+   "id": "3:U7,4:F11,4:F13",
+   "reading": "4 (team 3); 3 (team 4); 4 (team 4)",
+   "lat": 17.96775,
+   "lon": 102.60672,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "id": "3:U1",
+   "reading": "2",
+   "lat": 17.967935,
+   "lon": 102.606641,
+   "reason": "no building polygon at this position (nearest building way 808020197, 0.7 m away)",
+   "sector": "A3"
+  },
+  {
+   "id": "3:U2",
+   "reading": "3",
+   "lat": 17.967865,
+   "lon": 102.606594,
+   "reason": "no building polygon at this position (nearest building way 808020197, 1.7 m away)",
+   "sector": "A3"
+  },
+  {
+   "id": "3:U3",
+   "reading": "1",
+   "lat": 17.96779,
+   "lon": 102.606533,
+   "reason": "no building polygon at this position (nearest building way 808020197, 3.8 m away)",
+   "sector": "A3"
+  },
+  {
+   "id": "3:U6",
+   "reading": "unsure",
+   "lat": 17.967829,
+   "lon": 102.60705,
+   "reason": "no building polygon at this position (nearest building way 808020195, 2.8 m away)",
+   "sector": "A3"
+  },
+  {
+   "id": "3:U14",
+   "reading": "1",
+   "lat": 17.967247,
+   "lon": 102.606797,
+   "reason": "no building polygon at this position (nearest building way 808017016, 0.2 m away)",
+   "sector": "A3"
+  },
+  {
+   "id": "3:U22",
+   "reading": "1",
+   "lat": 17.966382,
+   "lon": 102.607664,
+   "reason": "no building polygon at this position",
+   "sector": "A3"
+  },
+  {
+   "id": "4:F2",
+   "reading": "2",
+   "lat": 17.967975,
+   "lon": 102.606602,
+   "reason": "no building polygon at this position (nearest building way 974061701, 1.4 m away)",
+   "sector": "A3"
+  },
+  {
+   "id": "4:F4",
+   "reading": "4",
+   "lat": 17.967866,
+   "lon": 102.606565,
+   "reason": "no building polygon at this position (nearest building way 974061693, 4.1 m away)",
+   "sector": "A3"
+  },
+  {
+   "id": "4:F5",
+   "reading": "2",
+   "lat": 17.967803,
+   "lon": 102.606523,
+   "reason": "no building polygon at this position (nearest building way 974061693, 3.3 m away)",
+   "sector": "A3"
+  },
+  {
+   "id": "4:F32",
+   "reading": "1",
+   "lat": 17.966439,
+   "lon": 102.607412,
+   "reason": "no building polygon at this position",
+   "sector": "A3"
+  },
+  {
+   "way": 808020196,
+   "id": "3:U5",
+   "reading": "3",
+   "lat": 17.967874,
+   "lon": 102.606818,
+   "reason": "outline annotation on this building (not a level): hand-drawn rectangle (feature not printed?) with a 3 inside",
+   "sector": "A3"
+  },
+  {
+   "way": 808017012,
+   "id": "3:U10",
+   "reading": "1+4",
+   "lat": 17.967507,
+   "lon": 102.606565,
+   "reason": "note annotation on this building (not a level): rotated composite count; team4 reads plain 5 for the same building - the sum int",
+   "sector": "A3"
+  },
+  {
+   "way": 808017016,
+   "id": "3:U13",
+   "reading": "7?",
+   "lat": 17.967452,
+   "lon": 102.606817,
+   "reason": "outline annotation on this building (not a level): hand-drawn rectangle with a 7-like glyph inside",
+   "sector": "A3"
+  },
+  {
+   "way": 39351531,
+   "id": "3:U19",
+   "reading": "Museum",
+   "lat": 17.966927,
+   "lon": 102.607539,
+   "reason": "name annotation on this building (not a level): English name plus a Lao name line; team4 adds (under construction)",
+   "sector": "A3"
+  },
+  {
+   "way": 39349930,
+   "id": "3:U21",
+   "reading": "Culture Hall",
+   "lat": 17.96638,
+   "lon": 102.606923,
+   "reason": "name annotation on this building (not a level): English name plus Lao lines; team4 also Culture Hall",
+   "sector": "A3"
+  },
+  {
+   "way": 974061693,
+   "id": "4:F3",
+   "reading": "Spa",
+   "lat": 17.967889,
+   "lon": 102.606516,
+   "reason": "name annotation on this building (not a level): English name plus Lao text in west edge building",
+   "sector": "A3"
+  },
+  {
+   "way": 808020195,
+   "id": "4:F6",
+   "reading": "block outline",
+   "lat": 17.967799,
+   "lon": 102.606869,
+   "reason": "outline annotation on this building (not a level): one large outline drawn around the whole block east of Rue de Saigon",
+   "sector": "A3"
+  },
+  {
+   "way": 808020198,
+   "id": "4:F7",
+   "reading": "Hotel",
+   "lat": 17.967993,
+   "lon": 102.606865,
+   "reason": "name annotation on this building (not a level): top-centre building; plus Lao text",
+   "sector": "A3"
+  },
+  {
+   "way": 808020195,
+   "id": "4:F15",
+   "reading": "Lao text",
+   "lat": 17.967678,
+   "lon": 102.606937,
+   "reason": "note annotation on this building (not a level): no digit; team3 reads 3 in this building",
+   "sector": "A3"
+  },
+  {
+   "way": 808017012,
+   "id": "4:F17",
+   "reading": "Guest house",
+   "lat": 17.967641,
+   "lon": 102.606559,
+   "reason": "name annotation on this building (not a level): written along the street south of the block",
+   "sector": "A3"
+  },
+  {
+   "way": 808017009,
+   "id": "4:F19",
+   "reading": "Commercial shop",
+   "lat": 17.967484,
+   "lon": 102.606763,
+   "reason": "name annotation on this building (not a level): plus Lao text",
+   "sector": "A3"
+  },
+  {
+   "way": 808017010,
+   "id": "4:F20",
+   "reading": "Residential Building",
+   "lat": 17.967326,
+   "lon": 102.606551,
+   "reason": "name annotation on this building (not a level): use label in the southern complex",
+   "sector": "A3"
+  },
+  {
+   "way": 39351531,
+   "id": "4:F26",
+   "reading": "Museum (under construction)",
+   "lat": 17.967084,
+   "lon": 102.60728,
+   "reason": "name annotation on this building (not a level): rotated; plus Lao text; team3 also Museum",
+   "sector": "A3"
+  },
+  {
+   "way": 39349930,
+   "id": "4:F29",
+   "reading": "Culture Hall",
+   "lat": 17.966421,
+   "lon": 102.606855,
+   "reason": "name annotation on this building (not a level): plus Lao line; team3 also Culture Hall",
+   "sector": "A3"
+  },
+  {
+   "id": "4:F30",
+   "reading": "plot outline",
+   "lat": 17.96633,
+   "lon": 102.60741,
+   "reason": "hand-drawn building outline with no OSM building at this position",
+   "sector": "A3"
+  },
+  {
+   "way": 39349930,
+   "id": "3:U20,4:F28,P1",
+   "reading": "4 (sector A3); 1 (sector B3)",
+   "lat": 17.966348,
+   "lon": 102.606605,
+   "reason": "cross-sector disagreement: two sector sheets propose different values for this building; editor to decide",
+   "sector": "A3"
+  }
+ ]
+}

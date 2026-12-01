@@ -1,0 +1,177 @@
+{
+ "proposals": [
+  {
+   "way": 340443156,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "M3"
+   ],
+   "lat": 17.967447,
+   "lon": 102.607976,
+   "current": null,
+   "sector": "A4"
+  },
+  {
+   "way": 773142554,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "M22"
+   ],
+   "lat": 17.966785,
+   "lon": 102.609061,
+   "current": null,
+   "sector": "A4"
+  },
+  {
+   "way": 773142556,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "M17"
+   ],
+   "lat": 17.96725,
+   "lon": 102.608984,
+   "current": null,
+   "sector": "A4"
+  }
+ ],
+ "queue": [
+  {
+   "way": 205753322,
+   "id": "M8,M10",
+   "reading": "2 (team 4); 1 (team 4)",
+   "lat": 17.967656,
+   "lon": 102.608801,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "way": 554310782,
+   "id": "M25,M26,M27,M28",
+   "reading": "2 (team 4); 4 (team 4); 3 (team 4); 7 (team 4)",
+   "lat": 17.966891,
+   "lon": 102.608393,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "way": 773142561,
+   "id": "M16",
+   "reading": "11? (team 4)",
+   "lat": 17.967001,
+   "lon": 102.608754,
+   "reason": "unreadable / non-numeric level reading on this building"
+  },
+  {
+   "id": "M4",
+   "reading": "1",
+   "lat": 17.96728,
+   "lon": 102.607972,
+   "reason": "no building polygon at this position (nearest building way 340443156, 1.1 m away)",
+   "sector": "A4"
+  },
+  {
+   "id": "M5",
+   "reading": "3",
+   "lat": 17.967745,
+   "lon": 102.609279,
+   "reason": "no building polygon at this position (nearest building way 773127336, 0.1 m away)",
+   "sector": "A4"
+  },
+  {
+   "id": "M11",
+   "reading": "2",
+   "lat": 17.967483,
+   "lon": 102.609173,
+   "reason": "no building polygon at this position (nearest building way 773142553, 1.1 m away)",
+   "sector": "A4"
+  },
+  {
+   "id": "M15",
+   "reading": "4",
+   "lat": 17.967093,
+   "lon": 102.608651,
+   "reason": "no building polygon at this position (nearest building way 773142561, 0.4 m away)",
+   "sector": "A4"
+  },
+  {
+   "id": "M24",
+   "reading": "4",
+   "lat": 17.966977,
+   "lon": 102.608398,
+   "reason": "no building polygon at this position (nearest building way 554310782, 4.0 m away)",
+   "sector": "A4"
+  },
+  {
+   "way": 340443156,
+   "id": "M2",
+   "reading": "MOES.",
+   "lat": 17.967521,
+   "lon": 102.608087,
+   "reason": "name annotation on this building (not a level): plus Lao line; the building south-west by the stadium (Ministry of Education and",
+   "sector": "A4"
+  },
+  {
+   "way": 205753322,
+   "id": "M7",
+   "reading": "National Radio.",
+   "lat": 17.967637,
+   "lon": 102.608929,
+   "reason": "name annotation on this building (not a level): plus Lao; first radio building",
+   "sector": "A4"
+  },
+  {
+   "way": 205753322,
+   "id": "M9",
+   "reading": "Public Hall",
+   "lat": 17.967482,
+   "lon": 102.608856,
+   "reason": "name annotation on this building (not a level): plus Lao",
+   "sector": "A4"
+  },
+  {
+   "id": "M13",
+   "reading": "hand-drawn shop (1)",
+   "lat": 17.967196,
+   "lon": 102.608406,
+   "reason": "hand-drawn building outline with no OSM building at this position",
+   "sector": "A4"
+  },
+  {
+   "way": 773142556,
+   "id": "M18",
+   "reading": "Govt. office",
+   "lat": 17.967263,
+   "lon": 102.609138,
+   "reason": "name annotation on this building (not a level): plus Lao; same building",
+   "sector": "A4"
+  },
+  {
+   "way": 773142558,
+   "id": "M19",
+   "reading": "Hotel.",
+   "lat": 17.967113,
+   "lon": 102.609253,
+   "reason": "name annotation on this building (not a level): plus Lao; small building east; no digit",
+   "sector": "A4"
+  },
+  {
+   "way": 773142556,
+   "id": "M20",
+   "reading": "Spa (1 storey).",
+   "lat": 17.967026,
+   "lon": 102.609042,
+   "reason": "name annotation on this building (not a level): hand-drawn outline around the spa building; the count is given in words: 1 store",
+   "sector": "A4"
+  },
+  {
+   "way": 773142554,
+   "id": "M21",
+   "reading": "office Building.",
+   "lat": 17.9668,
+   "lon": 102.609175,
+   "reason": "name annotation on this building (not a level): plus Lao",
+   "sector": "A4"
+  }
+ ]
+}
