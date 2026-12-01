@@ -143,6 +143,51 @@ sectors (A1, A4, B1, B3). What the full corpus taught, beyond the pilot:
   are recorded as read and flagged; none becomes a `building:levels`
   value without independent verification.
 
+## Proposals for all sectors (2026-12-01)
+
+The remaining seven sectors went through the same pipeline as the A2
+pilot. Georeferencing reuses the pilot's atlas-wide linear part (the
+print scale and rotation are the same on every page); each sector adds
+a translation fitted from its own control points — junctions of named
+streets identified in the OSM street graph and located on the sheet.
+Per-sector files: `data/proposals-<sector>.json` (proposals + review
+queue) and `data/match-<sector>.json` (every annotation, transformed).
+
+| Sector | Control points | Fit RMS | Level rows inside a building | Proposals | Queue |
+|---|---|---|---|---|---|
+| A1 | 3 | 4.4 m | 88% | 11 | 7 |
+| A3 | 2 | 3.9 m | 68% | 7 | 31 |
+| A4 | 1 | — (single point) | 67% | 3 | 16 |
+| B1 | 2 | 4.7 m | 40% | 21 | 51 |
+| B2 | 5 | 5.8 m | 83% | 16 | 18 |
+| B3 | 3 | 6.9 m | 53% | 10 | 37 |
+| B4 | 2 | 3.2 m | 78% | 25 | 37 |
+
+With A2's 25, the review page now holds **118 proposals** and 210
+queue items. Notes on the weaker fits:
+
+- **B1** has the smallest buildings in the corpus; most of its misses
+  land within a few metres of a polygon edge (the queue records the
+  nearest building and distance), so its queue is long but shallow.
+  A mid-sheet named hit (the "under construction" box on the building
+  OSM names BlueHome Vientiane) anchors the fit.
+- **A4** offered only one usable junction (Phai Nam × Le Ky Huong);
+  its fit leans on named-building hits (MOES, the government offices)
+  spread across the sheet.
+- Fits were validated by name, not just by numbers: team 0's cursive
+  "homedeal" (A1) lands on the building OSM calls *Home Ideal*; the
+  Bank of Laos (team 5) and team 6's boxed "B02" land on the same way
+  in B4; B3's "Hotel" lands on the DoubleTree by Hilton.
+- One **cross-sector conflict** was caught by merging all sectors'
+  proposals: the Culture Hall (way 39349930) is proposed as 4 by A3's
+  two witnesses and as 1 by B3's sheet (an annex part, most likely).
+  It was demoted to the review queue; neither value is proposed.
+- Readings of 8 or more, unreadable glyphs (including B3's recurring
+  loop glyph on large buildings, one of them the DoubleTree), witness
+  conflicts, printed subdivisions of a single OSM polygon, and
+  buildings OSM already tags with a different `building:levels` all
+  stay in the queue, as in the pilot.
+
 ## Open questions
 
 - Pencil sheets (teams 1, 3, 4) are fainter; transcription confidence will
