@@ -1,0 +1,82 @@
+id,team,sector,x_pct,y_pct,type,reading,confidence,comment
+N1,1,B1,10.2,15.1,level,1,high,long west building part 1
+N2,1,B1,17.7,16.7,level,2,high,Lao digit; part 2
+N3,1,B1,38,22.5,note,(under construction),high,plus Lao inside the small building and an arrow labeled Construction pointing to it
+N4,1,B1,34.8,30.4,level,1,high,big building below the construction site
+N5,1,B1,7.2,37.8,other,scribbled star,low,margin mark
+N6,1,B1,63.1,10.7,level,1,high,row north of Rue Setthathirath 1 of 8 (west to east)
+N7,1,B1,65.9,12,level,2,high,Lao digit; row 2 of 8
+N8,1,B1,70.2,13.6,level,2,high,row 3 of 8
+N9,1,B1,73.8,14.8,level,3,high,row 4 of 8
+N10,1,B1,76.9,16.3,level,1,high,row 5 of 8
+N11,1,B1,79.9,16.7,level,2,high,Lao digit; row 6 of 8
+N12,1,B1,82.6,18,level,2,high,Lao digit; row 7 of 8
+N13,1,B1,85.3,19.8,level,1,high,row 8 of 8
+N14,1,B1,60.1,34.3,level,2,high,Lao digit; long building south of Setthathirath
+N15,1,B1,69.7,36.5,level,1,high,building east of N14
+N16,1,B1,82.3,30.8,level,3,high,north part of the building by Chemin Francois-Ngin
+N17,1,B1,79.9,36.1,level,5,high,south part of the same building
+N18,1,B1,22.3,41.9,level,3,high,building north-west centre
+N19,1,B1,33.9,44.4,level,2,high,Lao digit
+N20,1,B1,16.2,48.8,level,1,high,long building south-west
+N21,1,B1,26.7,53,level,2,high,Lao digit; small square building
+N22,1,B1,35.9,55.7,level,2,high,Lao digit; HAND-DRAWN box on open ground - a building missing from the printed map
+N23,1,B1,34.2,60.4,level,1,high,HAND-DRAWN box - second missing building
+N24,1,B1,29,66.4,level,2,high,Lao digit; hand-outlined trapezoid building
+N25,1,B1,13.7,58.5,level,2,high,Lao digit; west cluster
+N26,1,B1,11.9,66.4,level,2,high,Lao digit
+N27,1,B1,15.1,71.9,level,2,high,Lao digit
+N28,1,B1,26,74.8,level,2,high,Lao digit
+N29,1,B1,55.7,48.8,level,2,high,Lao digit; plus-shaped building
+N30,1,B1,44.6,57.9,level,4,high,centre-east cluster
+N31,1,B1,53.9,60.4,level,4,high
+N32,1,B1,43.2,66.9,level,3,high
+N33,1,B1,52.9,68.9,level,4,high,hand-outlined building
+N34,1,B1,38.4,71.9,level,2,high,Lao digit; hand-boxed small building
+N35,1,B1,37.5,78.2,level,2,high,Lao digit; hand-outlined L-shaped building
+N36,1,B1,43.2,72.3,level,2,high,narrow building
+N37,1,B1,57.5,79.7,level,unsure,low,small loop glyph in a tiny building
+N38,1,B1,75.1,42.3,level,4,high,Francois-Ngin column 1 of 5 (north to south)
+N39,1,B1,73.8,45.8,level,3,high,column 2 of 5
+N40,1,B1,71.6,48.8,level,2,high,Lao digit; column 3 of 5
+N41,1,B1,69.7,53,level,3,high,column 4 of 5
+N42,1,B1,68.2,57.9,level,2,high,column 5 of 5
+N43,1,B1,65.9,48.3,level,1,high,hand-outlined annex west of the column
+N44,1,B1,89.8,47.8,level,2,high,Lao digit; small building east
+N45,1,B1,84.7,54,level,4,high,small building east
+N46,1,B1,85.3,57.4,level,2,high,Lao digit
+N47,1,B1,63.1,61.6,level,4,high,hand-outlined building south-west cluster
+N48,1,B1,67.9,64.4,level,5,high
+N49,1,B1,66.7,71.3,level,5,high
+N50,1,B1,55.5,74.3,level,1,high
+N51,1,B1,81.3,61.6,level,5,high,south-east cluster
+N52,1,B1,79,65.9,level,3,high
+N53,1,B1,74.4,71.3,level,3,high
+N54,1,B1,77.3,69.9,level,4,high
+N55,1,B1,72.7,73.8,level,2,high,Lao digit
+N56,1,B1,70.5,75.3,note,5/19 (boxed) - under Construction,medium,boxed text with an under Construction note and arrow; the boxed text may be a date or a planned count - do not use as levels
+N57,1,B1,83.2,74.8,level,2,high,Lao digit
+N58,1,B1,82.3,77.2,level,2,high,Lao digit
+N59,1,B1,71.9,80.2,level,5,high,building south of the construction site
+N60,1,B1,73.8,85.7,level,2,high,Lao digit
+N61,1,B1,71.6,88.9,level,2,high,Lao digit
+N62,1,B1,65.5,85.8,level,6?,medium,FLAGGED tall cluster: bold Lao-style glyph in the hand-outlined building; far above the area pattern - verify before any use
+N63,1,B1,70.3,86.6,level,9?,low,FLAGGED: bold glyph in the same outlined building
+N64,1,B1,63.4,91.1,level,unsure,low,FLAGGED cluster: bold glyph in the building below
+N65,1,B1,48.9,87.4,level,10,high,FLAGGED: glyph is clearly 10 in a large hand-outlined building; either genuinely tall or a different quantity - verify before any use
+N66,1,B1,45.9,93.9,level,9?,low,FLAGGED: 9-like glyph in the strip below the 10 building
+N67,1,B1,31.3,95.4,level,2,high,south edge
+N68,1,B1,34.5,86.4,level,2,high,Lao digit
+N69,1,B1,37.2,84.9,level,1,high
+N70,1,B1,41.7,87.9,other,scribbled spiral,low,possibly a crossed-out digit beside N65
+N71,1,B1,86.2,79.7,level,2,high,Lao digit; far-east row 1 of 5 (north to south)
+N72,1,B1,85.9,84.4,level,2,high,Lao digit; row 2 of 5
+N73,1,B1,85.3,88.4,level,2,high,Lao digit; row 3 of 5
+N74,1,B1,84.1,91.8,level,2,high,Lao digit; row 4 of 5
+N75,1,B1,81.7,95.9,level,2,high,Lao digit; row 5 of 5
+N76,1,B1,22.1,85.7,level,2,high,Lao digit; south-west
+N77,1,B1,17.9,90.6,level,2,high,Lao digit
+N78,1,B1,19.7,93.9,level,2,high,Lao digit
+N79,1,B1,31.9,63.9,level,2,high,Lao digit; small building north-east of the trapezoid
+N80,1,B1,46.8,80.7,level,2,high,Lao digit; building north of the 10
+N81,1,B1,54.5,82.2,level,2,high,building east of the 10 cluster

@@ -34,6 +34,11 @@ record of how the data was produced.
    per-page baseline subtracted — a plain darkness threshold misses pencil).
    Result: 12 substantially annotated sector sheets; every sector covered
    by at least one team; 4 sectors covered by two teams (A2, A3, B2, B4).
+   *Correction from the transcription stage:* ink density only triages
+   attention — it must never decide that a sheet is empty. Two sheets the
+   count classed as sparse (team 2's B2, team 6's B4) proved on reading to
+   be complete surveys; team 6's B4 is the richest sheet of its sector.
+   Every candidate sheet was therefore read in full at 300 dpi.
 2. **Transcription.** Each annotated sheet is rendered at 300 dpi and read
    in overlapping crops. Every annotation is recorded with its position on
    the page (x %, y %), type (level / name / note / arrow / subdivision /
@@ -101,6 +106,42 @@ alternative (7); the south-block building is read by team 3 as a plain
 the MIMI block) are recorded in `transcription-team3-A2.md`. Two
 independent transcriptions of one sector turned out to be worth more
 than two transcriptions of two sectors: they calibrate each other.
+
+## Corpus complete (2026-12-01)
+
+All 12 annotated sheets are now transcribed (`data/`): the four
+two-witness sectors (A2, A3, B2, B4) and the four single-witness
+sectors (A1, A4, B1, B3). What the full corpus taught, beyond the pilot:
+
+- **Cross-checks calibrate, again.** B2 is the cleanest pair: on
+  buildings both teams recorded, there is not one conflicting value —
+  a five-shop row agrees exactly (4/2/3/3/4) and at the same positions.
+  A3 pairs a levels writer with a *use* writer (Hotel, Guest house,
+  Spa, Parking, food garden): the sheets are complementary, not
+  redundant, and the use labels are uploadable data in their own right.
+- **Composite counts are sums.** Team 3's "1+4" and team 4's plain "5"
+  land on the same A3 building, confirming that "a+b" notations are
+  totals (which retroactively supports reading RUBY's "6+1" as 7).
+  Where one writer counts plainly and another compositely on the same
+  building (B4), the difference is a counting convention — rooftop or
+  partial floors in or out — to be normalised per building by the
+  editor, never averaged.
+- **State is data.** Writers recorded Demolished and Vacant (team 6),
+  "(under construction)" (teams 1 and 4), and their own uncertainty in
+  words ("unsure", with arrows). One writer wrote "Construction" and
+  crossed it out. Transcription keeps these as first-class rows; a
+  levels-only pass would have proposed floor counts for a demolished
+  building.
+- **Writers drew buildings the basemap does not have.** A shop drawn on
+  open ground in A4, two boxed buildings in B1 — surveyed reality that
+  exists on no printed polygon. These go to the editor as candidate new
+  footprints, not as level proposals.
+- **Outliers stay flagged.** The 7-floor prior held almost everywhere
+  (the A4 Hotel Building's main block is exactly 7). Against it stand a
+  clearly written "10" with 9/6-like neighbours in B1, an "11"-like
+  mark in A4, and a recurring loop glyph in B3's large buildings. All
+  are recorded as read and flagged; none becomes a `building:levels`
+  value without independent verification.
 
 ## Open questions
 

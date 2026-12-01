@@ -1,0 +1,29 @@
+id,team,sector,x_pct,y_pct,type,reading,confidence,comment
+M1,4,A4,36,14.2,name,Chao anouvong Stadium,high,plus Lao; written in the stadium grounds
+M2,4,A4,17.7,36.5,name,MOES.,high,plus Lao line; the building south-west by the stadium (Ministry of Education and Sports)
+M3,4,A4,11.1,40.3,level,4,high,MOES building
+M4,4,A4,11.1,48.3,level,1,high,long building south of MOES
+M5,4,A4,89.5,22.9,level,3,high,north-east building
+M6,4,A4,89.8,25.8,name,Government office,high,plus Lao; same building
+M7,4,A4,68.5,28.9,name,National Radio.,high,plus Lao; first radio building
+M8,4,A4,60.7,28.3,level,2,high,same building
+M9,4,A4,64.3,36.5,name,Public Hall,high,plus Lao
+M10,4,A4,56.5,39.9,level,1,high,Public Hall
+M11,4,A4,83.5,35.7,level,2,high,Lao digit; the south-east government office
+M12,4,A4,83.8,39.6,name,Gov. office,high,same building
+M13,4,A4,37.5,51.3,outline,hand-drawn shop (1),high,the writer DREW a small square on open ground east of Le Ky Huong Road with 1 and Shop plus Lao - a building missing from the printed map
+M14,4,A4,53.1,52.2,name,National Radio,medium,a second building so labeled south of M7
+M15,4,A4,52.5,55.6,level,4,medium,crossed-4 glyph; same building
+M16,4,A4,58.9,59.8,level,11?,low,FLAGGED: written like 11 beside a Hotel. label; implausible under the local height pattern; possibly a misread mark - do not use without verification
+M17,4,A4,72.4,47.3,level,4,high,crossed-4 glyph; the L-shaped government office
+M18,4,A4,81.7,46.3,name,Govt. office,high,plus Lao; same building
+M19,4,A4,88.9,53.2,name,Hotel.,high,plus Lao; small building east; no digit
+M20,4,A4,76.3,57.9,name,Spa (1 storey).,high,hand-drawn outline around the spa building; the count is given in words: 1 storey
+M21,4,A4,84.7,68.4,name,office Building.,high,plus Lao
+M22,4,A4,77.8,69.4,level,3,high,the office building
+M23,4,A4,65.2,72.9,name,Hotel Building,high,plus Lao along the street; the big subdivided complex
+M24,4,A4,37.4,61.8,level,4,high,hotel complex west part 1 (crossed-4 glyph)
+M25,4,A4,37.2,65.9,level,2,medium,west part 2 (loop glyph)
+M26,4,A4,33.9,73.8,level,4,high,west part 3 (crossed-4 glyph)
+M27,4,A4,29.3,77.9,level,3,medium,west part 4 (curl glyph)
+M28,4,A4,52.3,74,level,7,high,the Hotel Building main block; at the local height cap; a large hotel - credible but single witness
