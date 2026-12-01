@@ -159,6 +159,32 @@ the proposals, the methodology, and the review tool. Re-running the
 OSM check on a years-old fork still works, because the check asks OSM,
 not any project infrastructure.
 
+## Site structure and user journeys
+
+The published site serves two audiences, and its structure is
+designed journey-first — where the two journeys conflict, the second
+one wins, because the first user already knows the project and can
+find the tools; the second user has to be carried, or they drop off.
+
+**Journey 1 — the editor** (the organiser, uploading to OSM):
+review page → pick a sector → iD → check against OSM → work the
+queue. One click from the home page's "Do the upload work" card, and
+the review page is also in the top navigation of every page.
+
+**Journey 2 — the evaluator** (JICA staff, Lao counterparts, other
+communities judging "what did they do, and could we do it?"):
+home page (the story in five steps, the headline numbers) → the
+guide, *Can we do this in our city?* (what participants did, what the
+return trip takes, what you need, when it fits and when it doesn't) →
+results (the statistics) → method (auditable detail) → the raw data.
+Every step is one click from the previous one, the top navigation
+mirrors the same order, and no step requires reading a file listing
+or a JSON document.
+
+All pages share one layout and one stylesheet — no framework, no
+build beyond Jekyll itself — so the site reads as one document, not
+as a pile of files that happen to be hosted together.
+
 ## Current state (2026-12-02)
 
 - 12 annotated sheets transcribed and, where two teams covered a
@@ -169,8 +195,10 @@ not any project infrastructure.
 - Georeferencing fit RMS per sector: 3.2–6.9 m (the A2 pilot: 5.1 m).
 - Repository history: methodology + A2 reference implementation (PR
   #1), full transcription corpus (#2), transcription index (#3),
-  proposals for all sectors (#4) — merged. Statistics (#5) and the
-  static review page (#6) — awaiting the organiser's review.
+  proposals for all sectors (#4) — merged. Statistics, the static
+  review page, this document and the site redesign were consolidated
+  into a single follow-up pull request at the organiser's direction
+  (the site restructure rewrote files the individual PRs touched).
 - The editing session itself is the organiser's next step; this
   document will be wrong about the counts of *reflected* buildings as
   soon as it starts, which is exactly why reflected state is read from
