@@ -8,6 +8,11 @@ to OpenStreetMap.
   e.g. https://hfu.github.io/vvvv/src/team0.pdf
 - How the return trip works: [METHODOLOGY.md](METHODOLOGY.md)
 - Instructions for helper agents: [agent-prompts.md](agent-prompts.md)
+- Review page: [review.html](review.html) — the upload proposals with a
+  live check against OpenStreetMap. Self-contained static page: progress
+  is read back from OSM itself, and the browser's local storage holds
+  only editorial memos (skip marks and notes), with export/import and a
+  reset button.
 - Data produced so far: [data/](data/) — start at the
   [transcription index](data/index.md). An inventory of the annotated
   pages, the sector A2 reference implementation (team 0: transcription,

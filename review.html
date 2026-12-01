@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vientiane building:levels — review page</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; margin: 1rem auto; max-width: 62rem; padding: 0 1rem; line-height: 1.45; }
+  h1 { font-size: 1.3rem; }
+  .muted { opacity: .75; font-size: .9rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0; }
+  .chip { border: 1px solid #8888; border-radius: 999px; padding: .25rem .7rem; cursor: pointer; background: none; font: inherit; }
+  .chip[aria-pressed="true"] { background: #2b6cb0; color: #fff; border-color: #2b6cb0; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: .5rem; margin: .6rem 0; align-items: center; }
+  button.action { font: inherit; padding: .35rem .8rem; border-radius: .4rem; border: 1px solid #8888; background: none; cursor: pointer; }
+  button.action.primary { background: #2b6cb0; color: #fff; border-color: #2b6cb0; }
+  button.action.danger { border-color: #c5303088; color: #c53030; }
+  .bar { height: .6rem; background: #8883; border-radius: 999px; overflow: hidden; margin: .4rem 0 1rem; }
+  .bar > div { height: 100%; background: #38a169; width: 0%; transition: width .3s; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border-bottom: 1px solid #8884; padding: .35rem .4rem; text-align: left; vertical-align: top; }
+  .badge { border-radius: .3rem; padding: .05rem .45rem; font-size: .82rem; white-space: nowrap; }
+  .b-unknown { background: #8883; }
+  .b-done { background: #38a169; color: #fff; }
+  .b-pending { background: #dd6b20; color: #fff; }
+  .b-diff { background: #c53030; color: #fff; }
+  .b-skip { background: #718096; color: #fff; }
+  tr.skipped td { opacity: .55; }
+  input.note { width: 100%; min-width: 7rem; font: inherit; font-size: .88rem; }
+  .memo { white-space: nowrap; font-size: .85rem; }
+  h2 { font-size: 1.05rem; margin-top: 1.6rem; }
+  a { color: #2b6cb0; }
+</style>
+</head>
+<body>
+<h1>Vientiane building:levels — review page</h1>
+<p class="muted">
+  Proposals transcribed from the paper sheets of the 19 Nov 2026 workshop
+  (<a href="data/index.html">index</a> · <a href="METHODOLOGY.html">methodology</a> ·
+  <a href="data/statistics.html">statistics</a>).
+  Uploads are ordinary edits by the organiser in iD — this page never writes to OSM.
+</p>
+<p class="muted">
+  <strong>Where the truth lives:</strong> whether a building is done is read back from
+  OpenStreetMap itself (the “Check against OSM” button). This browser’s local storage
+  holds only editorial memos — skip marks and notes that OSM cannot store. Losing them
+  loses no progress; the check rebuilds the state from OSM.
+</p>
+
+<div class="chips" id="chips"></div>
+<div class="toolbar">
+  <button class="action primary" id="checkBtn">Check against OSM</button>
+  <span id="checkStatus" class="muted"></span>
+</div>
+<div class="bar"><div id="progressFill"></div></div>
+<p class="muted" id="progressText"></p>
+
+<h2>Proposals</h2>
+<table>
+  <thead><tr><th>Building (way)</th><th>levels</th><th>Conf.</th><th>Evidence</th><th>Status</th><th>Open</th><th>Memo (local only)</th></tr></thead>
+  <tbody id="propBody"></tbody>
+</table>
+
+<h2>Review queue</h2>
+<p class="muted">Held back by the pipeline: conflicts, exceptions, off-polygon readings, and name/note annotations. Resolve them by eye in iD; mark them here as a memo.</p>
+<table>
+  <thead><tr><th>Reading</th><th>Reason</th><th>Building</th><th>Open</th><th>Memo (local only)</th></tr></thead>
+  <tbody id="queueBody"></tbody>
+</table>
+
+<h2>Local memos</h2>
+<div class="toolbar">
+  <button class="action" id="exportBtn">Export memos (JSON)</button>
+  <button class="action" id="importBtn">Import memos (JSON)</button>
+  <input type="file" id="importFile" accept="application/json" hidden>
+  <button class="action danger" id="resetBtn">Reset local memos</button>
+</div>
+<p class="muted" id="memoInfo"></p>
+
+<script>
+"use strict";
+const SECTORS = ["A1","A2","A3","A4","B1","B2","B3","B4"];
+const LS_KEY = "vvvv-review-memos-v1";
+
+/* ---------- storage layer: local editorial memos only ---------- */
+const store = {
+  load() {
+    try {
+      const raw = localStorage.getItem(LS_KEY);
+      if (!raw) return { version: 1, memos: {} };
+      const data = JSON.parse(raw);
+      if (data.version !== 1 || typeof data.memos !== "object") return { version: 1, memos: {} };
+      return data;
+    } catch { return { version: 1, memos: {} }; }
+  },
+  save(data) { localStorage.setItem(LS_KEY, JSON.stringify(data)); },
+  reset() { localStorage.removeItem(LS_KEY); }
+};
+let memos = store.load();
+function setMemo(key, patch) {
+  memos.memos[key] = Object.assign({}, memos.memos[key], patch);
+  if (!memos.memos[key].skip && !memos.memos[key].resolved && !(memos.memos[key].note || "").trim())
+    delete memos.memos[key];
+  store.save(memos); renderMemoInfo();
+}
+function renderMemoInfo() {
+  const n = Object.keys(memos.memos).length;
+  document.getElementById("memoInfo").textContent =
+    n === 0 ? "No local memos stored in this browser."
+            : n + " memo entr" + (n === 1 ? "y" : "ies") + " stored in this browser (local storage key: " + LS_KEY + ").";
+}
+
+/* ---------- data ---------- */
+function dataUrl(sector) {
+  return sector === "A2" ? "data/team0-A2/proposals-team0-A2.json"
+                         : "data/proposals-" + sector + ".json";
+}
+let proposals = [], queue = [], currentSector = "ALL";
+const osmState = new Map(); // way -> {levels: string|null} after a check
+
+async function loadData() {
+  const parts = await Promise.all(SECTORS.map(async s => {
+    const res = await fetch(dataUrl(s));
+    if (!res.ok) throw new Error("failed to load " + s);
+    const d = await res.json();
+    return { s, proposals: d.proposals || [], queue: d.queue || [] };
+  }));
+  for (const { s, proposals: ps, queue: qs } of parts) {
+    for (const p of ps) proposals.push(Object.assign({ sector: s }, p));
+    qs.forEach((q, i) => queue.push(Object.assign({ sector: s, qid: s + ":" + i }, q)));
+  }
+}
+
+/* ---------- rendering ---------- */
+const $ = id => document.getElementById(id);
+function esc(t) { const d = document.createElement("div"); d.textContent = String(t ?? ""); return d.innerHTML; }
+function idLink(lat, lon, way) {
+  const base = "https://www.openstreetmap.org/edit";
+  const q = way ? "?way=" + way : "?lat=" + lat + "&lon=" + lon;
+  const anchor = (lat != null && lon != null) ? "#map=19/" + lat + "/" + lon : "";
+  return '<a href="' + base + q + anchor + '" target="_blank" rel="noopener">iD</a>';
+}
+function mapLink(lat, lon) {
+  return (lat != null && lon != null)
+    ? '<a href="https://www.openstreetmap.org/#map=19/' + lat + '/' + lon + '" target="_blank" rel="noopener">map</a>' : "";
+}
+function statusOf(p) {
+  const m = memos.memos["p:" + p.way];
+  if (m && m.skip) return ["skip", "skipped (memo)"];
+  const o = osmState.get(p.way);
+  if (!o) return ["unknown", "not checked"];
+  if (o.levels === String(p.value)) return ["done", "reflected in OSM"];
+  if (o.levels != null) return ["diff", "OSM has " + o.levels];
+  return ["pending", "not in OSM yet"];
+}
+function visible(list) { return currentSector === "ALL" ? list : list.filter(x => x.sector === currentSector); }
+
+function render() {
+  // chips
+  $("chips").innerHTML = ["ALL"].concat(SECTORS).map(s => {
+    const ps = s === "ALL" ? proposals : proposals.filter(p => p.sector === s);
+    const done = ps.filter(p => { const o = osmState.get(p.way); return o && o.levels === String(p.value); }).length;
+    return '<button class="chip" data-sector="' + s + '" aria-pressed="' + (currentSector === s) + '">' +
+           s + " · " + done + "/" + ps.length + "</button>";
+  }).join("");
+  for (const b of $("chips").querySelectorAll("button"))
+    b.addEventListener("click", () => { currentSector = b.dataset.sector; render(); });
+
+  // proposals
+  $("propBody").innerHTML = visible(proposals).map(p => {
+    const m = memos.memos["p:" + p.way] || {};
+    const [cls, label] = statusOf(p);
+    return "<tr" + (m.skip ? ' class="skipped"' : "") + ">" +
+      '<td><a href="https://www.openstreetmap.org/way/' + p.way + '" target="_blank" rel="noopener">' + p.way + "</a> <span class='muted'>" + p.sector + "</span></td>" +
+      "<td><strong>" + esc(p.value) + "</strong></td><td>" + esc(p.conf || "") + "</td>" +
+      "<td>" + esc((p.evidence || []).join(", ")) + "</td>" +
+      '<td><span class="badge b-' + cls + '">' + esc(label) + "</span></td>" +
+      "<td>" + idLink(p.lat, p.lon, p.way) + " · " + mapLink(p.lat, p.lon) + "</td>" +
+      '<td><label class="memo"><input type="checkbox" data-skip="' + p.way + '"' + (m.skip ? " checked" : "") + "> skip</label> " +
+      '<input class="note" data-note="p:' + p.way + '" placeholder="note" value="' + esc(m.note || "") + '"></td></tr>';
+  }).join("");
+
+  // queue
+  $("queueBody").innerHTML = visible(queue).map(q => {
+    const m = memos.memos["q:" + q.qid] || {};
+    const way = q.way ? '<a href="https://www.openstreetmap.org/way/' + q.way + '" target="_blank" rel="noopener">' + q.way + "</a>" : "<span class='muted'>—</span>";
+    return "<tr" + (m.resolved ? ' class="skipped"' : "") + ">" +
+      "<td>" + esc(q.reading ?? "") + " <span class='muted'>" + q.sector + "</span></td>" +
+      "<td>" + esc(q.reason || "") + "</td><td>" + way + "</td>" +
+      "<td>" + idLink(q.lat, q.lon, q.way) + " · " + mapLink(q.lat, q.lon) + "</td>" +
+      '<td><label class="memo"><input type="checkbox" data-resolved="' + q.qid + '"' + (m.resolved ? " checked" : "") + "> resolved</label> " +
+      '<input class="note" data-note="q:' + q.qid + '" placeholder="note" value="' + esc(m.note || "") + '"></td></tr>';
+  }).join("");
+
+  // memo event handlers
+  for (const c of document.querySelectorAll("[data-skip]"))
+    c.addEventListener("change", () => { setMemo("p:" + c.dataset.skip, { skip: c.checked }); render(); });
+  for (const c of document.querySelectorAll("[data-resolved]"))
+    c.addEventListener("change", () => { setMemo("q:" + c.dataset.resolved, { resolved: c.checked }); render(); });
+  for (const inp of document.querySelectorAll("[data-note]"))
+    inp.addEventListener("change", () => setMemo(inp.dataset.note, { note: inp.value }));
+
+  // progress (OSM-derived, for the visible sector)
+  const ps = visible(proposals);
+  const done = ps.filter(p => { const o = osmState.get(p.way); return o && o.levels === String(p.value); }).length;
+  $("progressFill").style.width = (ps.length ? (100 * done / ps.length) : 0) + "%";
+  $("progressText").textContent = osmState.size === 0
+    ? ps.length + " proposals shown. Not checked against OSM yet."
+    : done + " of " + ps.length + " proposals are reflected in OSM (per the last check).";
+  renderMemoInfo();
+}
+
+/* ---------- OSM check: the source of truth ---------- */
+async function fetchLevels(way) {
+  const res = await fetch("https://www.openstreetmap.org/api/0.6/way/" + way);
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error("OSM API " + res.status);
+  const xml = new DOMParser().parseFromString(await res.text(), "text/xml");
+  const tag = xml.querySelector('tag[k="building:levels"]');
+  return tag ? tag.getAttribute("v") : null;
+}
+async function checkOsm() {
+  const targets = visible(proposals);
+  $("checkBtn").disabled = true;
+  let done = 0, failed = 0;
+  const pool = targets.slice();
+  async function worker() {
+    while (pool.length) {
+      const p = pool.shift();
+      try { osmState.set(p.way, { levels: await fetchLevels(p.way) }); }
+      catch { failed++; }
+      done++;
+      $("checkStatus").textContent = "checking… " + done + "/" + targets.length + (failed ? " (" + failed + " failed)" : "");
+      if (done % 10 === 0) render();
+    }
+  }
+  await Promise.all(Array.from({ length: 6 }, worker));
+  $("checkStatus").textContent = "checked " + new Date().toLocaleTimeString() + (failed ? " — " + failed + " requests failed, retry to fill in" : "");
+  $("checkBtn").disabled = false;
+  render();
+}
+
+/* ---------- toolbar ---------- */
+$("checkBtn").addEventListener("click", checkOsm);
+$("exportBtn").addEventListener("click", () => {
+  const blob = new Blob([JSON.stringify(memos, null, 1)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "vvvv-review-memos.json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+});
+$("importBtn").addEventListener("click", () => $("importFile").click());
+$("importFile").addEventListener("change", async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try {
+    const data = JSON.parse(await f.text());
+    if (data.version !== 1 || typeof data.memos !== "object") throw new Error("format");
+    memos = data; store.save(memos); render();
+  } catch { alert("That file is not a vvvv review-memo export."); }
+  e.target.value = "";
+});
+$("resetBtn").addEventListener("click", () => {
+  if (!confirm("Delete all local memos (skip marks, resolved marks, notes) stored in this browser?\n\nProgress itself is safe: it is read back from OpenStreetMap by the check.")) return;
+  store.reset(); memos = store.load(); render();
+});
+
+/* ---------- go ---------- */
+loadData().then(render).catch(err => {
+  document.body.insertAdjacentHTML("beforeend", "<p>Failed to load proposal data: " + esc(err.message) + "</p>");
+});
+</script>
+</body>
+</html>
