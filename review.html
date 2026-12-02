@@ -49,16 +49,16 @@
 </header>
 <h1>Vientiane building:levels — review page</h1>
 <p class="muted">
-  The proposals, read from the paper sheets of the 19 Nov 2026 workshop
-  (<a href="data/index.html">data</a> · <a href="METHODOLOGY.html">method</a> ·
-  <a href="data/statistics.html">results</a>).
-  The organiser makes the edits in iD, by hand. This page never writes to OpenStreetMap.
+  Proposals transcribed from the paper sheets of the 19 Nov 2026 workshop
+  (<a href="data/index.html">index</a> · <a href="METHODOLOGY.html">methodology</a> ·
+  <a href="data/statistics.html">statistics</a>).
+  Uploads are ordinary edits by the organiser in iD — this page never writes to OSM.
 </p>
 <p class="muted">
-  <strong>Progress lives in OpenStreetMap, not here.</strong> The “Check against OSM”
-  button reads each building's current value from OpenStreetMap and shows what is done.
-  This browser's local storage holds only your own memos — skip marks and notes.
-  If you lose them, you lose no progress. Run the check, and the state is back.
+  <strong>Where the truth lives:</strong> whether a building is done is read back from
+  OpenStreetMap itself (the “Check against OSM” button). This browser’s local storage
+  holds only editorial memos — skip marks and notes that OSM cannot store. Losing them
+  loses no progress; the check rebuilds the state from OSM.
 </p>
 
 <div class="chips" id="chips"></div>
@@ -71,12 +71,12 @@
 
 <h2>Proposals</h2>
 <table>
-  <thead><tr><th>Building (way)</th><th>levels</th><th>Conf.</th><th>Evidence</th><th>Image</th><th>Status</th><th>Open</th><th>Memo (local only)</th></tr></thead>
+  <thead><tr><th>Building (way)</th><th>levels</th><th>Conf.</th><th>Evidence</th><th>Status</th><th>Open</th><th>Memo (local only)</th></tr></thead>
   <tbody id="propBody"></tbody>
 </table>
 
 <h2>Review queue</h2>
-<p class="muted">These readings were held back: conflicts, unclear glyphs, readings outside every building, and names or notes. Check them by eye in iD. Mark them here as a memo.</p>
+<p class="muted">Held back by the pipeline: conflicts, exceptions, off-polygon readings, and name/note annotations. Resolve them by eye in iD; mark them here as a memo.</p>
 <table>
   <thead><tr><th>Reading</th><th>Reason</th><th>Building</th><th>Open</th><th>Memo (local only)</th></tr></thead>
   <tbody id="queueBody"></tbody>
@@ -188,8 +188,6 @@ function render() {
       '<td><a href="https://www.openstreetmap.org/way/' + p.way + '" target="_blank" rel="noopener">' + p.way + "</a> <span class='muted'>" + p.sector + "</span></td>" +
       "<td><strong>" + esc(p.value) + "</strong></td><td>" + esc(p.conf || "") + "</td>" +
       "<td>" + esc((p.evidence || []).join(", ")) + "</td>" +
-      '<td><a href="data/snippets/way' + p.way + '.jpg" target="_blank" rel="noopener">' +
-      '<img src="data/snippets/way' + p.way + '.jpg" alt="handwriting for way ' + p.way + '" loading="lazy" width="72" onerror="this.parentElement.style.display=\'none\'"></a></td>' +
       '<td><span class="badge b-' + cls + '">' + esc(label) + "</span></td>" +
       "<td>" + idLink(p.lat, p.lon, p.way) + " · " + mapLink(p.lat, p.lon) + "</td>" +
       '<td><label class="memo"><input type="checkbox" data-skip="' + p.way + '"' + (m.skip ? " checked" : "") + "> skip</label> " +

@@ -1,226 +1,226 @@
-# Design — returning paper notes to OpenStreetMap
+# Design — returning paper annotations to OpenStreetMap
 
-*What this project is. How it is built. What it is for. What you can
-do with it. Written 2026-12-02, after all sheets were processed.
-Detail: [METHODOLOGY.md](METHODOLOGY.md).
-Numbers: [data/statistics.md](data/statistics.md).*
+*What this repository is, how it is put together, what it is for, and
+what you can do with it. Written 2026-12-02, after the full corpus was
+processed. The method in detail: [METHODOLOGY.md](METHODOLOGY.md).
+The numbers: [data/statistics.md](data/statistics.md).*
 
-## In one paragraph
+## What happened, in one paragraph
 
 On 19 November 2026, a field mapping workshop in Vientiane, Laos
-(JICA Laos Office) sent teams out with printed paper maps, made by
+(JICA Laos Office, WUCAS-related) sent participant teams out with
+printed paper atlases produced by
 [Zukaku](https://github.com/dwg7/zukaku). The teams wrote what they
-found on the paper: mostly building floor counts, also names, uses,
-and building states. Eight sectors, around Chao Anouvong Stadium.
-The sheets were scanned. This repository is the return trip: it holds
-all the work that carries the handwriting back into OpenStreetMap, as
-normal edits by the organiser, under his own account.
+found on the ground — mostly building floor counts (`building:levels`),
+plus names, uses and building states — directly onto the paper, across
+eight sectors (A1–A4, B1–B4) around Chao Anouvong Stadium. The sheets
+were scanned, and this repository is the return trip: everything needed
+to carry the handwriting back into OpenStreetMap, as ordinary,
+accountable edits by the workshop organiser.
 
-## Three goals
+## What it aims at
 
-1. **Put the field knowledge on the map.** Paper notes fade and get
-   lost. In OpenStreetMap, they help everyone. The output of all this
-   work is simple on purpose: 118 buildings get a `building:levels`
-   value.
-2. **A person answers for each edit.** No program uploads anything.
-   A person opens each building in the iD editor, checks the
-   evidence, and types the value. The tools prepare, check, and
-   track. They never edit.
-3. **Keep the whole project in the open, for a long time.** Data,
-   documents, and the review tool all live in this repository, on
-   GitHub Pages. No outside service holds any part of the work.
-   Anyone can pick it up from here: a participant, a new maintainer,
-   or the organiser years from now. A fork copies everything.
+1. **Return the field knowledge to the map.** Paper annotations are
+   perishable; OSM is where they become useful to everyone. The output
+   of the whole pipeline is deliberately boring: 118 buildings get a
+   `building:levels` value.
+2. **Keep a human accountable for every edit.** Nothing here uploads
+   automatically. A person opens each building in iD, looks at the
+   evidence, and types the value under their own account. The tooling
+   prepares, cross-checks and tracks — it never edits.
+3. **Complete itself in the open, for the long term.** Data, documents
+   and the review tool all live in this repository and are served by
+   GitHub Pages. No external service holds any part of the workflow,
+   so anyone — a participant, a future maintainer, the organiser years
+   from now — can pick the work up from the repository alone, and a
+   fork carries the whole thing.
 
-## How the parts fit
+## The shape of the whole thing
 
 ```
 paper sheets (8 sectors, 7 teams)
   │  scan
   ▼
 src/team0.pdf … team6.pdf
-  │  read the handwriting, sheet by sheet (12 sheets with writing)
+  │  transcription at 300 dpi, sector by sector (12 annotated sheets)
   ▼
-data/…/transcription-*.csv     504 notes, 399 of them floor counts
-  │  place each note on the map: one shared print scale and rotation
-  │  for all pages, plus one shift per sector, set by street corners
-  │  with names. Check: a written shop name must land on the building
-  │  that OpenStreetMap knows by that name.
+data/…/transcription-*.csv        504 annotations, 399 of them floor counts
+  │  georeferencing: one atlas-wide linear part (print scale/rotation)
+  │  + a per-sector translation fitted on named street junctions,
+  │  validated by name hits (a handwritten shop name must land on the
+  │  building OSM knows by that name)
   ▼
-data/match-<sector>.json       every reading, placed on the map
-  │  match to OpenStreetMap buildings; apply the queue rules below
+data/match-<sector>.json          every reading, placed on the map
+  │  matching against OSM building polygons + the queue rules below
   ▼
-data/proposals-<sector>.json   118 proposals + 210 queue items
-  │  review page: pick a row, open iD, type the value
+data/proposals-<sector>.json      118 proposals + 210 queue items
+  │  review page: pick a row, open it in iD, type the value
   ▼
-OpenStreetMap                  edited by the organiser, by hand
-  │  the review page reads each building's current value back
+OpenStreetMap                     edited by the organiser, by hand
+  │  review page reads each way's current building:levels back
   ▼
-progress                       read from OSM; stored nowhere
+progress                          derived from OSM, stored nowhere
 ```
 
-## The decisions that matter
+## The design decisions that matter
 
-### OpenStreetMap is the record of progress
+### OSM is the source of truth for progress
 
-The review page does not store "done". Its check button reads each
-building's current `building:levels` from the OpenStreetMap API. Then
-it shows one of three states: *reflected* (OSM has the proposed
-value), *not yet* (OSM has no value), or *different* (OSM has another
-value — a person should look). Delete all local files, and progress
-is still there. Run the check again. This is what makes the static
-review page possible.
+The review page never records "done" anywhere. Its check button reads
+each building's current `building:levels` from the OSM API and derives
+the state live: *reflected* (OSM has the proposed value), *not yet*
+(no value), *different* (OSM has another value — a human should look).
+Delete every local file and the progress is still fully recoverable:
+run the check again. This is what makes the static page below possible
+at all.
 
-### Local storage holds notes, not progress
+### Local storage is for editorial memos only
 
-One thing OpenStreetMap cannot hold: the editor's own working notes.
-"Skip this one." "Solved — it was the annexe." The static review page
-keeps only these notes, in the browser's local storage. Three buttons
-keep this honest:
+The one thing OSM cannot store is the editor's own working notes:
+"skip this one", "resolved, it was the annexe", a free-text note. The
+static review page keeps exactly those, and nothing else, in the
+browser's local storage — behind a small storage layer, with three
+buttons that make the arrangement honest:
 
-- **Export / import (JSON)** — save the notes, or move them to
+- **Export / import (JSON)** — back the memos up, or carry them to
   another browser.
-- **Reset** — delete all notes. A message first explains why this is
-  safe: progress is in OpenStreetMap, not here.
+- **Reset** — wipe all memos, with a confirmation that says plainly
+  why it is safe: progress lives in OSM, not here.
 
-### If it is not clear, it goes to the queue
+### Queue, don't guess
 
-A reading becomes a proposal only when the material is clear.
-All else goes to the review queue, each item with its reason:
-readings of 8 or more (buildings here are at most about seven
-floors); glyphs we could not read; two teams giving different
-values; one OSM building with several printed parts; readings that
-land outside every building (we record the nearest building and the
-distance); buildings that already have a different value in OSM.
-210 items are in the queue. The
-[statistics page](data/statistics.md) lists them by reason.
-A queue item is not a failure. It means: a person should look at this
-one, with the sheet and the map side by side.
+A reading becomes a proposal only when the material settles it.
+Everything else goes to the review queue *with its reason attached*:
+readings of 8+ (the local height limit is about 7 floors), unreadable
+glyphs, witnesses disagreeing, one OSM building carrying several
+printed subdivisions, readings that land off any building polygon
+(the nearest building and its distance are recorded), and buildings
+OSM already tags with a different value. 210 items are queued; the
+breakdown by reason is in the statistics page. A queue item is not a
+failure — it is the pipeline saying "a human should look at this one
+with the sheet and the map side by side".
 
-### Counting rules are part of the data
+### Counting conventions are part of the data
 
-- Notes like `6+1` count as a **sum**. Two teams covered some
-  buildings on their own, and their readings confirm this rule.
-- Some teams counted in different ways (one total, or a split like
-  `3+1`). We set one value per building, by hand. We never averaged.
-- Before counting, we merged the proposals of all sectors and
-  checked them against each other. That check caught one conflict
-  across sectors: the Culture Hall — 4 floors on A3's sheets, 1 on
-  B3's sheet. Both values went to the queue. Neither is proposed.
+- Composite notations (`6+1`, `3+1`) count as their **sum** — confirmed
+  where two teams independently covered the same building.
+- Where teams counted differently (single totals vs composite splits,
+  notably B4), each building is normalised individually, never averaged.
+- Proposals from all sectors are merged and cross-checked before
+  counting; that merge caught the one cross-sector conflict
+  (the Culture Hall: 4 floors from A3's sheets, 1 from B3's — demoted
+  to the queue, neither value proposed).
 
-### Every value can be traced back
+### Evidence stays attached
 
-Each proposal names the note numbers it came from. So any value leads
-back to one line in a CSV file, and to one mark on a scanned sheet.
-Each row of the review page also shows a small image of the
-handwriting: one JPG per proposal building, in `data/snippets/`,
-named by OSM way ID.
+Every proposal carries the note IDs of the transcription rows it came
+from, so any value can be traced back to a line in a CSV and a mark on
+a scanned sheet. In the organiser's working review page (below), each
+row also shows a cropped image snippet of the handwriting itself.
 
-## Two review pages
+## The two review pages
 
-The same work exists in two places, on purpose:
+The same workflow exists twice, on purpose:
 
 | | Working review page | Static review page (`review.html`) |
 |---|---|---|
-| Where | The organiser's AI assistant service | This repository, on GitHub Pages |
-| State | Stored on that service | None — read from OSM; notes in local storage |
-| Images of handwriting | Yes, cut from the scans | Yes — the same images, in `data/snippets/` |
-| Life | While the organiser uses that service | As long as this repository exists |
+| Where | the organiser's AI assistant environment | this repository, via GitHub Pages |
+| State | server-side, in that environment | none — derived from OSM; memos in local storage |
+| Evidence snippets | yes, cropped from the scans | no — note IDs + the scanned PDFs |
+| Lifetime | while the organiser uses that environment | as long as the repository exists |
 
-The working page came first. The static page is the long-term form:
-the same loop — pick, open iD, check — in one HTML file, with no
-dependencies. The project does not need any one assistant or service
-to stay finishable.
-
-## Site structure and user journeys
-
-This site serves two kinds of users. Its structure follows their
-journeys. When the two journeys conflict, the second one wins. The
-first user knows the project and can find the tools. The second user
-must be guided, step by step, or they leave.
-
-**Journey 1 — the editor** (the organiser, uploading to OSM):
-review page → pick a sector → iD → check against OSM → work the
-queue. The review page is one click from the home page, and it is in
-the top menu of every page.
-
-**Journey 2 — the evaluator** (JICA staff, Lao counterparts, other
-communities): they ask, "What did they do? Can we do it too?"
-Home page (the story in five steps, the main numbers) → the guide,
-*Can we do this in our city?* → results → method → the raw data.
-Each step is one click from the step before. No step asks them to
-read a file list or a JSON file. The top menu follows the same order.
-
-**One language: simple English.** All pages are in English, and the
-English is kept simple and to the point. English is the one language
-all readers share — Lao counterparts and Japanese staff alike — and
-simple English is faster and safer to read for everyone. We do not
-mix two languages on the site: copies in two languages always drift
-apart, and that breaks trust.
-
-All pages share one layout and one style sheet. No framework. The
-site reads as one document, not as a pile of files.
+The working page came first and is where the bulk editing session was
+prepared. The static page is the long-term form: it is the same pick →
+iD → check loop, re-implemented as one dependency-free HTML file, so
+the project does not depend on any particular assistant or service to
+remain completable.
 
 ## What you can do with this
 
-**If you are the editor:**
-1. Open the review page. Pick a sector.
-2. For each proposal: open the building in iD from the row's link.
-   Check the evidence. Type `building:levels`. Save, with a changeset
-   comment that names the workshop and this repository.
-3. Press "Check against OSM". Rows turn to *reflected* as your edits
-   appear. Then work through the queue, by eye. Mark skip / solved
-   and notes as local memos.
-4. Export the memos if you change machines.
+**As the editor (the intended workflow):**
+1. Open the review page and choose a sector.
+2. For each proposal: open the building in iD from the row's link,
+   compare the sheet evidence, type `building:levels`, save with a
+   changeset comment naming the workshop and this repository.
+3. Press "Check against OSM" — rows turn to *reflected* as OSM picks
+   up the edits. Work through the queue afterwards, resolving items by
+   eye; mark skip/resolved and notes as local memos as you go.
+4. Export the memos if you switch machines.
 
-**If you are a reader:** start at the
-[transcription index](data/index.md). It leads to the readings of
-every sheet. The [statistics page](data/statistics.md) sums up what
-the material added. The match files give the place of every reading,
-so anyone can study the material again, or match it against a newer
-copy of OpenStreetMap, without reading the sheets again.
+**As a reader:** the transcription index (`data/index.md`) leads to
+every sheet's readings; the statistics page summarises what the
+material added; the match files give every reading's coordinates, so
+the corpus can be re-analysed or re-matched against a newer OSM
+extract without redoing the transcription.
 
-**If you maintain this later, or fork it:** you need nothing outside
-this repository — scans, readings, matches, proposals, method, and
-the review tool are all here. The OSM check still works years later,
-because it asks OpenStreetMap, not this project.
+**As a future maintainer or a fork:** everything needed is in the
+repository — scans, transcriptions, the fitted transforms' outputs,
+the proposals, the methodology, and the review tool. Re-running the
+OSM check on a years-old fork still works, because the check asks OSM,
+not any project infrastructure.
 
-## State of the work (2026-12-02)
+## Site structure and user journeys
 
-- 12 sheets with writing, all read. Where two teams covered one
-  sector, readings were checked against each other. 504 notes;
-  399 floor-count readings.
-- **118 proposals**: 118 different buildings, none with a value in
-  OSM today. 97 high confidence, 21 medium. Mean 2.77 floors.
-  No value of 7 or more is proposed. **210 queue items.**
-- Fit error per sector: 3.2–6.9 m. The A2 test sector: 5.1 m.
-- History: method + A2 test case (PR #1), all transcriptions (#2),
-  index (#3), proposals for all sectors (#4), statistics (#5),
-  static review page (#6) — merged. This document and the site
-  redesign were added after, at the organiser's direction.
-- Next step: the organiser's editing session. This document does not
-  count "reflected" buildings. That number changes as soon as the
-  session starts — one more reason to read it from OSM, and never
-  write it down here.
+The published site serves two audiences, and its structure is
+designed journey-first — where the two journeys conflict, the second
+one wins, because the first user already knows the project and can
+find the tools; the second user has to be carried, or they drop off.
 
-## Limits and open questions
+**Journey 1 — the editor** (the organiser, uploading to OSM):
+review page → pick a sector → iD → check against OSM → work the
+queue. One click from the home page's "Do the upload work" card, and
+the review page is also in the top navigation of every page.
 
-- **Sector A4 rests on one control point.** Its shift has no error
-  measure. We checked its 3 proposals against the handwriting and
-  against named buildings. Still, take the most care with A4 in iD.
-- **Sector B1 has small buildings.** Only 40% of its readings landed
-  inside a building. Its queue is long, but most items miss by only a
-  few metres.
-- **The handwriting images cover the proposals only.** All 118
-  proposal buildings have their image in `data/snippets/`. The 210
-  queue items do not; their evidence is the note numbers and the
-  scanned PDFs. Queue images can be added in the same way if a later
-  editing session needs them.
-- **The south half of B2 has no witnesses.** Both teams left the
-  market blocks blank. We record the area as not surveyed, not as
-  empty.
-- **An idea for Zukaku:** the atlas area is fully set by the picker's
-  URL fragment. If that text were printed on the atlas cover page, a
-  scan could be placed on the map from the fragment alone — no
-  control points needed. (Open question: does the organiser still
-  have this workshop's picker URL?)
+**Journey 2 — the evaluator** (JICA staff, Lao counterparts, other
+communities judging "what did they do, and could we do it?"):
+home page (the story in five steps, the headline numbers) → the
+guide, *Can we do this in our city?* (what participants did, what the
+return trip takes, what you need, when it fits and when it doesn't) →
+results (the statistics) → method (auditable detail) → the raw data.
+Every step is one click from the previous one, the top navigation
+mirrors the same order, and no step requires reading a file listing
+or a JSON document.
+
+All pages share one layout and one stylesheet — no framework, no
+build beyond Jekyll itself — so the site reads as one document, not
+as a pile of files that happen to be hosted together.
+
+## Current state (2026-12-02)
+
+- 12 annotated sheets transcribed and, where two teams covered a
+  sector, cross-checked. 504 annotations; 399 floor-count readings.
+- **118 proposals** (118 distinct buildings, all currently untagged in
+  OSM; 97 high / 21 medium confidence; mean 2.77 floors; nothing of
+  7+ proposed) and **210 queue items**.
+- Georeferencing fit RMS per sector: 3.2–6.9 m (the A2 pilot: 5.1 m).
+- Repository history: methodology + A2 reference implementation (PR
+  #1), full transcription corpus (#2), transcription index (#3),
+  proposals for all sectors (#4) — merged. Statistics, the static
+  review page, this document and the site redesign were consolidated
+  into a single follow-up pull request at the organiser's direction
+  (the site restructure rewrote files the individual PRs touched).
+- The editing session itself is the organiser's next step; this
+  document will be wrong about the counts of *reflected* buildings as
+  soon as it starts, which is exactly why reflected state is read from
+  OSM and never written down here.
+
+## Known limitations and open questions
+
+- **A4's fit rests on a single control point** (translation only, no
+  residual). Its 3 proposals were verified against their handwriting
+  snippets and named-building hits, but the sector deserves the most
+  care in iD.
+- **B1's buildings are small**; only 40% of its readings landed inside
+  a polygon. Its queue is long but shallow — most near-misses are a
+  few metres from an edge.
+- **Evidence snippets are not in this repository.** The cropped
+  handwriting images live only in the working review page; publishing
+  them here too would close the last gap in self-containment.
+- **B2's southern half (the market blocks) has no witnesses** — both
+  teams left it blank. It is recorded as unsurveyed, not as empty.
+- **Zukaku, looking forward:** the atlas range selection lives
+  entirely in the picker URL's fragment. Printing that string on the
+  atlas overview page would let a scan be georeferenced from the
+  fragment alone, with no control points at all. (Whether the original
+  picker URL from this workshop survives is an open question for the
+  organiser's files.)
