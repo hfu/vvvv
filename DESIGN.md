@@ -112,8 +112,9 @@ one, with the sheet and the map side by side.
 
 Each proposal names the note numbers it came from. So any value leads
 back to one line in a CSV file, and to one mark on a scanned sheet.
-In the organiser's working review page, each row also shows a small
-image of the handwriting.
+Each row of the review page also shows a small image of the
+handwriting: one JPG per proposal building, in `data/snippets/`,
+named by OSM way ID.
 
 ## Two review pages
 
@@ -123,7 +124,7 @@ The same work exists in two places, on purpose:
 |---|---|---|
 | Where | The organiser's AI assistant service | This repository, on GitHub Pages |
 | State | Stored on that service | None — read from OSM; notes in local storage |
-| Images of handwriting | Yes, cut from the scans | No — note numbers, and the scanned PDFs |
+| Images of handwriting | Yes, cut from the scans | Yes — the same images, in `data/snippets/` |
 | Life | While the organiser uses that service | As long as this repository exists |
 
 The working page came first. The static page is the long-term form:
@@ -210,9 +211,11 @@ because it asks OpenStreetMap, not this project.
 - **Sector B1 has small buildings.** Only 40% of its readings landed
   inside a building. Its queue is long, but most items miss by only a
   few metres.
-- **The handwriting images are not in this repository yet.** They
-  live only in the working review page. Adding them here would close
-  the last gap in keeping everything in one place.
+- **The handwriting images cover the proposals only.** All 118
+  proposal buildings have their image in `data/snippets/`. The 210
+  queue items do not; their evidence is the note numbers and the
+  scanned PDFs. Queue images can be added in the same way if a later
+  editing session needs them.
 - **The south half of B2 has no witnesses.** Both teams left the
   market blocks blank. We record the area as not surveyed, not as
   empty.

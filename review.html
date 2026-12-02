@@ -71,7 +71,7 @@
 
 <h2>Proposals</h2>
 <table>
-  <thead><tr><th>Building (way)</th><th>levels</th><th>Conf.</th><th>Evidence</th><th>Status</th><th>Open</th><th>Memo (local only)</th></tr></thead>
+  <thead><tr><th>Building (way)</th><th>levels</th><th>Conf.</th><th>Evidence</th><th>Image</th><th>Status</th><th>Open</th><th>Memo (local only)</th></tr></thead>
   <tbody id="propBody"></tbody>
 </table>
 
@@ -188,6 +188,8 @@ function render() {
       '<td><a href="https://www.openstreetmap.org/way/' + p.way + '" target="_blank" rel="noopener">' + p.way + "</a> <span class='muted'>" + p.sector + "</span></td>" +
       "<td><strong>" + esc(p.value) + "</strong></td><td>" + esc(p.conf || "") + "</td>" +
       "<td>" + esc((p.evidence || []).join(", ")) + "</td>" +
+      '<td><a href="data/snippets/way' + p.way + '.jpg" target="_blank" rel="noopener">' +
+      '<img src="data/snippets/way' + p.way + '.jpg" alt="handwriting for way ' + p.way + '" loading="lazy" width="72" onerror="this.parentElement.style.display=\'none\'"></a></td>' +
       '<td><span class="badge b-' + cls + '">' + esc(label) + "</span></td>" +
       "<td>" + idLink(p.lat, p.lon, p.way) + " · " + mapLink(p.lat, p.lon) + "</td>" +
       '<td><label class="memo"><input type="checkbox" data-skip="' + p.way + '"' + (m.skip ? " checked" : "") + "> skip</label> " +
