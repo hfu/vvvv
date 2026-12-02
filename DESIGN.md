@@ -115,8 +115,9 @@ with the sheet and the map side by side".
 
 Every proposal carries the note IDs of the transcription rows it came
 from, so any value can be traced back to a line in a CSV and a mark on
-a scanned sheet. In the organiser's working review page (below), each
-row also shows a cropped image snippet of the handwriting itself.
+a scanned sheet. Each proposal row also shows a cropped image snippet
+of the handwriting itself: one JPG per proposal building, kept in
+`data/snippets/` and named by OSM way ID.
 
 ## The two review pages
 
@@ -126,7 +127,7 @@ The same workflow exists twice, on purpose:
 |---|---|---|
 | Where | the organiser's AI assistant environment | this repository, via GitHub Pages |
 | State | server-side, in that environment | none — derived from OSM; memos in local storage |
-| Evidence snippets | yes, cropped from the scans | no — note IDs + the scanned PDFs |
+| Evidence snippets | yes, cropped from the scans | yes — the same crops, in `data/snippets/` |
 | Lifetime | while the organiser uses that environment | as long as the repository exists |
 
 The working page came first and is where the bulk editing session was
@@ -213,9 +214,11 @@ as a pile of files that happen to be hosted together.
 - **B1's buildings are small**; only 40% of its readings landed inside
   a polygon. Its queue is long but shallow — most near-misses are a
   few metres from an edge.
-- **Evidence snippets are not in this repository.** The cropped
-  handwriting images live only in the working review page; publishing
-  them here too would close the last gap in self-containment.
+- **Evidence snippets cover the proposals only.** All 118 proposal
+  buildings have their handwriting crop in `data/snippets/`; the 210
+  queue items do not — their evidence is the note IDs and the scanned
+  PDFs. Crops for queue items can be added the same way if a future
+  editing session needs them.
 - **B2's southern half (the market blocks) has no witnesses** — both
   teams left it blank. It is recorded as unsurveyed, not as empty.
 - **Zukaku, looking forward:** the atlas range selection lives
