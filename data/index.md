@@ -1,17 +1,18 @@
-# Data — transcription index
+# Data — all the readings
 
-*New here? Start with the [home page](../README.md) for the story, or
-the [guide](../guide.md) if you are judging whether to run a workshop
-like this. This page is the raw material itself: every sheet's
-readings, sector by sector.*
+*New here? Start with the [home page](../README.md) for the story.
+Read the [guide](../guide.md) if you ask: can we run a workshop like
+this? This page is the raw material: the readings of every sheet,
+sector by sector.*
 
-Every annotated sheet from the Vientiane field mapping workshop
-(19 November 2026), transcribed and — where two teams covered the same
-sector — cross-checked. How to read these files, and how the readings
-were produced: [METHODOLOGY.md](../METHODOLOGY.md). The organiser's
-assistant (もち) transcribed all sheets on 2026-12-01 from 300 dpi
-renders; row-level CSVs carry each annotation's position on the page
-(x %, y %), type, literal reading, confidence and comment.
+We read every sheet with writing from the Vientiane field mapping
+workshop (19 November 2026). Where two teams covered the same sector,
+we checked their readings against each other. How to read these
+files, and how we made them: [METHODOLOGY.md](../METHODOLOGY.md).
+The organiser's assistant (もち) read all sheets on 2026-12-01, from
+300 dpi images. Each CSV row gives one note: its place on the page
+(x %, y %), its kind, the reading as written, a confidence, and a
+comment.
 
 - [Inventory of the annotated pages](inventory.md) ([CSV](inventory.csv))
 

@@ -1,102 +1,98 @@
-# Can we do this in our city? — a guide for counterparts
+# Can we do this in our city? — a guide
 
-*For JICA staff, Lao counterparts, and anyone else judging whether the
-Vientiane paper-map workshop is a model worth copying. Short answer:
-yes, if you can print paper maps and walk — the demanding part is not
-the workshop, it is the return trip afterwards, and this page is
-mostly about that.*
+*For JICA staff, Lao counterparts, and others who ask: can we copy
+this workshop? Short answer: yes, if you can print paper maps and
+walk. The workshop is the easy part. The work after the workshop —
+the return trip — is the part to plan for. This page is about that.*
 
-## What the participants actually did
+## What the participants did
 
-The workshop itself was deliberately low-tech. Teams of participants
-received printed paper atlases of their assigned sector, walked it,
-and wrote building floor counts, names and uses onto the paper with
-pens and pencils. Nobody needed a smartphone app, an OpenStreetMap
-account, mobile data, or charged batteries. Local knowledge did the
-work that matters most: the surveyors knew, for example, that
-buildings in this part of Vientiane do not exceed about seven floors —
-a fact that later caught misreadings no software could have caught
-on its own.
+The workshop used no new technology. Each team got a printed paper
+atlas of one sector. They walked the sector. They wrote floor counts,
+names, and uses on the paper, with pens and pencils.
 
-If your participants can walk the area and write numbers on paper,
-they can do this part. That is the point of the design.
+No smartphone app. No OpenStreetMap account. No mobile data. No
+batteries.
 
-## What happened after the workshop (the return trip)
+Local knowledge did the most important work. The teams knew that
+buildings in this part of Vientiane are at most about seven floors.
+Later, that one fact caught wrong readings that software alone would
+have missed.
 
-This is the part to budget for. In Vientiane it looked like this:
+If your participants can walk and write numbers on paper, they can do
+this part. That is the point.
+
+## The return trip: the work after the workshop
+
+Plan time and a person for this part. In Vientiane it went like this:
 
 | Step | Who did it | What it took |
 |---|---|---|
-| Scanning the 12 annotated sheets | Organiser | A office scanner, an afternoon |
-| Transcribing 504 annotations | AI assistants, from 300 dpi renders, following [published prompts](agent-prompts.md) | Machine time over ~2 days; every reading spot-checked against cross-team duplicates |
-| Cross-checking sectors covered by two teams | AI assistants + organiser's judgement on conventions | Included above |
-| Georeferencing readings onto OSM buildings | Software pipeline written for the purpose, validated by name matches | Included above |
-| Deciding the rules (what counts as settled, what goes to the queue) | Organiser | The human decisions in [Method](METHODOLOGY.md) |
-| Entering 118 values into OSM, checking the 210 queue items | Organiser, by hand, in the iD editor | A focused session with the [review page](review.html) |
-| Merging, publishing, documenting | Organiser | Small pull requests, each reviewed before merging |
+| Scan the 12 sheets with writing | Organiser | An office scanner, one afternoon |
+| Read 504 notes from the scans | AI assistants, with [published prompts](agent-prompts.md) | About two days of machine time; readings checked against the second team's readings |
+| Check sectors that two teams covered | AI assistants, with the organiser's decisions | Part of the same work |
+| Place readings on the map, match them to buildings | A small program, checked by name matches | Part of the same work |
+| Set the rules: what is clear, what goes to the queue | Organiser | Human decisions — see [Method](METHODOLOGY.md) |
+| Type 118 values into OpenStreetMap; check 210 queue items | Organiser, by hand, in the iD editor | One focused session, with the [review page](review.html) |
+| Publish and document the work | Organiser | Small steps, each checked before it went public |
 
-Two honest observations from this division of labour:
+Two honest points:
 
-- **The transcription and matching are automatable; the judgement is
-  not.** Deciding that composite notations (`6+1`) mean a sum, that a
-  reading of "10" in a seven-floor city is suspect, or that two teams
-  counted the same building differently — those calls were made by a
-  person who knew the place, and the system was built to *route*
-  uncertain cases to that person rather than decide them.
-- **In this instance the transcription was done by AI agents.** The
-  exact prompts are [published](agent-prompts.md) so the step can be
-  repeated or audited. The same work could be done by the participants
-  themselves in a follow-up session (typing their own sheets into a
-  spreadsheet is a good second workshop), or by volunteers — budget
-  days, not hours, if people do it by hand.
+- **Software can do the reading and matching. It cannot do the
+  judging.** Is `6+1` a sum? Is a reading of "10" wrong in a city of
+  seven-floor buildings? Did two teams count the same building in two
+  ways? A person who knows the place must decide. So the system sends
+  every hard case to that person. It does not decide alone.
+- **Here, AI assistants did the reading.** We published the
+  [exact prompts](agent-prompts.md), so anyone can check or repeat
+  that step. People can also do it: participants can type up their own
+  sheets in a second workshop, or volunteers can read them. By hand,
+  plan days, not hours.
 
 ## What you need
 
-- **A printable map of your area.** The atlases here were made with
-  [Zukaku](https://github.com/dwg7/zukaku), which builds them from
-  OpenStreetMap data. Your area needs reasonable OSM building coverage
-  to match readings against afterwards — check that first; it is the
-  one hard prerequisite.
-- **Printing** for one atlas per team (here: 8 sector booklets), plus
-  pens that survive fieldwork.
-- **A scanner** (a phone camera can substitute, with more
-  georeferencing error to manage).
-- **One organiser** who knows the area, holds an OSM account, and owns
-  the return trip: transcription, checking, uploading, documenting.
-  In Vientiane that role took parts of several days spread over two
-  weeks — the workshop day is the small part.
-- **A place to publish the working files.** Here it is this
-  repository: scans, transcriptions, proposals and the review tool
-  all live together, so the work can be inspected and continued by
-  others.
+- **A printed map of your area.** We used
+  [Zukaku](https://github.com/dwg7/zukaku). It builds paper atlases
+  from OpenStreetMap data. Check one thing first: your area needs
+  buildings in OpenStreetMap, so readings can be matched to them
+  later. This is the one hard need.
+- **Printing**: one atlas per team. Here, eight sector booklets. Pens
+  that work in the field.
+- **A scanner.** A phone camera can work, but positions get less
+  exact.
+- **One organiser.** A person who knows the area, has an
+  OpenStreetMap account, and owns the return trip: reading, checking,
+  uploading, documenting. In Vientiane this took parts of several
+  days, spread over two weeks. The workshop day is the small part.
+- **A place to publish the files.** Here, it is this website: scans,
+  readings, proposals, and the review tool in one place, open for
+  anyone to check and to continue.
 
-## What it costs, roughly
+## What it costs
 
-Printing and scanning are office costs. The software used is
-open-source throughout (Zukaku, OpenStreetMap, the iD editor, GitHub
-Pages). The real currency is the organiser's time on the return trip,
-and one editing session. There is no per-participant cost and no
-licence anything.
+Printing and scanning are normal office costs. All the software is
+free and open: Zukaku, OpenStreetMap, the iD editor, GitHub Pages.
+No licences. No cost per participant. The real cost is the
+organiser's time.
 
-## When this fits — and when it doesn't
+## When this fits, and when it does not
 
-**It fits if** your goal is ground-truth attributes (floor counts,
-names, uses) for an area people can walk; your participants are more
-comfortable with paper than with mapping apps; and someone is willing
-to own the return trip.
+**It fits if** you want ground facts — floor counts, names, uses —
+for an area people can walk; your participants like paper more than
+apps; and one person will own the return trip.
 
-**It fits less well if** you need the data in OSM the same day (the
-return trip here took days, deliberately — cross-checking is where
-the quality comes from), if the area's buildings are not yet in OSM at
-all (then a different, building-tracing workflow comes first), or if
-nobody can take the organiser role.
+**It does not fit if** you need the data in OpenStreetMap on the same
+day. Here the return trip took days, on purpose: the checking is
+where the quality comes from. It also does not fit if your area has
+no buildings in OpenStreetMap yet — then drawing the buildings comes
+first, with a different method. And it does not fit if nobody can be
+the organiser.
 
-## The results, so you can judge
+## Judge it by the results
 
-118 buildings received a floor count, from 399 floor-count readings,
-with 210 further readings held in a review queue for stated reasons
-rather than silently dropped or blindly uploaded. The full numbers
-are in [Results](data/statistics.md); the method is in
-[Method](METHODOLOGY.md), written to be audited; and the raw material
-— scans, transcriptions, proposals — is all in
-[Data](data/index.md). Judge it by those, not by this page.
+118 buildings got a floor count, from 399 floor-count readings.
+210 readings are in a review queue, each with a reason. We did not
+drop them in silence, and we did not upload them blind.
+See [Results](data/statistics.md) for the numbers,
+[Method](METHODOLOGY.md) for how we worked, and
+[Data](data/index.md) for the raw material.
