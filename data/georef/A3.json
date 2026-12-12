@@ -1,0 +1,66 @@
+{
+ "sector": "A3",
+ "status": "reference only; A sector unchanged",
+ "model": {
+  "type": "north-up, isotropic paper scale, per-sheet translation",
+  "m_per_pct_x": 1.655,
+  "m_per_pct_y": 2.34,
+  "rotation_deg": 0.0,
+  "E0_m": 31.73,
+  "N0_m": 248.83,
+  "origin": "E/N metres from lat 17.966, lon 102.606; E=E0+1.655*x_pct, N=N0-2.340*y_pct",
+  "scale_evidence": "10 m scale bar = 200.0 px at 400 ppi = 12.70 mm (56 sheets)"
+ },
+ "validation": {
+  "level_inside_old": {
+   "inside": 21,
+   "total": 31,
+   "pct": 67.7,
+   "stored_inside": 21,
+   "stored_pct": 67.7,
+   "inside_outside_agree_with_stored": 31
+  },
+  "level_inside_new": {
+   "inside": 28,
+   "total": 31
+  }
+ },
+ "control_points": [
+  {
+   "junction": "ຖະໜົນ ໜໍ່ແກ້ວກຸມມານ x ທະຫນົນສາມແສນໄທ",
+   "lat": 17.966974,
+   "lon": 102.6067287,
+   "x_pct": 27.47,
+   "y_pct": 60.27,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Chemin Hengboun x ຖະໜົນ ໜໍ່ແກ້ວກຸມມານ",
+   "lat": 17.9665381,
+   "lon": 102.606485,
+   "x_pct": 11.87,
+   "y_pct": 80.89,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Rue de Phnom Penh x Rue de Saigon",
+   "lat": 17.9677202,
+   "lon": 102.6064815,
+   "x_pct": 11.64,
+   "y_pct": 24.97,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Rue de Saigon x Rue du Puits",
+   "lat": 17.9682249,
+   "lon": 102.6067537,
+   "x_pct": 29.07,
+   "y_pct": 1.1,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  }
+ ]
+}
