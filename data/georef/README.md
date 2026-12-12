@@ -80,3 +80,39 @@ Temple remain a few metres outside their named ways.
 - B1 correction is larger than estimated: about +42 m east,
   -36 m north at sheet centre.
 - Overview/sector scale ratio is 4.887, not 5.
+
+## Final model adopted 2026-12-12 (organiser agreement)
+
+Seam enforcement exposed a scale error in the draft model above.
+With the scale-bar scale (k=1) a hard 4x2 edge-to-edge grid
+(frame pitch 142.2 x 200.3 m) drops B inside-rate from 188/237
+(independent translations, raster score) to 167/237, mainly B3/B4.
+Fitting one global scale factor k over the scale-bar m/% with the
+hard grid gives a sharp optimum at k=10/9 (m/% x 1.839, y 2.600;
+frame pitch 158.0 x 222.6 m): B 205/237 raster, all 8 sheets
+302/340. The 10/9 factor is empirical; it suggests the stored
+x_pct/y_pct are percentages of a frame about 90% of the page, not
+of the page itself. Rotation stays 0 (theta scan flat, best at 0).
+
+Grid origin (frame NW corner of A1) E=-273.31 m, N=238.45 m from
+lat 17.966/lon 102.606, fitted on all 8 sheets; A-sector files are
+unchanged. B origins are derived from the grid, so B seams are
+exact by construction (residual 0); the cost of the constraint at
+k=10/9 is nil against independent translations at the same scale
+(B independent 209-211/237 raster with 8 free parameters vs
+205/237 with 3).
+
+Per-team scan alignment was evaluated and not adopted:
+fitted per-team offsets gain at most 1 level reading (B2 50->51,
+B4 55->56) with inconsistent 0.5-4 m offsets, and corrections from
+the measured per-sheet frame position/skew make inside-rate worse
+(B1 64->62, B2 50->48 raster). Team differences under the old fit
+were mostly the old fit's error, not scan alignment.
+
+Final exact inside-rates (stored old -> final): B1 31->62/77,
+B2 43->49/52, B3 24->36/45, B4 49->55/63. Name checks: B2
+Culture Hall now inside, Mixay Temple 0.2 m outside; B4 ibis and
+Bank of Laos inside; B3 Hotel inside DoubleTree.
+data/match-B*.json and data/proposals-B*.json are replaced;
+match-B*.new.json / proposals-B*.new.json are superseded drafts.
+No OpenStreetMap writes were made.
