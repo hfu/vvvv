@@ -1,0 +1,66 @@
+{
+ "sector": "B4",
+ "status": "proposed replacement, pending organiser agreement",
+ "model": {
+  "type": "north-up, isotropic paper scale, per-sheet translation",
+  "m_per_pct_x": 1.655,
+  "m_per_pct_y": 2.34,
+  "rotation_deg": 0.0,
+  "E0_m": 189.46,
+  "N0_m": 7.79,
+  "origin": "E/N metres from lat 17.966, lon 102.606; E=E0+1.655*x_pct, N=N0-2.340*y_pct",
+  "scale_evidence": "10 m scale bar = 200.0 px at 400 ppi = 12.70 mm (56 sheets)"
+ },
+ "validation": {
+  "level_inside_old": {
+   "inside": 48,
+   "total": 63,
+   "pct": 76.2,
+   "stored_inside": 49,
+   "stored_pct": 77.8,
+   "inside_outside_agree_with_stored": 62
+  },
+  "level_inside_new": {
+   "inside": 55,
+   "total": 63
+  }
+ },
+ "control_points": [
+  {
+   "junction": "ຖະໜົນ ເຊດຖາທິຣາດ x ຖະໜົນປາງຄໍາ",
+   "lat": 17.9642707,
+   "lon": 102.6078221,
+   "x_pct": 2.15,
+   "y_pct": 85.12,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "ຖະໜົນ ເຊດຖາທິຣາດ x ນ້ຳພຸ",
+   "lat": 17.9641519,
+   "lon": 102.6080581,
+   "x_pct": 17.25,
+   "y_pct": 90.74,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "ຖະໜົນປາງຄໍາ x ນ້ຳພຸ",
+   "lat": 17.9642439,
+   "lon": 102.6078035,
+   "x_pct": 0.96,
+   "y_pct": 86.39,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Thanon Pangkhām x ຖະໜົນປາງຄໍາ x ທະຫນົນສາມແສນໄທ",
+   "lat": 17.9658614,
+   "lon": 102.6089576,
+   "x_pct": 74.82,
+   "y_pct": 9.88,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  }
+ ]
+}

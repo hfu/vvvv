@@ -1,0 +1,39 @@
+{
+ "sector": "A4",
+ "status": "reference only; A sector unchanged",
+ "model": {
+  "type": "north-up, isotropic paper scale, per-sheet translation",
+  "m_per_pct_x": 1.655,
+  "m_per_pct_y": 2.34,
+  "rotation_deg": 0.0,
+  "E0_m": 204.06,
+  "N0_m": 241.19,
+  "origin": "E/N metres from lat 17.966, lon 102.606; E=E0+1.655*x_pct, N=N0-2.340*y_pct",
+  "scale_evidence": "10 m scale bar = 200.0 px at 400 ppi = 12.70 mm (56 sheets)"
+ },
+ "validation": {
+  "level_inside_old": {
+   "inside": 10,
+   "total": 15,
+   "pct": 66.7,
+   "stored_inside": 10,
+   "stored_pct": 66.7,
+   "inside_outside_agree_with_stored": 15
+  },
+  "level_inside_new": {
+   "inside": 15,
+   "total": 15
+  }
+ },
+ "control_points": [
+  {
+   "junction": "Le Ky Huong Road x ຖະຫນົນ ໄຜ່ໜາມ",
+   "lat": 17.9679283,
+   "lon": 102.6087052,
+   "x_pct": 49.84,
+   "y_pct": 11.86,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  }
+ ]
+}

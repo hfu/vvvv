@@ -1,0 +1,84 @@
+{
+ "sector": "B3",
+ "status": "proposed replacement, pending organiser agreement",
+ "model": {
+  "type": "north-up, isotropic paper scale, per-sheet translation",
+  "m_per_pct_x": 1.655,
+  "m_per_pct_y": 2.34,
+  "rotation_deg": 0.0,
+  "E0_m": 41.29,
+  "N0_m": 16.48,
+  "origin": "E/N metres from lat 17.966, lon 102.606; E=E0+1.655*x_pct, N=N0-2.340*y_pct",
+  "scale_evidence": "10 m scale bar = 200.0 px at 400 ppi = 12.70 mm (56 sheets)"
+ },
+ "validation": {
+  "level_inside_old": {
+   "inside": 24,
+   "total": 45,
+   "pct": 53.3,
+   "stored_inside": 24,
+   "stored_pct": 53.3,
+   "inside_outside_agree_with_stored": 45
+  },
+  "level_inside_new": {
+   "inside": 36,
+   "total": 45
+  }
+ },
+ "control_points": [
+  {
+   "junction": "ຖະໜົນ ມັນທາຕຸລາດ x ຖະໜົນ ເຊດຖາທິຣາດ",
+   "lat": 17.9649571,
+   "lon": 102.6063969,
+   "x_pct": 0.45,
+   "y_pct": 56.37,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Chemin Wat Xieng Ngeun x ຖະໜົນ ເຊດຖາທິຣາດ",
+   "lat": 17.9647047,
+   "lon": 102.6068956,
+   "x_pct": 32.37,
+   "y_pct": 68.31,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "ຖະໜົນ ເຊດຖາທິຣາດ x ຖະໜົນປາງຄໍາ",
+   "lat": 17.9643767,
+   "lon": 102.6075874,
+   "x_pct": 76.65,
+   "y_pct": 83.83,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "ຖະໜົນ ເຊດຖາທິຣາດ x ນ້ຳພຸ",
+   "lat": 17.9643585,
+   "lon": 102.6076277,
+   "x_pct": 79.23,
+   "y_pct": 84.69,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "ຖະໜົນ ເຊດຖາທິຣາດ x ຖະໜົນປາງຄໍາ",
+   "lat": 17.9642707,
+   "lon": 102.6078221,
+   "x_pct": 91.67,
+   "y_pct": 88.84,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "ຖະໜົນປາງຄໍາ x ນ້ຳພຸ",
+   "lat": 17.9642439,
+   "lon": 102.6078035,
+   "x_pct": 90.48,
+   "y_pct": 90.11,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  }
+ ]
+}

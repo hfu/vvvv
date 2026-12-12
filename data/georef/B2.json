@@ -1,0 +1,66 @@
+{
+ "sector": "B2",
+ "status": "proposed replacement, pending organiser agreement",
+ "model": {
+  "type": "north-up, isotropic paper scale, per-sheet translation",
+  "m_per_pct_x": 1.655,
+  "m_per_pct_y": 2.34,
+  "rotation_deg": 0.0,
+  "E0_m": -119.77,
+  "N0_m": 24.87,
+  "origin": "E/N metres from lat 17.966, lon 102.606; E=E0+1.655*x_pct, N=N0-2.340*y_pct",
+  "scale_evidence": "10 m scale bar = 200.0 px at 400 ppi = 12.70 mm (56 sheets)"
+ },
+ "validation": {
+  "level_inside_old": {
+   "inside": 43,
+   "total": 52,
+   "pct": 82.7,
+   "stored_inside": 43,
+   "stored_pct": 82.7,
+   "inside_outside_agree_with_stored": 52
+  },
+  "level_inside_new": {
+   "inside": 45,
+   "total": 52
+  }
+ },
+ "control_points": [
+  {
+   "junction": "ຖະໜົນ ຝລັ່ງຊົວງິນ x ຖະໜົນ ເຊດຖາທິຣາດ",
+   "lat": 17.9656335,
+   "lon": 102.6049952,
+   "x_pct": 8.06,
+   "y_pct": 27.96,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "ຖະໜົນ ເຊດຖາທິຣາດ x ຖະໜົນ ແຫ່ງບຸນນ້ອຍ",
+   "lat": 17.9654635,
+   "lon": 102.6053476,
+   "x_pct": 30.61,
+   "y_pct": 36.01,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "ຖະໜົນ ເຊດຖາທິຣາດ x ຖະໜົນ ໜໍ່ແກ້ວກຸມມານ",
+   "lat": 17.9652257,
+   "lon": 102.6058408,
+   "x_pct": 62.18,
+   "y_pct": 47.25,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "ຖະໜົນ ມັນທາຕຸລາດ x ຖະໜົນ ເຊດຖາທິຣາດ",
+   "lat": 17.9649571,
+   "lon": 102.6063969,
+   "x_pct": 97.77,
+   "y_pct": 59.96,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  }
+ ]
+}
