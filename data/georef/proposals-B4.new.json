@@ -1,0 +1,718 @@
+{
+ "proposals": [
+  {
+   "way": 1467624363,
+   "evidence": [
+    "J20"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "1"
+  },
+  {
+   "way": 239451833,
+   "evidence": [
+    "K42"
+   ],
+   "sector": "B4",
+   "current": "5",
+   "georef": "issue12-new",
+   "value": "5"
+  },
+  {
+   "way": 334736751,
+   "evidence": [
+    "J13",
+    "J14",
+    "K8",
+    "K9"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "3"
+  },
+  {
+   "way": 770829139,
+   "evidence": [
+    "J27"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "3"
+  },
+  {
+   "way": 772949256,
+   "evidence": [
+    "K33"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "3"
+  },
+  {
+   "way": 772949265,
+   "evidence": [
+    "K32"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "2"
+  },
+  {
+   "way": 772949266,
+   "evidence": [
+    "K27"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "3"
+  },
+  {
+   "way": 772949269,
+   "evidence": [
+    "K24"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "4"
+  },
+  {
+   "way": 772949272,
+   "evidence": [
+    "K16"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "4"
+  },
+  {
+   "way": 772949275,
+   "evidence": [
+    "K17"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "4"
+  },
+  {
+   "way": 772949276,
+   "evidence": [
+    "K18"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "5"
+  },
+  {
+   "way": 772949277,
+   "evidence": [
+    "K19"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "4"
+  },
+  {
+   "way": 772949278,
+   "evidence": [
+    "K20"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "2"
+  },
+  {
+   "way": 772949279,
+   "evidence": [
+    "J26"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "4"
+  },
+  {
+   "way": 773578378,
+   "evidence": [
+    "J9",
+    "K2",
+    "K3"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "2"
+  },
+  {
+   "way": 773578380,
+   "evidence": [
+    "J16"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "5"
+  },
+  {
+   "way": 773578385,
+   "evidence": [
+    "K11"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "5"
+  },
+  {
+   "way": 773578397,
+   "evidence": [
+    "J6"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "4"
+  },
+  {
+   "way": 773578406,
+   "evidence": [
+    "J5"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "1"
+  },
+  {
+   "way": 773578407,
+   "evidence": [
+    "J4"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "value": "1"
+  }
+ ],
+ "queue": [
+  {
+   "way": 340443015,
+   "evidence": [
+    "K43",
+    "K48",
+    "K49",
+    "K52",
+    "K53"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "1",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "way": 770829140,
+   "evidence": [
+    "K40"
+   ],
+   "sector": "B4",
+   "current": "5",
+   "georef": "issue12-new",
+   "readings": [
+    "7 + …"
+   ]
+  },
+  {
+   "way": 770829142,
+   "evidence": [
+    "K38",
+    "K44",
+    "K45",
+    "K47"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "way": 772945720,
+   "evidence": [
+    "K36"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "3+1"
+   ]
+  },
+  {
+   "way": 772949262,
+   "evidence": [
+    "K29",
+    "K30"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "3+1"
+   ]
+  },
+  {
+   "way": 772949264,
+   "evidence": [
+    "K23",
+    "K26"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "2+1 / 3?",
+    "4+1"
+   ]
+  },
+  {
+   "way": 772949273,
+   "evidence": [
+    "K25"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "3+1"
+   ]
+  },
+  {
+   "way": 773578376,
+   "evidence": [
+    "J12",
+    "K7"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "2",
+    "3+1"
+   ]
+  },
+  {
+   "way": 773578377,
+   "evidence": [
+    "J11",
+    "K6"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "2",
+    "unsure"
+   ]
+  },
+  {
+   "way": 773578389,
+   "evidence": [
+    "J18",
+    "J19",
+    "K12",
+    "K13"
+   ],
+   "sector": "B4",
+   "current": "2",
+   "georef": "issue12-new",
+   "readings": [
+    "3",
+    "3+1",
+    "4"
+   ]
+  },
+  {
+   "way": 773578390,
+   "evidence": [
+    "J8",
+    "K4"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "2",
+    "3+1"
+   ]
+  },
+  {
+   "way": 773578391,
+   "evidence": [
+    "K5"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "4+1"
+   ]
+  },
+  {
+   "way": 773578411,
+   "evidence": [
+    "J2",
+    "J3"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "2?"
+   ]
+  },
+  {
+   "way": 773578412,
+   "evidence": [
+    "J1"
+   ],
+   "sector": "B4",
+   "current": null,
+   "georef": "issue12-new",
+   "readings": [
+    "unsure"
+   ]
+  }
+ ],
+ "way_changes": [
+  {
+   "id": "J2",
+   "reading": "2?",
+   "old": [
+    "way/773578412"
+   ],
+   "new": "way/773578411"
+  },
+  {
+   "id": "J4",
+   "reading": "1",
+   "old": [
+    "way/773578414"
+   ],
+   "new": "way/773578407"
+  },
+  {
+   "id": "J5",
+   "reading": "1",
+   "old": [
+    "way/773578403"
+   ],
+   "new": "way/773578406"
+  },
+  {
+   "id": "J6",
+   "reading": "4",
+   "old": [
+    "way/773578396"
+   ],
+   "new": "way/773578397"
+  },
+  {
+   "id": "J8",
+   "reading": "2",
+   "old": [
+    "way/773578392"
+   ],
+   "new": "way/773578390"
+  },
+  {
+   "id": "J9",
+   "reading": "2",
+   "old": [
+    "way/773578391"
+   ],
+   "new": "way/773578378"
+  },
+  {
+   "id": "J11",
+   "reading": "unsure",
+   "old": [
+    "way/773578378"
+   ],
+   "new": "way/773578377"
+  },
+  {
+   "id": "J12",
+   "reading": "2",
+   "old": [
+    "way/773578377"
+   ],
+   "new": "way/773578376"
+  },
+  {
+   "id": "J13",
+   "reading": "3",
+   "old": [
+    "way/773578376"
+   ],
+   "new": "way/334736751"
+  },
+  {
+   "id": "J16",
+   "reading": "5",
+   "old": [
+    "way/334736751"
+   ],
+   "new": "way/773578380"
+  },
+  {
+   "id": "J18",
+   "reading": "3",
+   "old": [
+    "way/773578379"
+   ],
+   "new": "way/773578389"
+  },
+  {
+   "id": "J19",
+   "reading": "4",
+   "old": [
+    "way/773578380"
+   ],
+   "new": "way/773578389"
+  },
+  {
+   "id": "J20",
+   "reading": "1",
+   "old": [
+    "way/773578408"
+   ],
+   "new": "way/1467624363"
+  },
+  {
+   "id": "J26",
+   "reading": "4",
+   "old": [
+    "way/772949277"
+   ],
+   "new": "way/772949279"
+  },
+  {
+   "id": "J27",
+   "reading": "3",
+   "old": [
+    "way/772949278"
+   ],
+   "new": "way/770829139"
+  },
+  {
+   "id": "K2",
+   "reading": "2",
+   "old": [
+    "way/773578390"
+   ],
+   "new": "way/773578378"
+  },
+  {
+   "id": "K3",
+   "reading": "2",
+   "old": [
+    "way/773578391"
+   ],
+   "new": "way/773578378"
+  },
+  {
+   "id": "K4",
+   "reading": "3+1",
+   "old": [
+    "way/773578392"
+   ],
+   "new": "way/773578390"
+  },
+  {
+   "id": "K5",
+   "reading": "4+1",
+   "old": [
+    "way/773578393"
+   ],
+   "new": "way/773578391"
+  },
+  {
+   "id": "K6",
+   "reading": "2",
+   "old": [
+    "way/773578378"
+   ],
+   "new": "way/773578377"
+  },
+  {
+   "id": "K7",
+   "reading": "3+1",
+   "old": [
+    "way/773578377"
+   ],
+   "new": "way/773578376"
+  },
+  {
+   "id": "K8",
+   "reading": "3",
+   "old": [
+    "way/773578376"
+   ],
+   "new": "way/334736751"
+  },
+  {
+   "id": "K11",
+   "reading": "5",
+   "old": [
+    "way/773578381"
+   ],
+   "new": "way/773578385"
+  },
+  {
+   "id": "K12",
+   "reading": "3+1",
+   "old": [
+    "way/773578379"
+   ],
+   "new": "way/773578389"
+  },
+  {
+   "id": "K13",
+   "reading": "3+1",
+   "old": [
+    "way/773578379"
+   ],
+   "new": "way/773578389"
+  },
+  {
+   "id": "K16",
+   "reading": "4",
+   "old": [
+    "way/772949271"
+   ],
+   "new": "way/772949272"
+  },
+  {
+   "id": "K17",
+   "reading": "4",
+   "old": [
+    "way/772949273"
+   ],
+   "new": "way/772949275"
+  },
+  {
+   "id": "K18",
+   "reading": "5",
+   "old": [
+    "way/772949272"
+   ],
+   "new": "way/772949276"
+  },
+  {
+   "id": "K19",
+   "reading": "4",
+   "old": [
+    "way/772949275"
+   ],
+   "new": "way/772949277"
+  },
+  {
+   "id": "K20",
+   "reading": "2",
+   "old": [
+    "way/772949276"
+   ],
+   "new": "way/772949278"
+  },
+  {
+   "id": "K23",
+   "reading": "2+1 / 3?",
+   "old": [
+    "way/772949263"
+   ],
+   "new": "way/772949264"
+  },
+  {
+   "id": "K26",
+   "reading": "4+1",
+   "old": [
+    "way/772949266"
+   ],
+   "new": "way/772949264"
+  },
+  {
+   "id": "K27",
+   "reading": "3",
+   "old": [
+    "way/772949265"
+   ],
+   "new": "way/772949266"
+  },
+  {
+   "id": "K32",
+   "reading": "2",
+   "old": [
+    "way/772949258"
+   ],
+   "new": "way/772949265"
+  },
+  {
+   "id": "K42",
+   "reading": "5",
+   "old": [
+    "way/770829140"
+   ],
+   "new": "way/239451833"
+  },
+  {
+   "id": "K43",
+   "reading": "1",
+   "old": [
+    "way/770829142"
+   ],
+   "new": "way/340443015"
+  },
+  {
+   "id": "K45",
+   "reading": "2",
+   "old": [
+    "way/772945720"
+   ],
+   "new": "way/770829142"
+  },
+  {
+   "id": "K47",
+   "reading": "1",
+   "old": [
+    "way/772945716"
+   ],
+   "new": "way/770829142"
+  },
+  {
+   "id": "K48",
+   "reading": "1",
+   "old": [
+    "way/770829142"
+   ],
+   "new": "way/340443015"
+  }
+ ]
+}

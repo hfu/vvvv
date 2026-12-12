@@ -1,0 +1,102 @@
+{
+ "sector": "A2",
+ "status": "reference only; A sector unchanged",
+ "model": {
+  "type": "north-up, isotropic paper scale, per-sheet translation",
+  "m_per_pct_x": 1.655,
+  "m_per_pct_y": 2.34,
+  "rotation_deg": 0.0,
+  "E0_m": -123.84,
+  "N0_m": 251.21,
+  "origin": "E/N metres from lat 17.966, lon 102.606; E=E0+1.655*x_pct, N=N0-2.340*y_pct",
+  "scale_evidence": "10 m scale bar = 200.0 px at 400 ppi = 12.70 mm (56 sheets)"
+ },
+ "validation": {
+  "level_inside_old": {
+   "inside": 30,
+   "total": 40,
+   "pct": 75.0,
+   "stored_inside": 30,
+   "stored_pct": 75.0,
+   "inside_outside_agree_with_stored": 40
+  },
+  "level_inside_new": {
+   "inside": 37,
+   "total": 40
+  }
+ },
+ "control_points": [
+  {
+   "junction": "Chemin Hengboun x Rue de Saigon x ຖະໜົນ ແຫ່ງບຸນນ້ອຍ",
+   "lat": 17.9667904,
+   "lon": 102.6059628,
+   "x_pct": 72.45,
+   "y_pct": 69.97,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Rue de Saigon x ທະຫນົນສາມແສນໄທ",
+   "lat": 17.9672296,
+   "lon": 102.6062166,
+   "x_pct": 88.69,
+   "y_pct": 49.2,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Chemin Haiphong x ທະຫນົນສາມແສນໄທ",
+   "lat": 17.9674715,
+   "lon": 102.605732,
+   "x_pct": 57.67,
+   "y_pct": 37.76,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Rue Tourane x ທະຫນົນສາມແສນໄທ",
+   "lat": 17.9677123,
+   "lon": 102.6052496,
+   "x_pct": 26.8,
+   "y_pct": 26.37,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Chemin Hengboun x Rue Tourane",
+   "lat": 17.9671972,
+   "lon": 102.604974,
+   "x_pct": 9.16,
+   "y_pct": 50.73,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Chemin Haiphong x Chemin Hengboun",
+   "lat": 17.966998,
+   "lon": 102.605472,
+   "x_pct": 41.03,
+   "y_pct": 60.15,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Chemin Haiphong x Rue de Phnom Penh",
+   "lat": 17.9679636,
+   "lon": 102.6060021,
+   "x_pct": 74.96,
+   "y_pct": 14.48,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  },
+  {
+   "junction": "Rue Tourane x Rue de Phnom Penh",
+   "lat": 17.9682105,
+   "lon": 102.6055155,
+   "x_pct": 43.82,
+   "y_pct": 2.8,
+   "residual_m": null,
+   "note": "page position predicted by new model; not independently picked on scan"
+  }
+ ]
+}
