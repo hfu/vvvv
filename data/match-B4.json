@@ -10,13 +10,14 @@
   "confidence": "low",
   "comment": "looped glyph at the top-left building",
   "img": "hi-t5b4-09.png",
-  "lat": 17.966038,
-  "lon": 102.607971,
+  "lat": 17.966125,
+  "lon": 102.607958,
   "ways": [
-   773578412
+   773578413
   ],
   "sx": 10.5,
-  "sy": 8.5
+  "sy": 8.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J2",
@@ -29,13 +30,14 @@
   "confidence": "low",
   "comment": "angle glyph; top-left group",
   "img": "hi-t5b4-09.png",
-  "lat": 17.96601,
-  "lon": 102.608115,
+  "lat": 17.966102,
+  "lon": 102.608111,
   "ways": [
    773578412
   ],
   "sx": 19.3,
-  "sy": 9.5
+  "sy": 9.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J3",
@@ -48,13 +50,14 @@
   "confidence": "low",
   "comment": "curl glyph; top-left group",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965964,
-  "lon": 102.608208,
+  "lat": 17.966055,
+  "lon": 102.60821,
   "ways": [
    773578411
   ],
   "sx": 25.0,
-  "sy": 11.5
+  "sy": 11.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J4",
@@ -67,13 +70,14 @@
   "confidence": "medium",
   "comment": "narrow building east of the top-left group",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965814,
-  "lon": 102.608271,
+  "lat": 17.96589,
+  "lon": 102.60828,
   "ways": [
    773578414
   ],
   "sx": 29.0,
-  "sy": 18.5
+  "sy": 18.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J5",
@@ -86,13 +90,14 @@
   "confidence": "medium",
   "comment": "street-front row west of Pangkham 1 of 10",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965735,
-  "lon": 102.608401,
+  "lat": 17.965808,
+  "lon": 102.608418,
   "ways": [
    773578403
   ],
   "sx": 37.0,
-  "sy": 22.0
+  "sy": 22.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J6",
@@ -105,13 +110,14 @@
   "confidence": "medium",
   "comment": "crossed glyph (this writer's bold 4?); row 2 of 10; team6 writes 4+1 nearby",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965821,
-  "lon": 102.608552,
+  "lat": 17.965914,
+  "lon": 102.608575,
   "ways": [
-   773578396
+   773578395
   ],
   "sx": 46.0,
-  "sy": 17.5
+  "sy": 17.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J7",
@@ -124,13 +130,14 @@
   "confidence": "medium",
   "comment": "crossed glyph; row 3 of 10",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965744,
-  "lon": 102.608758,
+  "lat": 17.965839,
+  "lon": 102.608793,
   "ways": [
-   773578393
+   773578394
   ],
   "sx": 58.6,
-  "sy": 20.7
+  "sy": 20.7,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J8",
@@ -143,13 +150,14 @@
   "confidence": "high",
   "comment": "row 4 of 10",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965692,
-  "lon": 102.608702,
+  "lat": 17.965778,
+  "lon": 102.608736,
   "ways": [
-   773578392
+   773578393
   ],
   "sx": 55.3,
-  "sy": 23.3
+  "sy": 23.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J9",
@@ -162,13 +170,14 @@
   "confidence": "high",
   "comment": "row 5 of 10",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965663,
-  "lon": 102.608662,
+  "lat": 17.965742,
+  "lon": 102.608695,
   "ways": [
-   773578391
+   773578392
   ],
   "sx": 52.9,
-  "sy": 24.8
+  "sy": 24.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J10",
@@ -181,13 +190,14 @@
   "confidence": "medium",
   "comment": "row 6 of 10; team6 flags a demolished building in this row",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965609,
-  "lon": 102.608611,
+  "lat": 17.965679,
+  "lon": 102.608642,
   "ways": [
-   773578390
+   773578391
   ],
   "sx": 49.9,
-  "sy": 27.5
+  "sy": 27.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J11",
@@ -200,13 +210,14 @@
   "confidence": "low",
   "comment": "dark blob glyph; row 7 of 10",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965551,
-  "lon": 102.60857,
+  "lat": 17.965611,
+  "lon": 102.608601,
   "ways": [
-   773578378
+   773578390
   ],
   "sx": 47.5,
-  "sy": 30.4
+  "sy": 30.4,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J12",
@@ -219,13 +230,14 @@
   "confidence": "high",
   "comment": "row 8 of 10; team6 writes 3+1 nearby",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965506,
-  "lon": 102.608539,
+  "lat": 17.965559,
+  "lon": 102.60857,
   "ways": [
-   773578377
+   773578378
   ],
   "sx": 45.7,
-  "sy": 32.6
+  "sy": 32.6,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J13",
@@ -238,13 +250,14 @@
   "confidence": "high",
   "comment": "row 9 of 10; team6 also 3",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965433,
-  "lon": 102.608469,
+  "lat": 17.965472,
+  "lon": 102.608498,
   "ways": [
-   773578376
+   773578377
   ],
   "sx": 41.6,
-  "sy": 36.3
+  "sy": 36.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J14",
@@ -257,13 +270,14 @@
   "confidence": "high",
   "comment": "row 10 of 10; team6 also 3",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965363,
-  "lon": 102.608433,
+  "lat": 17.965392,
+  "lon": 102.608462,
   "ways": [
-   334736751
+   773578376
   ],
   "sx": 39.5,
-  "sy": 39.7
+  "sy": 39.7,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J15",
@@ -276,13 +290,14 @@
   "confidence": "high",
   "comment": "plus a Lao line; written along the big bank building",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965435,
-  "lon": 102.608287,
+  "lat": 17.965465,
+  "lon": 102.608307,
   "ways": [
    334736751
   ],
   "sx": 30.6,
-  "sy": 36.6
+  "sy": 36.6,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J16",
@@ -295,13 +310,14 @@
   "confidence": "medium",
   "comment": "curl glyph in the bank building; team6 also marks the block 5",
   "img": "hi-t5b4-09.png",
-  "lat": 17.9653,
-  "lon": 102.608358,
+  "lat": 17.965317,
+  "lon": 102.608386,
   "ways": [
    334736751
   ],
   "sx": 35.1,
-  "sy": 42.9
+  "sy": 42.9,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J17",
@@ -314,13 +330,14 @@
   "confidence": "low",
   "comment": "partial word in the building below the bank; team6 writes two small 3+1 here",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965227,
-  "lon": 102.608203,
+  "lat": 17.965226,
+  "lon": 102.608224,
   "ways": [
    773578379
   ],
   "sx": 25.8,
-  "sy": 46.8
+  "sy": 46.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J18",
@@ -333,13 +350,14 @@
   "confidence": "high",
   "comment": "same building part",
   "img": "hi-t5b4-09.png",
-  "lat": 17.96518,
-  "lon": 102.608221,
+  "lat": 17.965174,
+  "lon": 102.608245,
   "ways": [
    773578379
   ],
   "sx": 27.0,
-  "sy": 49.0
+  "sy": 49.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J19",
@@ -353,12 +371,13 @@
   "comment": "same building part",
   "img": "hi-t5b4-09.png",
   "lat": 17.965209,
-  "lon": 102.608272,
+  "lon": 102.608297,
   "ways": [
    773578380
   ],
   "sx": 30.0,
-  "sy": 47.5
+  "sy": 47.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J20",
@@ -371,13 +390,14 @@
   "confidence": "medium",
   "comment": "west cluster",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965349,
-  "lon": 102.60797,
+  "lat": 17.96535,
+  "lon": 102.607976,
   "ways": [
    773578408
   ],
   "sx": 11.5,
-  "sy": 41.5
+  "sy": 41.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J21",
@@ -390,13 +410,14 @@
   "confidence": "medium",
   "comment": "hand-drawn outline around a west building; no digit inside the outline itself",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965131,
-  "lon": 102.607939,
+  "lat": 17.965103,
+  "lon": 102.60795,
   "ways": [
    1467624361
   ],
   "sx": 10.0,
-  "sy": 52.0
+  "sy": 52.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J22",
@@ -409,11 +430,12 @@
   "confidence": "low",
   "comment": "loop glyph in the outlined building",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965016,
-  "lon": 102.607945,
+  "lat": 17.964974,
+  "lon": 102.607958,
   "ways": [],
   "sx": 10.5,
-  "sy": 57.5
+  "sy": 57.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J23",
@@ -426,13 +448,14 @@
   "confidence": "high",
   "comment": "row south of the bank 1 of 3",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965093,
-  "lon": 102.60807,
+  "lat": 17.965068,
+  "lon": 102.608089,
   "ways": [
    773578385
   ],
   "sx": 18.0,
-  "sy": 53.5
+  "sy": 53.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J24",
@@ -445,11 +468,12 @@
   "confidence": "high",
   "comment": "row 2 of 3",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965027,
-  "lon": 102.608143,
+  "lat": 17.964998,
+  "lon": 102.608167,
   "ways": [],
   "sx": 22.5,
-  "sy": 56.5
+  "sy": 56.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J25",
@@ -462,11 +486,12 @@
   "confidence": "high",
   "comment": "row 3 of 3; team6 writes 2 at the row's south end too",
   "img": "hi-t5b4-09.png",
-  "lat": 17.964982,
-  "lon": 102.608216,
+  "lat": 17.964951,
+  "lon": 102.608245,
   "ways": [],
   "sx": 27.0,
-  "sy": 58.5
+  "sy": 58.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J26",
@@ -479,13 +504,14 @@
   "confidence": "medium",
   "comment": "east of Pangkham Street; team6 notes Vacant space with 3+1/4 here",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965162,
-  "lon": 102.608576,
+  "lat": 17.965174,
+  "lon": 102.608618,
   "ways": [
    772949277
   ],
   "sx": 48.5,
-  "sy": 49.0
+  "sy": 49.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J27",
@@ -498,13 +524,14 @@
   "confidence": "high",
   "comment": "east of Pangkham",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965101,
-  "lon": 102.608533,
+  "lat": 17.965103,
+  "lon": 102.608575,
   "ways": [
    772949278
   ],
   "sx": 46.0,
-  "sy": 52.0
+  "sy": 52.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J28",
@@ -517,13 +544,14 @@
   "confidence": "medium",
   "comment": "east of Pangkham",
   "img": "hi-t5b4-09.png",
-  "lat": 17.965032,
-  "lon": 102.608457,
+  "lat": 17.965021,
+  "lon": 102.608497,
   "ways": [
    772949279
   ],
   "sx": 41.5,
-  "sy": 55.5
+  "sy": 55.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "J29",
@@ -536,11 +564,12 @@
   "confidence": "high",
   "comment": "big building in the south-centre; team6 did not reach it",
   "img": "hi-t5b4-09.png",
-  "lat": 17.964776,
-  "lon": 102.608352,
+  "lat": 17.964728,
+  "lon": 102.608392,
   "ways": [],
   "sx": 35.5,
-  "sy": 68.0
+  "sy": 68.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K1",
@@ -553,13 +582,14 @@
   "confidence": "high",
   "comment": "rotated English plus underlined Lao; a building in the street-front row is demolished; cf. team5 J10 x mark nearby",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965704,
-  "lon": 102.608468,
+  "lat": 17.965778,
+  "lon": 102.60849,
   "ways": [
-   773578402
+   773578396
   ],
   "sx": 41.1,
-  "sy": 23.3
+  "sy": 23.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K2",
@@ -572,13 +602,14 @@
   "confidence": "high",
   "comment": "street-front row west of Pangkham",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965655,
-  "lon": 102.608576,
+  "lat": 17.965728,
+  "lon": 102.608604,
   "ways": [
-   773578390
+   773578391
   ],
   "sx": 47.7,
-  "sy": 25.4
+  "sy": 25.4,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K3",
@@ -591,13 +622,14 @@
   "confidence": "high",
   "comment": "row",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965713,
-  "lon": 102.608617,
+  "lat": 17.965796,
+  "lon": 102.608646,
   "ways": [
-   773578391
+   773578393
   ],
   "sx": 50.1,
-  "sy": 22.5
+  "sy": 22.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K4",
@@ -610,13 +642,14 @@
   "confidence": "medium",
   "comment": "rotated composite; row",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965744,
-  "lon": 102.608667,
+  "lat": 17.965834,
+  "lon": 102.608698,
   "ways": [
-   773578392
+   773578393
   ],
   "sx": 53.1,
-  "sy": 20.9
+  "sy": 20.9,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K5",
@@ -629,13 +662,12 @@
   "confidence": "medium",
   "comment": "rotated; crossed glyph plus +1; row; team5 reads a plain crossed 4 nearby",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965799,
-  "lon": 102.608698,
-  "ways": [
-   773578393
-  ],
+  "lat": 17.965897,
+  "lon": 102.608729,
+  "ways": [],
   "sx": 54.9,
-  "sy": 18.2
+  "sy": 18.2,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K6",
@@ -648,13 +680,14 @@
   "confidence": "high",
   "comment": "row",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965563,
-  "lon": 102.608568,
+  "lat": 17.965625,
+  "lon": 102.608599,
   "ways": [
-   773578378
+   773578390
   ],
   "sx": 47.4,
-  "sy": 29.8
+  "sy": 29.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K7",
@@ -667,13 +700,14 @@
   "confidence": "medium",
   "comment": "row; team5 reads a plain 2 nearby",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965498,
-  "lon": 102.608532,
+  "lat": 17.96555,
+  "lon": 102.608563,
   "ways": [
-   773578377
+   773578378
   ],
   "sx": 45.3,
-  "sy": 33.0
+  "sy": 33.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K8",
@@ -686,13 +720,14 @@
   "confidence": "high",
   "comment": "row; team5 also 3",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965436,
-  "lon": 102.608476,
+  "lat": 17.965477,
+  "lon": 102.608505,
   "ways": [
-   773578376
+   773578377
   ],
   "sx": 42.0,
-  "sy": 36.1
+  "sy": 36.1,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K9",
@@ -705,13 +740,14 @@
   "confidence": "high",
   "comment": "row; team5 also 3",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965379,
-  "lon": 102.60842,
+  "lat": 17.965409,
+  "lon": 102.608448,
   "ways": [
-   334736751
+   773578376
   ],
   "sx": 38.7,
-  "sy": 39.0
+  "sy": 39.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K10",
@@ -724,13 +760,14 @@
   "confidence": "low",
   "comment": "hand-drawn box with B02 inside at the bank block; the writer's own code?; team5 names the block Bank of Laos",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965387,
-  "lon": 102.608341,
+  "lat": 17.965413,
+  "lon": 102.608365,
   "ways": [
    334736751
   ],
   "sx": 33.9,
-  "sy": 38.8
+  "sy": 38.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K11",
@@ -743,13 +780,14 @@
   "confidence": "medium",
   "comment": "in the large building of the bank block (correspondence ±1 building); team5 also 5 in the bank",
   "img": "hi-t6b4-09.png",
-  "lat": 17.96531,
-  "lon": 102.608076,
+  "lat": 17.965312,
+  "lon": 102.608089,
   "ways": [
    773578381
   ],
   "sx": 18.0,
-  "sy": 43.1
+  "sy": 43.1,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K12",
@@ -762,13 +800,14 @@
   "confidence": "medium",
   "comment": "small rotated composite in the building below the bank; team5 reads 3 and 4 in its parts",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965193,
-  "lon": 102.608247,
+  "lat": 17.96519,
+  "lon": 102.608271,
   "ways": [
    773578379
   ],
   "sx": 28.5,
-  "sy": 48.3
+  "sy": 48.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K13",
@@ -781,13 +820,14 @@
   "confidence": "medium",
   "comment": "same building",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965158,
-  "lon": 102.608236,
+  "lat": 17.96515,
+  "lon": 102.608261,
   "ways": [
    773578379
   ],
   "sx": 27.9,
-  "sy": 50.0
+  "sy": 50.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K14",
@@ -800,13 +840,14 @@
   "confidence": "high",
   "comment": "south end of the row below the bank; team5 also has 2s in this row",
   "img": "hi-t6b4-09.png",
-  "lat": 17.96505,
-  "lon": 102.608223,
+  "lat": 17.965028,
+  "lon": 102.60825,
   "ways": [
    773578389
   ],
   "sx": 27.3,
-  "sy": 55.2
+  "sy": 55.2,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K15",
@@ -819,11 +860,12 @@
   "confidence": "medium",
   "comment": "rotated note along the street east of the row",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965604,
-  "lon": 102.608723,
+  "lat": 17.965679,
+  "lon": 102.60876,
   "ways": [],
   "sx": 56.7,
-  "sy": 27.5
+  "sy": 27.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K16",
@@ -836,13 +878,14 @@
   "confidence": "high",
   "comment": "column east of Pangkham 1 of 5",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965456,
-  "lon": 102.608749,
+  "lat": 17.965514,
+  "lon": 102.608792,
   "ways": [
-   772949271
+   772949270
   ],
   "sx": 58.5,
-  "sy": 34.5
+  "sy": 34.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K17",
@@ -855,13 +898,14 @@
   "confidence": "high",
   "comment": "column 2 of 5",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965405,
-  "lon": 102.608723,
+  "lat": 17.965456,
+  "lon": 102.608766,
   "ways": [
-   772949273
+   772949269
   ],
   "sx": 57.0,
-  "sy": 37.0
+  "sy": 37.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K18",
@@ -874,13 +918,14 @@
   "confidence": "high",
   "comment": "column 3 of 5",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965354,
-  "lon": 102.608697,
+  "lat": 17.965397,
+  "lon": 102.60874,
   "ways": [
-   772949272
+   772949273
   ],
   "sx": 55.5,
-  "sy": 39.5
+  "sy": 39.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K19",
@@ -893,13 +938,14 @@
   "confidence": "high",
   "comment": "column 4 of 5",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965314,
-  "lon": 102.608671,
+  "lat": 17.96535,
+  "lon": 102.608714,
   "ways": [
-   772949275
+   772949273
   ],
   "sx": 54.0,
-  "sy": 41.5
+  "sy": 41.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K20",
@@ -912,13 +958,14 @@
   "confidence": "high",
   "comment": "column 5 of 5",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965232,
-  "lon": 102.608636,
+  "lat": 17.965256,
+  "lon": 102.608679,
   "ways": [
-   772949276
+   772949275
   ],
   "sx": 52.0,
-  "sy": 45.5
+  "sy": 45.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K21",
@@ -931,13 +978,14 @@
   "confidence": "medium",
   "comment": "rotated; plus Lao; where team5 reads 4 and 3",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965165,
-  "lon": 102.60859,
+  "lat": 17.965179,
+  "lon": 102.608632,
   "ways": [
    772949277
   ],
   "sx": 49.3,
-  "sy": 48.8
+  "sy": 48.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K22",
@@ -950,11 +998,12 @@
   "confidence": "medium",
   "comment": "rotated label along Samsenthai plus Lao line",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965755,
-  "lon": 102.608831,
+  "lat": 17.965855,
+  "lon": 102.60887,
   "ways": [],
   "sx": 63.0,
-  "sy": 20.0
+  "sy": 20.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K23",
@@ -967,13 +1016,14 @@
   "confidence": "low",
   "comment": "fraction-like rotated note south of Samsenthai",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965663,
-  "lon": 102.608915,
+  "lat": 17.965756,
+  "lon": 102.60896,
   "ways": [
-   772949263
+   772949260
   ],
   "sx": 68.2,
-  "sy": 24.2
+  "sy": 24.2,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K24",
@@ -986,11 +1036,12 @@
   "confidence": "high",
   "comment": "rotated; building south of Samsenthai",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965583,
-  "lon": 102.608808,
+  "lat": 17.96566,
+  "lon": 102.608851,
   "ways": [],
   "sx": 61.9,
-  "sy": 28.3
+  "sy": 28.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K25",
@@ -1003,11 +1054,14 @@
   "confidence": "medium",
   "comment": "small composites (written twice)",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965507,
-  "lon": 102.608777,
-  "ways": [],
+  "lat": 17.965573,
+  "lon": 102.60882,
+  "ways": [
+   772949264
+  ],
   "sx": 60.1,
-  "sy": 32.0
+  "sy": 32.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K26",
@@ -1020,13 +1074,14 @@
   "confidence": "medium",
   "comment": "crossed glyph plus +1",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965556,
-  "lon": 102.609006,
+  "lat": 17.965641,
+  "lon": 102.609059,
   "ways": [
-   772949266
+   772949259
   ],
   "sx": 73.9,
-  "sy": 29.1
+  "sy": 29.1,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K27",
@@ -1039,13 +1094,14 @@
   "confidence": "high",
   "comment": "building south of Samsenthai",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965544,
-  "lon": 102.609085,
+  "lat": 17.965632,
+  "lon": 102.609142,
   "ways": [
-   772949265
+   772949258
   ],
   "sx": 78.7,
-  "sy": 29.5
+  "sy": 29.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K28",
@@ -1058,13 +1114,14 @@
   "confidence": "high",
   "comment": "the writer's own word unsure with an arrow; plus a fraction-like note",
   "img": "hi-t6b4-09.png",
-  "lat": 17.9655,
-  "lon": 102.609158,
+  "lat": 17.965587,
+  "lon": 102.609221,
   "ways": [
-   772949267
+   772949256
   ],
   "sx": 83.2,
-  "sy": 31.4
+  "sy": 31.4,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K29",
@@ -1077,11 +1134,14 @@
   "confidence": "medium",
   "comment": "north-east block north of Samsenthai 1 of 2",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965798,
-  "lon": 102.609014,
-  "ways": [],
+  "lat": 17.965914,
+  "lon": 102.609061,
+  "ways": [
+   772955964
+  ],
   "sx": 74.0,
-  "sy": 17.5
+  "sy": 17.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K30",
@@ -1094,11 +1154,14 @@
   "confidence": "medium",
   "comment": "north-east block 2 of 2",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965774,
-  "lon": 102.609063,
-  "ways": [],
+  "lat": 17.96589,
+  "lon": 102.609113,
+  "ways": [
+   772955962
+  ],
   "sx": 77.0,
-  "sy": 18.5
+  "sy": 18.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K31",
@@ -1111,13 +1174,14 @@
   "confidence": "high",
   "comment": "rotated label in the north-east block",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965878,
-  "lon": 102.609292,
+  "lat": 17.96602,
+  "lon": 102.609351,
   "ways": [
    772955960
   ],
   "sx": 90.7,
-  "sy": 13.0
+  "sy": 13.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K32",
@@ -1130,13 +1194,12 @@
   "confidence": "high",
   "comment": "north-east block",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965643,
-  "lon": 102.609183,
-  "ways": [
-   772949258
-  ],
+  "lat": 17.965749,
+  "lon": 102.609243,
+  "ways": [],
   "sx": 84.5,
-  "sy": 24.5
+  "sy": 24.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K33",
@@ -1149,11 +1212,12 @@
   "confidence": "high",
   "comment": "north-east block",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965619,
-  "lon": 102.609249,
+  "lat": 17.965726,
+  "lon": 102.609313,
   "ways": [],
   "sx": 88.5,
-  "sy": 25.5
+  "sy": 25.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K34",
@@ -1166,13 +1230,14 @@
   "confidence": "high",
   "comment": "arrow pointing to the unprinted gap plot mid-east; the building is gone",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965235,
-  "lon": 102.609033,
+  "lat": 17.965282,
+  "lon": 102.609096,
   "ways": [
-   772949282
+   772949268
   ],
   "sx": 76.0,
-  "sy": 44.4
+  "sy": 44.4,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K35",
@@ -1185,13 +1250,14 @@
   "confidence": "medium",
   "comment": "rotated notes in the south-east temple cluster; partly legible",
   "img": "hi-t6b4-09.png",
-  "lat": 17.965321,
-  "lon": 102.609278,
+  "lat": 17.965392,
+  "lon": 102.609351,
   "ways": [
    772949254
   ],
   "sx": 90.7,
-  "sy": 39.7
+  "sy": 39.7,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K36",
@@ -1204,11 +1270,14 @@
   "confidence": "medium",
   "comment": "bold glyph in the L-shaped building",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964785,
-  "lon": 102.609209,
-  "ways": [],
+  "lat": 17.964786,
+  "lon": 102.609293,
+  "ways": [
+   772945721
+  ],
   "sx": 87.4,
-  "sy": 65.5
+  "sy": 65.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K37",
@@ -1221,13 +1290,14 @@
   "confidence": "medium",
   "comment": "label by the L-shaped building",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964619,
-  "lon": 102.609245,
+  "lat": 17.964601,
+  "lon": 102.609335,
   "ways": [
-   772945720
+   772945718
   ],
   "sx": 89.8,
-  "sy": 73.4
+  "sy": 73.4,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K38",
@@ -1240,11 +1310,14 @@
   "confidence": "high",
   "comment": "small building",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964615,
-  "lon": 102.609101,
-  "ways": [],
+  "lat": 17.964589,
+  "lon": 102.609184,
+  "ways": [
+   772945720
+  ],
   "sx": 81.1,
-  "sy": 73.9
+  "sy": 73.9,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K39",
@@ -1257,11 +1330,14 @@
   "confidence": "medium",
   "comment": "as written; the big building south-west; probably a hotel name plus its rooftop bar",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964523,
-  "lon": 102.608319,
-  "ways": [],
+  "lat": 17.964441,
+  "lon": 102.608365,
+  "ways": [
+   770829140
+  ],
   "sx": 33.9,
-  "sy": 80.2
+  "sy": 80.2,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K40",
@@ -1274,11 +1350,14 @@
   "confidence": "medium",
   "comment": "7 plus Lao word; the corpus's only 7; at the local height prior's edge - flag for the editor",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964429,
-  "lon": 102.608237,
-  "ways": [],
+  "lat": 17.964331,
+  "lon": 102.608281,
+  "ways": [
+   770829140
+  ],
   "sx": 29.1,
-  "sy": 84.9
+  "sy": 84.9,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K41",
@@ -1291,11 +1370,14 @@
   "confidence": "high",
   "comment": "the ibis hotel building",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964402,
-  "lon": 102.608445,
-  "ways": [],
+  "lat": 17.964312,
+  "lon": 102.6085,
+  "ways": [
+   239451833
+  ],
   "sx": 41.7,
-  "sy": 85.7
+  "sy": 85.7,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K42",
@@ -1308,13 +1390,14 @@
   "confidence": "high",
   "comment": "ibis building",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964357,
-  "lon": 102.608394,
+  "lat": 17.964258,
+  "lon": 102.608448,
   "ways": [
-   770829140
+   239451833
   ],
   "sx": 38.7,
-  "sy": 88.0
+  "sy": 88.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K43",
@@ -1327,13 +1410,14 @@
   "confidence": "high",
   "comment": "big building mid-south-east",
   "img": "hi-t6b4-09.png",
-  "lat": 17.96451,
-  "lon": 102.60896,
+  "lat": 17.964462,
+  "lon": 102.609038,
   "ways": [
    770829142
   ],
   "sx": 72.7,
-  "sy": 79.3
+  "sy": 79.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K44",
@@ -1346,11 +1430,14 @@
   "confidence": "high",
   "comment": "small building east",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964607,
-  "lon": 102.609104,
-  "ways": [],
+  "lat": 17.96458,
+  "lon": 102.609188,
+  "ways": [
+   772945720
+  ],
   "sx": 81.3,
-  "sy": 74.3
+  "sy": 74.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K45",
@@ -1363,13 +1450,14 @@
   "confidence": "high",
   "comment": "small building east",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964571,
-  "lon": 102.609072,
+  "lat": 17.964537,
+  "lon": 102.609155,
   "ways": [
    772945720
   ],
   "sx": 79.4,
-  "sy": 76.1
+  "sy": 76.1,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K46",
@@ -1382,13 +1470,14 @@
   "confidence": "high",
   "comment": "small building east",
   "img": "hi-t6b4-09.png",
-  "lat": 17.96452,
-  "lon": 102.609175,
+  "lat": 17.964486,
+  "lon": 102.609264,
   "ways": [
-   772945720
+   772945715
   ],
   "sx": 85.7,
-  "sy": 78.3
+  "sy": 78.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K47",
@@ -1401,13 +1490,14 @@
   "confidence": "high",
   "comment": "the Salon building",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964484,
-  "lon": 102.609177,
+  "lat": 17.964446,
+  "lon": 102.609267,
   "ways": [
-   772945716
+   772945715
   ],
   "sx": 85.9,
-  "sy": 80.0
+  "sy": 80.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K48",
@@ -1420,13 +1510,14 @@
   "confidence": "high",
   "comment": "tiny building east",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964385,
-  "lon": 102.609105,
+  "lat": 17.964331,
+  "lon": 102.609194,
   "ways": [
-   770829142
+   772945717
   ],
   "sx": 81.7,
-  "sy": 84.9
+  "sy": 84.9,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K49",
@@ -1439,13 +1530,14 @@
   "confidence": "high",
   "comment": "the big south-east building",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964388,
-  "lon": 102.608882,
+  "lat": 17.964321,
+  "lon": 102.60896,
   "ways": [
    340443015
   ],
   "sx": 68.2,
-  "sy": 85.3
+  "sy": 85.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K50",
@@ -1458,13 +1550,14 @@
   "confidence": "high",
   "comment": "plus Lao line; the big south-east building",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964322,
-  "lon": 102.609074,
+  "lat": 17.964258,
+  "lon": 102.609163,
   "ways": [
    340443015
   ],
   "sx": 79.9,
-  "sy": 88.0
+  "sy": 88.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K51",
@@ -1477,11 +1570,14 @@
   "confidence": "high",
   "comment": "strip below the government building 1 of 3",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964311,
-  "lon": 102.608679,
-  "ways": [],
+  "lat": 17.964222,
+  "lon": 102.608748,
+  "ways": [
+   340443015
+  ],
   "sx": 56.0,
-  "sy": 89.5
+  "sy": 89.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K52",
@@ -1494,13 +1590,14 @@
   "confidence": "high",
   "comment": "strip 2 of 3",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964265,
-  "lon": 102.608834,
+  "lat": 17.96418,
+  "lon": 102.608913,
   "ways": [
    340443015
   ],
   "sx": 65.5,
-  "sy": 91.3
+  "sy": 91.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "K53",
@@ -1513,12 +1610,13 @@
   "confidence": "high",
   "comment": "strip 3 of 3",
   "img": "hi-t6b4-09.png",
-  "lat": 17.964237,
-  "lon": 102.608943,
+  "lat": 17.964154,
+  "lon": 102.609028,
   "ways": [
    340443015
   ],
   "sx": 72.1,
-  "sy": 92.4
+  "sy": 92.4,
+  "georef": "seam-grid-k10/9"
  }
 ]

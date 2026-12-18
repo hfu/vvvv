@@ -10,11 +10,14 @@
   "confidence": "high",
   "comment": "building at top centre",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965907,
-  "lon": 102.605497,
-  "ways": [],
+  "lat": 17.965984,
+  "lon": 102.605505,
+  "ways": [
+   816936512
+  ],
   "sx": 41.0,
-  "sy": 14.5
+  "sy": 14.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G2",
@@ -27,13 +30,14 @@
   "confidence": "high",
   "comment": "name in the hotel building",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965916,
-  "lon": 102.605737,
+  "lat": 17.966008,
+  "lon": 102.605757,
   "ways": [
    808014776
   ],
   "sx": 55.5,
-  "sy": 13.5
+  "sy": 13.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G3",
@@ -46,11 +50,14 @@
   "confidence": "high",
   "comment": "W Hotel building",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965832,
-  "lon": 102.605743,
-  "ways": [],
+  "lat": 17.965914,
+  "lon": 102.605766,
+  "ways": [
+   808014776
+  ],
   "sx": 56.0,
-  "sy": 17.5
+  "sy": 17.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G4",
@@ -63,13 +70,14 @@
   "confidence": "high",
   "comment": "column of buildings west centre 1 of 4",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965809,
-  "lon": 102.605354,
+  "lat": 17.965867,
+  "lon": 102.605358,
   "ways": [
-   816936511
+   816936513
   ],
   "sx": 32.5,
-  "sy": 19.5
+  "sy": 19.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G5",
@@ -82,13 +90,14 @@
   "confidence": "high",
   "comment": "column 2 of 4",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965723,
-  "lon": 102.60541,
+  "lat": 17.965773,
+  "lon": 102.605419,
   "ways": [
-   816936510
+   816936511
   ],
   "sx": 36.0,
-  "sy": 23.5
+  "sy": 23.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G6",
@@ -101,13 +110,14 @@
   "confidence": "high",
   "comment": "column 3 of 4; bracketed together with G7",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965641,
-  "lon": 102.605383,
+  "lat": 17.965679,
+  "lon": 102.605393,
   "ways": [
    816936510
   ],
   "sx": 34.5,
-  "sy": 27.5
+  "sy": 27.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G7",
@@ -120,11 +130,12 @@
   "confidence": "high",
   "comment": "column 4 of 4; bracketed together with G6",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965579,
-  "lon": 102.605373,
+  "lat": 17.965608,
+  "lon": 102.605384,
   "ways": [],
   "sx": 34.0,
-  "sy": 30.5
+  "sy": 30.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G8",
@@ -137,11 +148,14 @@
   "confidence": "high",
   "comment": "building mid-right",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965659,
-  "lon": 102.605656,
-  "ways": [],
+  "lat": 17.965714,
+  "lon": 102.605679,
+  "ways": [
+   808014788
+  ],
   "sx": 51.0,
-  "sy": 26.0
+  "sy": 26.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G9",
@@ -154,13 +168,14 @@
   "confidence": "high",
   "comment": "building east of the column 1 of 3; team2 surveyed this column fully (11 units)",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965661,
-  "lon": 102.605805,
+  "lat": 17.965726,
+  "lon": 102.605835,
   "ways": [
-   808014779
+   808014780
   ],
   "sx": 60.0,
-  "sy": 25.5
+  "sy": 25.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G10",
@@ -173,13 +188,14 @@
   "confidence": "high",
   "comment": "2 of 3",
   "img": "hi-t0b2-07.png",
-  "lat": 17.96559,
-  "lon": 102.605778,
+  "lat": 17.965644,
+  "lon": 102.605809,
   "ways": [
    808014778
   ],
   "sx": 58.5,
-  "sy": 29.0
+  "sy": 29.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G11",
@@ -192,13 +208,14 @@
   "confidence": "high",
   "comment": "3 of 3",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965497,
-  "lon": 102.605759,
+  "lat": 17.965538,
+  "lon": 102.605792,
   "ways": [
    373889342
   ],
   "sx": 57.5,
-  "sy": 33.5
+  "sy": 33.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G12",
@@ -211,13 +228,14 @@
   "confidence": "high",
   "comment": "shophouse row part 1 of 5 (drawn divider); team2 also 4",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965521,
-  "lon": 102.605479,
+  "lat": 17.96555,
+  "lon": 102.605497,
   "ways": [
    808014786
   ],
   "sx": 40.5,
-  "sy": 33.0
+  "sy": 33.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G13",
@@ -230,13 +248,14 @@
   "confidence": "high",
   "comment": "row part 2 of 5; team2 also 2",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965475,
-  "lon": 102.605568,
+  "lat": 17.965503,
+  "lon": 102.605592,
   "ways": [
    808014786
   ],
   "sx": 46.0,
-  "sy": 35.0
+  "sy": 35.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G14",
@@ -249,13 +268,14 @@
   "confidence": "high",
   "comment": "row part 3 of 5; team2 also 3",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965419,
-  "lon": 102.60565,
+  "lat": 17.965444,
+  "lon": 102.605679,
   "ways": [
    808014785
   ],
   "sx": 51.0,
-  "sy": 37.5
+  "sy": 37.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G15",
@@ -268,11 +288,14 @@
   "confidence": "high",
   "comment": "row part 4 of 5; team2 also 3",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965384,
-  "lon": 102.605707,
-  "ways": [],
+  "lat": 17.965409,
+  "lon": 102.60574,
+  "ways": [
+   373889342
+  ],
   "sx": 54.5,
-  "sy": 39.0
+  "sy": 39.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G16",
@@ -285,11 +308,14 @@
   "confidence": "high",
   "comment": "row part 5 of 5; team2 also 4",
   "img": "hi-t0b2-07.png",
-  "lat": 17.96534,
-  "lon": 102.605763,
-  "ways": [],
+  "lat": 17.965362,
+  "lon": 102.605801,
+  "ways": [
+   808014777
+  ],
   "sx": 58.0,
-  "sy": 41.0
+  "sy": 41.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G17",
@@ -302,11 +328,14 @@
   "confidence": "high",
   "comment": "small building east of Nokeokoummane Road; team2 also 2",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965509,
-  "lon": 102.60613,
-  "ways": [],
+  "lat": 17.965573,
+  "lon": 102.606181,
+  "ways": [
+   773853828
+  ],
   "sx": 79.9,
-  "sy": 32.0
+  "sy": 32.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G18",
@@ -319,13 +348,14 @@
   "confidence": "high",
   "comment": "several printed polygons outlined as one building; team2 also outlines it and reads 3",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965296,
-  "lon": 102.605975,
+  "lat": 17.965324,
+  "lon": 102.606025,
   "ways": [
    773853837
   ],
   "sx": 70.9,
-  "sy": 42.6
+  "sy": 42.6,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G19",
@@ -338,11 +368,12 @@
   "confidence": "medium",
   "comment": "tick on Rue Setthathirath",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965266,
-  "lon": 102.605811,
+  "lat": 17.965282,
+  "lon": 102.605853,
   "ways": [],
   "sx": 61.0,
-  "sy": 44.4
+  "sy": 44.4,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "G20",
@@ -355,11 +386,12 @@
   "confidence": "high",
   "comment": "label for the temple complex; team2 names it Mixay Temple and gives the hall 1",
   "img": "hi-t0b2-07.png",
-  "lat": 17.965351,
-  "lon": 102.605365,
+  "lat": 17.965352,
+  "lon": 102.605382,
   "ways": [],
   "sx": 33.9,
-  "sy": 41.4
+  "sy": 41.4,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H1",
@@ -372,13 +404,14 @@
   "confidence": "high",
   "comment": "written 5. with a dot; building at west end of the subdivided row",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965753,
-  "lon": 102.605019,
+  "lat": 17.965785,
+  "lon": 102.605007,
   "ways": [
    374565102
   ],
   "sx": 12.3,
-  "sy": 23.0
+  "sy": 23.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H2",
@@ -391,13 +424,14 @@
   "confidence": "high",
   "comment": "hand-drawn subdivision of the row part 1 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965737,
-  "lon": 102.605129,
+  "lat": 17.965773,
+  "lon": 102.605124,
   "ways": [
    816936509
   ],
   "sx": 19.0,
-  "sy": 23.5
+  "sy": 23.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H3",
@@ -410,13 +444,14 @@
   "confidence": "high",
   "comment": "subdivision part 2 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965703,
-  "lon": 102.605181,
+  "lat": 17.965738,
+  "lon": 102.605179,
   "ways": [
    816936509
   ],
   "sx": 22.2,
-  "sy": 25.0
+  "sy": 25.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H4",
@@ -429,13 +464,14 @@
   "confidence": "high",
   "comment": "subdivision part 3 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.96567,
-  "lon": 102.605223,
+  "lat": 17.965702,
+  "lon": 102.605224,
   "ways": [
    816936509
   ],
   "sx": 24.8,
-  "sy": 26.5
+  "sy": 26.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H5",
@@ -448,13 +484,14 @@
   "confidence": "high",
   "comment": "subdivision part 4 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965641,
-  "lon": 102.605264,
+  "lat": 17.965672,
+  "lon": 102.605268,
   "ways": [
    816936509
   ],
   "sx": 27.3,
-  "sy": 27.8
+  "sy": 27.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H6",
@@ -467,13 +504,14 @@
   "confidence": "high",
   "comment": "subdivision part 5 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.96562,
-  "lon": 102.605303,
+  "lat": 17.965651,
+  "lon": 102.605309,
   "ways": [
-   816936510
+   816936509
   ],
   "sx": 29.7,
-  "sy": 28.7
+  "sy": 28.7,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H7",
@@ -486,13 +524,14 @@
   "confidence": "medium",
   "comment": "subdivision part 6 of 7; small 4 below H6",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965582,
-  "lon": 102.605302,
+  "lat": 17.965608,
+  "lon": 102.605309,
   "ways": [
    816936510
   ],
   "sx": 29.7,
-  "sy": 30.5
+  "sy": 30.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H8",
@@ -505,13 +544,14 @@
   "confidence": "high",
   "comment": "subdivision part 7 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965601,
-  "lon": 102.605345,
+  "lat": 17.965632,
+  "lon": 102.605354,
   "ways": [
    816936510
   ],
   "sx": 32.3,
-  "sy": 29.5
+  "sy": 29.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H9",
@@ -524,13 +564,14 @@
   "confidence": "high",
   "comment": "shophouse row part 1 of 5; team0 also 4",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965552,
-  "lon": 102.605488,
+  "lat": 17.965585,
+  "lon": 102.605505,
   "ways": [
    808014786
   ],
   "sx": 41.0,
-  "sy": 31.5
+  "sy": 31.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H10",
@@ -543,13 +584,14 @@
   "confidence": "high",
   "comment": "row part 2 of 5; team0 also 2",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965506,
-  "lon": 102.605564,
+  "lat": 17.965538,
+  "lon": 102.605587,
   "ways": [
    808014786
   ],
   "sx": 45.7,
-  "sy": 33.5
+  "sy": 33.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H11",
@@ -562,13 +604,14 @@
   "confidence": "high",
   "comment": "row part 3 of 5; team0 also 3",
   "img": "hi-t2b2-07.png",
-  "lat": 17.96546,
-  "lon": 102.605651,
+  "lat": 17.965491,
+  "lon": 102.605679,
   "ways": [
    808014785
   ],
   "sx": 51.0,
-  "sy": 35.5
+  "sy": 35.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H12",
@@ -581,13 +624,14 @@
   "confidence": "high",
   "comment": "row part 4 of 5; team0 also 3",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965426,
-  "lon": 102.605711,
+  "lat": 17.965456,
+  "lon": 102.605743,
   "ways": [
    373889342
   ],
   "sx": 54.7,
-  "sy": 37.0
+  "sy": 37.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H13",
@@ -600,13 +644,14 @@
   "confidence": "high",
   "comment": "row part 5 of 5; team0 also 4",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965392,
-  "lon": 102.605773,
+  "lat": 17.965421,
+  "lon": 102.605809,
   "ways": [
    808014777
   ],
   "sx": 58.5,
-  "sy": 38.5
+  "sy": 38.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H14",
@@ -619,13 +664,14 @@
   "confidence": "high",
   "comment": "column of narrow buildings fronting the north-south street 1 of 11 (top)",
   "img": "hi-t2b2-07.png",
-  "lat": 17.966,
-  "lon": 102.606058,
+  "lat": 17.966121,
+  "lon": 102.606092,
   "ways": [
-   808014783
+   808014770
   ],
   "sx": 74.8,
-  "sy": 8.7
+  "sy": 8.7,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H15",
@@ -638,13 +684,14 @@
   "confidence": "high",
   "comment": "column 2 of 11",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965952,
-  "lon": 102.606042,
+  "lat": 17.966067,
+  "lon": 102.606077,
   "ways": [
-   808014782
+   808014772
   ],
   "sx": 73.9,
-  "sy": 11.0
+  "sy": 11.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H16",
@@ -657,13 +704,14 @@
   "confidence": "high",
   "comment": "column 3 of 11",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965885,
-  "lon": 102.60602,
+  "lat": 17.965989,
+  "lon": 102.606056,
   "ways": [
-   808014781
+   808014783
   ],
   "sx": 72.7,
-  "sy": 14.3
+  "sy": 14.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H17",
@@ -676,13 +724,14 @@
   "confidence": "high",
   "comment": "column 4 of 11; rotated digit",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965852,
-  "lon": 102.605995,
+  "lat": 17.965951,
+  "lon": 102.60603,
   "ways": [
-   808014781
+   808014782
   ],
   "sx": 71.2,
-  "sy": 15.9
+  "sy": 15.9,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H18",
@@ -695,13 +744,14 @@
   "confidence": "high",
   "comment": "column 5 of 11",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965784,
-  "lon": 102.605978,
+  "lat": 17.965874,
+  "lon": 102.606014,
   "ways": [
-   808014780
+   808014781
   ],
   "sx": 70.3,
-  "sy": 19.2
+  "sy": 19.2,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H19",
@@ -714,13 +764,14 @@
   "confidence": "high",
   "comment": "column 6 of 11",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965769,
-  "lon": 102.605948,
+  "lat": 17.965855,
+  "lon": 102.605983,
   "ways": [
-   808014780
+   808014781
   ],
   "sx": 68.5,
-  "sy": 20.0
+  "sy": 20.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H20",
@@ -733,13 +784,14 @@
   "confidence": "high",
   "comment": "column 7 of 11",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965718,
-  "lon": 102.605922,
+  "lat": 17.965796,
+  "lon": 102.605957,
   "ways": [
    808014780
   ],
   "sx": 67.0,
-  "sy": 22.5
+  "sy": 22.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H21",
@@ -752,13 +804,14 @@
   "confidence": "high",
   "comment": "column 8 of 11",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965671,
-  "lon": 102.605896,
+  "lat": 17.965742,
+  "lon": 102.605931,
   "ways": [
-   808014779
+   808014780
   ],
   "sx": 65.5,
-  "sy": 24.8
+  "sy": 24.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H22",
@@ -771,13 +824,14 @@
   "confidence": "high",
   "comment": "column 9 of 11",
   "img": "hi-t2b2-07.png",
-  "lat": 17.96563,
-  "lon": 102.605885,
+  "lat": 17.965695,
+  "lon": 102.60592,
   "ways": [
-   808014779
+   808014780
   ],
   "sx": 64.9,
-  "sy": 26.8
+  "sy": 26.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H23",
@@ -790,13 +844,14 @@
   "confidence": "high",
   "comment": "column 10 of 11",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965567,
-  "lon": 102.605853,
+  "lat": 17.965623,
+  "lon": 102.605889,
   "ways": [
-   808014778
+   808014779
   ],
   "sx": 63.1,
-  "sy": 29.9
+  "sy": 29.9,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H24",
@@ -809,13 +864,14 @@
   "confidence": "high",
   "comment": "column 11 of 11",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965533,
-  "lon": 102.605833,
+  "lat": 17.965583,
+  "lon": 102.605868,
   "ways": [
-   808014777
+   808014778
   ],
   "sx": 61.9,
-  "sy": 31.6
+  "sy": 31.6,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H25",
@@ -828,13 +884,14 @@
   "confidence": "high",
   "comment": "small building east of Nokeokoummane Road; team0 also 2",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965526,
-  "lon": 102.60613,
+  "lat": 17.965592,
+  "lon": 102.606181,
   "ways": [
    773853828
   ],
   "sx": 79.9,
-  "sy": 31.2
+  "sy": 31.2,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H26",
@@ -847,11 +904,14 @@
   "confidence": "medium",
   "comment": "off-sheet landmark label with Lao text; the building itself is on sector A3",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965859,
-  "lon": 102.606272,
-  "ways": [],
+  "lat": 17.965975,
+  "lon": 102.606321,
+  "ways": [
+   39349930
+  ],
   "sx": 88.0,
-  "sy": 14.9
+  "sy": 14.9,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H27",
@@ -864,11 +924,12 @@
   "confidence": "high",
   "comment": "Lao name plus English; team0 wrote only Temple",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965357,
-  "lon": 102.60521,
+  "lat": 17.96535,
+  "lon": 102.605219,
   "ways": [],
   "sx": 24.5,
-  "sy": 41.5
+  "sy": 41.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H28",
@@ -881,13 +942,14 @@
   "confidence": "high",
   "comment": "temple main hall",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965298,
-  "lon": 102.605176,
+  "lat": 17.965282,
+  "lon": 102.605184,
   "ways": [
    373889333
   ],
   "sx": 22.5,
-  "sy": 44.4
+  "sy": 44.4,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H29",
@@ -900,11 +962,14 @@
   "confidence": "high",
   "comment": "grouped polygons outlined as one building; team0 also 3",
   "img": "hi-t2b2-07.png",
-  "lat": 17.96527,
-  "lon": 102.605945,
-  "ways": [],
+  "lat": 17.965294,
+  "lon": 102.605993,
+  "ways": [
+   773853837
+  ],
   "sx": 69.1,
-  "sy": 43.9
+  "sy": 43.9,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H30",
@@ -917,13 +982,14 @@
   "confidence": "high",
   "comment": "west part of the big building east of H29",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965239,
-  "lon": 102.606073,
+  "lat": 17.965265,
+  "lon": 102.606129,
   "ways": [
    1467271499
   ],
   "sx": 76.9,
-  "sy": 45.1
+  "sy": 45.1,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H31",
@@ -936,13 +1002,14 @@
   "confidence": "high",
   "comment": "plus Lao text; east part of the same big building; team0 left it blank",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965254,
-  "lon": 102.606272,
+  "lat": 17.965294,
+  "lon": 102.606337,
   "ways": [
    1467271500
   ],
   "sx": 88.9,
-  "sy": 43.9
+  "sy": 43.9,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H32",
@@ -955,11 +1022,12 @@
   "confidence": "medium",
   "comment": "row of narrow units south of Rue Setthathirath 1 of 7; small tick-shaped glyphs",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965107,
-  "lon": 102.605832,
+  "lat": 17.965103,
+  "lon": 102.605879,
   "ways": [],
   "sx": 62.5,
-  "sy": 52.0
+  "sy": 52.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H33",
@@ -972,13 +1040,14 @@
   "confidence": "medium",
   "comment": "row 2 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965071,
-  "lon": 102.605913,
+  "lat": 17.965068,
+  "lon": 102.605965,
   "ways": [
-   373889340
+   775079531
   ],
   "sx": 67.5,
-  "sy": 53.5
+  "sy": 53.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H34",
@@ -991,13 +1060,14 @@
   "confidence": "medium",
   "comment": "row 3 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965048,
-  "lon": 102.605962,
+  "lat": 17.965045,
+  "lon": 102.606018,
   "ways": [
-   775079531
+   775079532
   ],
   "sx": 70.5,
-  "sy": 54.5
+  "sy": 54.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H35",
@@ -1010,13 +1080,14 @@
   "confidence": "medium",
   "comment": "row 4 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.965015,
-  "lon": 102.605986,
+  "lat": 17.965009,
+  "lon": 102.606044,
   "ways": [
-   775079535
+   775079533
   ],
   "sx": 72.0,
-  "sy": 56.0
+  "sy": 56.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H36",
@@ -1029,13 +1100,14 @@
   "confidence": "medium",
   "comment": "row 5 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.964981,
-  "lon": 102.606035,
+  "lat": 17.964974,
+  "lon": 102.606096,
   "ways": [
    775079534
   ],
   "sx": 75.0,
-  "sy": 57.5
+  "sy": 57.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H37",
@@ -1048,13 +1120,14 @@
   "confidence": "medium",
   "comment": "row 6 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.964959,
-  "lon": 102.606076,
+  "lat": 17.964951,
+  "lon": 102.606139,
   "ways": [
-   775079534
+   775079525
   ],
   "sx": 77.5,
-  "sy": 58.5
+  "sy": 58.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "H38",
@@ -1067,12 +1140,11 @@
   "confidence": "medium",
   "comment": "row 7 of 7",
   "img": "hi-t2b2-07.png",
-  "lat": 17.964936,
-  "lon": 102.606108,
-  "ways": [
-   775079525
-  ],
+  "lat": 17.964927,
+  "lon": 102.606174,
+  "ways": [],
   "sx": 79.5,
-  "sy": 59.5
+  "sy": 59.5,
+  "georef": "seam-grid-k10/9"
  }
 ]

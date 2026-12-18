@@ -1,15 +1,22 @@
 {
  "sector": "B4",
- "status": "proposed replacement, pending organiser agreement",
+ "status": "adopted 2026-12-12 (organiser agreement); data/match-B4.json and data/proposals-B4.json replaced",
  "model": {
-  "type": "north-up, isotropic paper scale, per-sheet translation",
-  "m_per_pct_x": 1.655,
-  "m_per_pct_y": 2.34,
+  "type": "north-up, seam-constrained 4x2 grid, scale factor k=10/9 over scale-bar m/%",
+  "m_per_pct_x": 1.8389,
+  "m_per_pct_y": 2.6,
+  "k": 1.1111111111111112,
   "rotation_deg": 0.0,
-  "E0_m": 189.46,
-  "N0_m": 7.79,
-  "origin": "E/N metres from lat 17.966, lon 102.606; E=E0+1.655*x_pct, N=N0-2.340*y_pct",
-  "scale_evidence": "10 m scale bar = 200.0 px at 400 ppi = 12.70 mm (56 sheets)"
+  "grid_origin_E_m": -273.31,
+  "grid_origin_N_m": 238.45,
+  "frame_pitch_m": [
+   157.96,
+   222.56
+  ],
+  "E0_m": 188.14,
+  "N0_m": 35.96,
+  "origin": "E/N metres from lat 17.966, lon 102.606; E=E0+m_per_pct_x*x_pct, N=N0-m_per_pct_y*y_pct",
+  "team_alignment": "evaluated, not adopted (see README)"
  },
  "validation": {
   "level_inside_old": {
@@ -21,6 +28,10 @@
    "inside_outside_agree_with_stored": 62
   },
   "level_inside_new": {
+   "inside": 55,
+   "total": 63
+  },
+  "level_inside_final": {
    "inside": 55,
    "total": 63
   }
