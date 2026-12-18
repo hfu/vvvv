@@ -33,7 +33,7 @@ Plan time and a person for this part. In Vientiane it went like this:
 | Check sectors that two teams covered | AI assistants, with the organiser's decisions | Part of the same work |
 | Place readings on the map, match them to buildings | A small program, checked by name matches | Part of the same work |
 | Set the rules: what is clear, what goes to the queue | Organiser | Human decisions — see [Method](METHODOLOGY.md) |
-| Type 118 values into OpenStreetMap; check 210 queue items | Organiser, by hand, in the iD editor | One focused session, with the [review page](review.html) |
+| Type 147 values into OpenStreetMap; check 139 queue items | Organiser, by hand, in the iD editor | One focused session, with the [review page](review.html) |
 | Publish and document the work | Organiser | Small steps, each checked before it went public |
 
 Two honest points:
@@ -90,8 +90,8 @@ the organiser.
 
 ## Judge it by the results
 
-118 buildings got a floor count, from 399 floor-count readings.
-210 readings are in a review queue, each with a reason. We did not
+147 buildings got a floor count, from 399 floor-count readings.
+139 readings are in a review queue, each with a reason. We did not
 drop them in silence, and we did not upload them blind.
 See [Results](data/statistics.md) for the numbers,
 [Method](METHODOLOGY.md) for how we worked, and

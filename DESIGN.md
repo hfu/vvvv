@@ -20,7 +20,7 @@ normal edits by the organiser, under his own account.
 
 1. **Put the field knowledge on the map.** Paper notes fade and get
    lost. In OpenStreetMap, they help everyone. The output of all this
-   work is simple on purpose: 118 buildings get a `building:levels`
+   work is simple on purpose: 147 buildings get a `building:levels`
    value.
 2. **A person answers for each edit.** No program uploads anything.
    A person opens each building in the iD editor, checks the
@@ -50,7 +50,7 @@ data/…/transcription-*.csv     504 notes, 399 of them floor counts
 data/match-<sector>.json       every reading, placed on the map
   │  match to OpenStreetMap buildings; apply the queue rules below
   ▼
-data/proposals-<sector>.json   118 proposals + 210 queue items
+data/proposals-<sector>.json   147 proposals + 139 queue items
   │  review page: pick a row, open iD, type the value
   ▼
 OpenStreetMap                  edited by the organiser, by hand
@@ -92,7 +92,7 @@ floors); glyphs we could not read; two teams giving different
 values; one OSM building with several printed parts; readings that
 land outside every building (we record the nearest building and the
 distance); buildings that already have a different value in OSM.
-210 items are in the queue. The
+139 items are in the queue. The
 [statistics page](data/statistics.md) lists them by reason.
 A queue item is not a failure. It means: a person should look at this
 one, with the sheet and the map side by side.
@@ -185,15 +185,18 @@ this repository — scans, readings, matches, proposals, method, and
 the review tool are all here. The OSM check still works years later,
 because it asks OpenStreetMap, not this project.
 
-## State of the work (2026-12-02)
+## State of the work (numbers updated 2026-12-18, after the B-sector replacement)
 
 - 12 sheets with writing, all read. Where two teams covered one
   sector, readings were checked against each other. 504 notes;
   399 floor-count readings.
-- **118 proposals**: 118 different buildings, none with a value in
-  OSM today. 97 high confidence, 21 medium. Mean 2.77 floors.
-  No value of 7 or more is proposed. **210 queue items.**
-- Fit error per sector: 3.2–6.9 m. The A2 test sector: 5.1 m.
+- **147 proposals**: 147 different buildings, none with a value in
+  OSM today. 124 high confidence, 23 medium. Mean 2.75 floors.
+  No value of 7 or more is proposed. **139 queue items.**
+  Count them again with `scripts/make_statistics.py`.
+- A sectors: fit error 3.9–5.1 m (A4: one control point). B sectors
+  use the seam-grid model; level readings inside a building: B1 62/77,
+  B2 49/52, B3 36/45, B4 55/63 (`data/georef/README.md`).
 - History: method + A2 test case (PR #1), all transcriptions (#2),
   index (#3), proposals for all sectors (#4), statistics (#5),
   static review page (#6) — merged. This document and the site
@@ -208,11 +211,12 @@ because it asks OpenStreetMap, not this project.
 - **Sector A4 rests on one control point.** Its shift has no error
   measure. We checked its 3 proposals against the handwriting and
   against named buildings. Still, take the most care with A4 in iD.
-- **Sector B1 has small buildings.** Only 40% of its readings landed
-  inside a building. Its queue is long, but most items miss by only a
+- **Sector B1 has small buildings.** With the seam-grid model, 62 of 77
+  readings landed inside a building. Its queue is long, but most items miss by only a
   few metres.
-- **The handwriting images cover the proposals only.** All 118
-  proposal buildings have their image in `data/snippets/`. The 210
+- **The handwriting images cover the proposals only.** All 147
+  proposal buildings have their image in `data/snippets/` (cut by
+  `scripts/make_snippets.py`, see PR #15). The 139
   queue items do not; their evidence is the note numbers and the
   scanned PDFs. Queue images can be added in the same way if a later
   editing session needs them.

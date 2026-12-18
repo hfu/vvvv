@@ -7,7 +7,7 @@ and put it into OpenStreetMap. It also shows how you can do the same
 in your city.</p>
 
 <div class="stats">
-  <div class="stat"><b>118</b><span>buildings get a floor count<br>(building:levels) in OpenStreetMap</span></div>
+  <div class="stat"><b>147</b><span>buildings get a floor count<br>(building:levels) in OpenStreetMap</span></div>
   <div class="stat"><b>504</b><span>handwritten notes<br>read from the paper</span></div>
   <div class="stat"><b>12</b><span>sheets with writing,<br>8 sectors, 7 teams</span></div>
 </div>
@@ -46,7 +46,7 @@ in your city.</p>
 4. **Match to the map.** We placed each reading on the map and matched
    it to an OpenStreetMap building. We did not guess the hard cases.
    Unclear readings went to a review queue, each with a reason.
-   118 buildings came out as clear proposals.
+   147 buildings came out as clear proposals.
 5. **Upload, by hand.** The organiser types each value into the iD
    editor, under his own account. He checks the evidence for each
    building first. Nothing is uploaded by a program. The

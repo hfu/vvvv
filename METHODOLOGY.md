@@ -153,17 +153,17 @@ streets identified in the OSM street graph and located on the sheet.
 Per-sector files: `data/proposals-<sector>.json` (proposals + review
 queue) and `data/match-<sector>.json` (every annotation, transformed).
 
-| Sector | Control points | Fit RMS | Level rows inside a building | Proposals | Queue |
+| Sector | Control points | Fit RMS (B: model, see note) | Level rows inside a building | Proposals | Queue |
 |---|---|---|---|---|---|
 | A1 | 3 | 4.4 m | 88% | 11 | 7 |
 | A3 | 2 | 3.9 m | 68% | 7 | 31 |
 | A4 | 1 | — (single point) | 67% | 3 | 16 |
-| B1 | 2 | 4.7 m | 40% | 21 | 51 |
-| B2 | 5 | 5.8 m | 83% | 16 | 18 |
-| B3 | 3 | 6.9 m | 53% | 10 | 37 |
-| B4 | 2 | 3.2 m | 78% | 25 | 37 |
+| B1 | 2 | seam-grid model | 81% (62/77) | 48 | 23 |
+| B2 | 5 | seam-grid model | 94% (49/52) | 9 | 11 |
+| B3 | 3 | seam-grid model | 80% (36/45) | 18 | 18 |
+| B4 | 2 | seam-grid model | 87% (55/63) | 26 | 20 |
 
-With A2's 25, the review page now holds **118 proposals** and 210
+With A2's 25, the review page now holds **147 proposals** and 139
 queue items. Notes on the weaker fits:
 
 - **B1** has the smallest buildings in the corpus; most of its misses
