@@ -1,15 +1,53 @@
 {
  "proposals": [
   {
+   "way": 202778198,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "6"
+   ],
+   "lat": 17.967727,
+   "lon": 102.605418,
+   "current": null,
+   "sector": "A2"
+  },
+  {
+   "way": 808014762,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "35",
+    "A3:3:U15"
+   ],
+   "lat": 17.966786,
+   "lon": 102.606339,
+   "current": null,
+   "sector": "A2"
+  },
+  {
+   "way": 808014763,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "34"
+   ],
+   "lat": 17.96681,
+   "lon": 102.606269,
+   "current": null,
+   "sector": "A2"
+  },
+  {
    "way": 808014765,
    "value": "2",
    "conf": "high",
    "evidence": [
     "43"
    ],
-   "lat": 17.966511,
-   "lon": 102.606189,
-   "current": null
+   "lat": 17.96648,
+   "lon": 102.606269,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 808014766,
@@ -18,20 +56,10 @@
    "evidence": [
     "42"
    ],
-   "lat": 17.966624,
-   "lon": 102.60601,
-   "current": null
-  },
-  {
-   "way": 808014768,
-   "value": "4",
-   "conf": "high",
-   "evidence": [
-    "45"
-   ],
-   "lat": 17.966286,
-   "lon": 102.6061,
-   "current": null
+   "lat": 17.966598,
+   "lon": 102.606078,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 808014769,
@@ -40,9 +68,22 @@
    "evidence": [
     "44"
    ],
-   "lat": 17.966368,
-   "lon": 102.606119,
-   "current": null
+   "lat": 17.966316,
+   "lon": 102.6062,
+   "current": null,
+   "sector": "A2"
+  },
+  {
+   "way": 808014775,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "45"
+   ],
+   "lat": 17.966222,
+   "lon": 102.606183,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 816933103,
@@ -51,9 +92,10 @@
    "evidence": [
     "38"
    ],
-   "lat": 17.966741,
-   "lon": 102.605765,
-   "current": null
+   "lat": 17.966716,
+   "lon": 102.605818,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 816933104,
@@ -62,110 +104,59 @@
    "evidence": [
     "37"
    ],
-   "lat": 17.966788,
-   "lon": 102.605667,
-   "current": null
+   "lat": 17.966763,
+   "lon": 102.605714,
+   "current": null,
+   "sector": "A2"
   },
   {
-   "way": 816933106,
-   "value": "1",
-   "conf": "high",
-   "evidence": [
-    "40"
-   ],
-   "lat": 17.966579,
-   "lon": 102.605662,
-   "current": null
-  },
-  {
-   "way": 816933116,
-   "value": "2",
-   "conf": "high",
-   "evidence": [
-    "30"
-   ],
-   "lat": 17.966897,
-   "lon": 102.605984,
-   "current": null
-  },
-  {
-   "way": 816933117,
+   "way": 816933108,
    "value": "3",
    "conf": "high",
    "evidence": [
     "36"
    ],
-   "lat": 17.966836,
-   "lon": 102.605536,
-   "current": null
-  },
-  {
-   "way": 816933119,
-   "value": "3",
-   "conf": "medium",
-   "evidence": [
-    "29"
-   ],
-   "lat": 17.96692,
-   "lon": 102.605935,
-   "current": null
-  },
-  {
-   "way": 816933120,
-   "value": "4",
-   "conf": "high",
-   "evidence": [
-    "28"
-   ],
-   "lat": 17.966945,
-   "lon": 102.605869,
-   "current": null
+   "lat": 17.96681,
+   "lon": 102.605575,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 816933121,
    "value": "3",
    "conf": "high",
    "evidence": [
-    "27"
-   ],
-   "lat": 17.966968,
-   "lon": 102.60582,
-   "current": null
-  },
-  {
-   "way": 816933122,
-   "value": "3",
-   "conf": "high",
-   "evidence": [
     "25",
     "26"
    ],
-   "lat": 17.966993,
-   "lon": 102.605738,
-   "current": null
+   "lat": 17.966998,
+   "lon": 102.605783,
+   "current": null,
+   "sector": "A2"
+  },
+  {
+   "way": 816933123,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "24"
+   ],
+   "lat": 17.967021,
+   "lon": 102.605748,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 816933124,
    "value": "3",
    "conf": "high",
    "evidence": [
-    "23",
-    "24"
+    "23"
    ],
-   "lat": 17.967017,
-   "lon": 102.605673,
-   "current": null
-  },
-  {
-   "way": 816933125,
-   "value": "2",
-   "conf": "high",
-   "evidence": [
-    "22"
-   ],
-   "lat": 17.967041,
-   "lon": 102.605607,
-   "current": null
+   "lat": 17.967021,
+   "lon": 102.605714,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 876617451,
@@ -174,9 +165,10 @@
    "evidence": [
     "16"
    ],
-   "lat": 17.967231,
-   "lon": 102.605166,
-   "current": null
+   "lat": 17.967233,
+   "lon": 102.605175,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 876617452,
@@ -185,9 +177,10 @@
    "evidence": [
     "15"
    ],
-   "lat": 17.967354,
-   "lon": 102.605202,
-   "current": null
+   "lat": 17.967374,
+   "lon": 102.60521,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 876617453,
@@ -196,20 +189,23 @@
    "evidence": [
     "14"
    ],
-   "lat": 17.967456,
-   "lon": 102.605254,
-   "current": null
+   "lat": 17.967491,
+   "lon": 102.605262,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 876617454,
    "value": "2",
    "conf": "high",
    "evidence": [
+    "12",
     "13"
    ],
-   "lat": 17.967527,
-   "lon": 102.605091,
-   "current": null
+   "lat": 17.967562,
+   "lon": 102.605036,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 876617459,
@@ -218,42 +214,34 @@
    "evidence": [
     "18"
    ],
-   "lat": 17.967156,
-   "lon": 102.605412,
-   "current": null
+   "lat": 17.967162,
+   "lon": 102.605436,
+   "current": null,
+   "sector": "A2"
   },
   {
-   "way": 876617462,
-   "value": "5",
+   "way": 906928880,
+   "value": "3",
    "conf": "high",
    "evidence": [
-    "11"
+    "21"
    ],
-   "lat": 17.967594,
-   "lon": 102.604993,
-   "current": null
+   "lat": 17.967491,
+   "lon": 102.605939,
+   "current": null,
+   "sector": "A2"
   },
   {
-   "way": 876617463,
-   "value": "4",
+   "way": 906928884,
+   "value": "3",
    "conf": "high",
    "evidence": [
-    "10"
+    "7"
    ],
-   "lat": 17.967638,
-   "lon": 102.604962,
-   "current": null
-  },
-  {
-   "way": 876617466,
-   "value": "2",
-   "conf": "high",
-   "evidence": [
-    "12"
-   ],
-   "lat": 17.967529,
-   "lon": 102.605041,
-   "current": null
+   "lat": 17.967703,
+   "lon": 102.60554,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 906928885,
@@ -262,9 +250,10 @@
    "evidence": [
     "8"
    ],
-   "lat": 17.967582,
-   "lon": 102.605654,
-   "current": null
+   "lat": 17.967656,
+   "lon": 102.605679,
+   "current": null,
+   "sector": "A2"
   },
   {
    "way": 906928886,
@@ -273,102 +262,176 @@
    "evidence": [
     "9"
    ],
-   "lat": 17.967536,
-   "lon": 102.605736,
-   "current": null
+   "lat": 17.967609,
+   "lon": 102.605766,
+   "current": null,
+   "sector": "A2"
+  },
+  {
+   "way": 922891467,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "2"
+   ],
+   "lat": 17.967915,
+   "lon": 102.605089,
+   "current": null,
+   "sector": "A2"
+  },
+  {
+   "way": 922891468,
+   "value": "5",
+   "conf": "high",
+   "evidence": [
+    "1"
+   ],
+   "lat": 17.967985,
+   "lon": 102.605002,
+   "current": null,
+   "sector": "A2"
   }
  ],
  "queue": [
   {
-   "id": "1",
-   "reading": "5",
-   "lat": 17.967907,
-   "lon": 102.605018,
-   "reason": "no building polygon at this position"
+   "way": 816933105,
+   "id": "39",
+   "reading": "8-like glyph (team 0)",
+   "lat": 17.966645,
+   "lon": 102.605783,
+   "reason": "exception glyph (8-like); held for cross-check with team3"
   },
   {
-   "id": "2",
-   "reading": "4",
-   "lat": 17.96784,
-   "lon": 102.605099,
-   "reason": "no building polygon at this position"
+   "way": 816933106,
+   "id": "40",
+   "reading": "1 (team 0)",
+   "lat": 17.966527,
+   "lon": 102.605714,
+   "reason": "OSM already records building:levels=8; field reading is 1"
+  },
+  {
+   "way": 816933107,
+   "id": "41",
+   "reading": "8-like glyph (team 0)",
+   "lat": 17.966457,
+   "lon": 102.605662,
+   "reason": "exception glyph (8-like); held for cross-check with team3"
+  },
+  {
+   "way": 816933116,
+   "id": "29",
+   "reading": "3 (team 0)",
+   "lat": 17.966927,
+   "lon": 102.605992,
+   "reason": "OSM already records building:levels=2; field reading is 3"
+  },
+  {
+   "way": 816933119,
+   "id": "28",
+   "reading": "4 (team 0)",
+   "lat": 17.966951,
+   "lon": 102.605922,
+   "reason": "OSM already records building:levels=3; field reading is 4"
+  },
+  {
+   "way": 816933120,
+   "id": "27",
+   "reading": "3 (team 0)",
+   "lat": 17.966974,
+   "lon": 102.60587,
+   "reason": "OSM already records building:levels=4; field reading is 3"
+  },
+  {
+   "way": 816933125,
+   "id": "22",
+   "reading": "2 (team 0)",
+   "lat": 17.967045,
+   "lon": 102.605644,
+   "reason": "OSM already records building:levels=3; field reading is 2"
+  },
+  {
+   "way": 816933126,
+   "id": "31",
+   "reading": "8-like glyph (team 0)",
+   "lat": 17.967068,
+   "lon": 102.606044,
+   "reason": "exception glyph (8-like); held for cross-check with team3"
+  },
+  {
+   "way": 876617463,
+   "id": "10,11",
+   "reading": "4 (team 0); 5 (team 0)",
+   "lat": 17.96768,
+   "lon": 102.60495,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
+  },
+  {
+   "way": 922891465,
+   "id": "5",
+   "reading": "8-like glyph (team 0)",
+   "lat": 17.967891,
+   "lon": 102.605262,
+   "reason": "exception glyph (8-like); held for cross-check with team3"
   },
   {
    "id": "3",
    "reading": "2",
-   "lat": 17.96795,
-   "lon": 102.605399,
-   "reason": "no building polygon at this position"
+   "lat": 17.968056,
+   "lon": 102.605401,
+   "reason": "no building polygon at this position (nearest building way 922891466, 1.1 m away)",
+   "sector": "A2"
   },
   {
-   "id": "5",
-   "reading": "8-like glyph",
-   "lat": 17.967811,
-   "lon": 102.605263,
-   "reason": "no building polygon at this position"
-  },
-  {
-   "id": "6",
-   "reading": "3",
-   "lat": 17.967657,
-   "lon": 102.605408,
-   "reason": "no building polygon at this position"
-  },
-  {
-   "id": "7",
-   "reading": "3",
-   "lat": 17.96763,
-   "lon": 102.605523,
-   "reason": "no building polygon at this position"
-  },
-  {
-   "id": "21",
-   "reading": "3",
-   "lat": 17.967424,
-   "lon": 102.605898,
-   "reason": "no building polygon at this position"
+   "id": "30",
+   "reading": "2",
+   "lat": 17.966904,
+   "lon": 102.606044,
+   "reason": "no building polygon at this position (nearest building way 816933116, 3.2 m away)",
+   "sector": "A2"
   },
   {
    "id": "33",
    "reading": "4",
-   "lat": 17.96685,
-   "lon": 102.606082,
-   "reason": "no building polygon at this position"
+   "lat": 17.966857,
+   "lon": 102.606148,
+   "reason": "no building polygon at this position (nearest building way 808014764, 0.6 m away)",
+   "sector": "A2"
   },
   {
-   "id": "34",
-   "reading": "4",
-   "lat": 17.966803,
-   "lon": 102.606196,
-   "reason": "no building polygon at this position"
+   "way": 922891465,
+   "id": "4",
+   "reading": "RUBY",
+   "lat": 17.967962,
+   "lon": 102.60528,
+   "reason": "name annotation on this building (not a level): shop name; level is id 5",
+   "sector": "A2"
   },
   {
-   "id": "35",
-   "reading": "4",
-   "lat": 17.966779,
-   "lon": 102.606262,
-   "reason": "no building polygon at this position"
+   "way": 876617459,
+   "id": "17",
+   "reading": "MIMI",
+   "lat": 17.967233,
+   "lon": 102.605401,
+   "reason": "name annotation on this building (not a level): shop name; level is id 18",
+   "sector": "A2"
   },
   {
-   "id": "31",
-   "reading": "8-like glyph",
-   "lat": 17.967043,
-   "lon": 102.605987,
-   "reason": "exception glyph (8-like); held for cross-check with team3"
+   "way": 906928880,
+   "id": "20",
+   "reading": "Adidas",
+   "lat": 17.967586,
+   "lon": 102.605974,
+   "reason": "name annotation on this building (not a level): shop name; level is id 21",
+   "sector": "A2"
   },
   {
-   "id": "39",
-   "reading": "8-like glyph",
-   "lat": 17.96668,
-   "lon": 102.60573,
-   "reason": "exception glyph (8-like); held for cross-check with team3"
-  },
-  {
-   "id": "41",
-   "reading": "8-like glyph",
-   "lat": 17.966519,
-   "lon": 102.605611,
-   "reason": "exception glyph (8-like); held for cross-check with team3"
+   "way": 808014764,
+   "id": "32",
+   "reading": "MANGO",
+   "lat": 17.966974,
+   "lon": 102.606217,
+   "reason": "name annotation on this building (not a level): shop name; levels are ids 33-35",
+   "sector": "A2"
   }
  ]
 }

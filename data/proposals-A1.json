@@ -8,8 +8,8 @@
     "L3",
     "L11"
    ],
-   "lat": 17.967625,
-   "lon": 102.604156,
+   "lat": 17.967616,
+   "lon": 102.604178,
    "current": null,
    "sector": "A1"
   },
@@ -20,8 +20,8 @@
    "evidence": [
     "L1"
    ],
-   "lat": 17.967803,
-   "lon": 102.603908,
+   "lat": 17.967801,
+   "lon": 102.603912,
    "current": null,
    "sector": "A1"
   },
@@ -32,8 +32,8 @@
    "evidence": [
     "L4"
    ],
-   "lat": 17.967548,
-   "lon": 102.603832,
+   "lat": 17.96751,
+   "lon": 102.603839,
    "current": null,
    "sector": "A1"
   },
@@ -44,8 +44,8 @@
    "evidence": [
     "L10"
    ],
-   "lat": 17.967519,
-   "lon": 102.604408,
+   "lat": 17.96751,
+   "lon": 102.604445,
    "current": null,
    "sector": "A1"
   },
@@ -56,8 +56,8 @@
    "evidence": [
     "L22"
    ],
-   "lat": 17.967245,
-   "lon": 102.604456,
+   "lat": 17.967204,
+   "lon": 102.604502,
    "current": null,
    "sector": "A1"
   },
@@ -68,8 +68,8 @@
    "evidence": [
     "L19"
    ],
-   "lat": 17.967108,
-   "lon": 102.603895,
+   "lat": 17.967018,
+   "lon": 102.603917,
    "current": null,
    "sector": "A1"
   },
@@ -80,8 +80,20 @@
    "evidence": [
     "L20"
    ],
-   "lat": 17.967026,
-   "lon": 102.604116,
+   "lat": 17.966938,
+   "lon": 102.604152,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 876605307,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "L15"
+   ],
+   "lat": 17.967411,
+   "lon": 102.604074,
    "current": null,
    "sector": "A1"
   },
@@ -92,8 +104,8 @@
    "evidence": [
     "L17"
    ],
-   "lat": 17.967362,
-   "lon": 102.60428,
+   "lat": 17.967326,
+   "lon": 102.604315,
    "current": null,
    "sector": "A1"
   },
@@ -104,8 +116,8 @@
    "evidence": [
     "L7"
    ],
-   "lat": 17.967799,
-   "lon": 102.604559,
+   "lat": 17.967834,
+   "lon": 102.604596,
    "current": null,
    "sector": "A1"
   },
@@ -116,8 +128,8 @@
    "evidence": [
     "L8"
    ],
-   "lat": 17.967691,
-   "lon": 102.604517,
+   "lat": 17.96771,
+   "lon": 102.604555,
    "current": null,
    "sector": "A1"
   },
@@ -128,8 +140,20 @@
    "evidence": [
     "L9"
    ],
-   "lat": 17.967614,
-   "lon": 102.60447,
+   "lat": 17.96762,
+   "lon": 102.604508,
+   "current": null,
+   "sector": "A1"
+  },
+  {
+   "way": 877586640,
+   "value": "4",
+   "conf": "high",
+   "evidence": [
+    "L6"
+   ],
+   "lat": 17.968121,
+   "lon": 102.604737,
    "current": null,
    "sector": "A1"
   }
@@ -139,58 +163,33 @@
    "way": 374559021,
    "id": "L14",
    "reading": "unsure (team 0)",
-   "lat": 17.967508,
-   "lon": 102.604616,
+   "lat": 17.96751,
+   "lon": 102.604664,
    "reason": "unreadable / non-numeric level reading on this building"
   },
   {
    "way": 876617461,
    "id": "L12,L13",
    "reading": "4 (team 0); 3 (team 0)",
-   "lat": 17.967722,
-   "lon": 102.604716,
+   "lat": 17.967757,
+   "lon": 102.604763,
    "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
-   "id": "L6",
-   "reading": "4",
-   "lat": 17.968047,
-   "lon": 102.604699,
-   "reason": "no building polygon at this position (nearest building way 877586640, 3.0 m away)",
-   "sector": "A1"
-  },
-  {
-   "id": "L15",
-   "reading": "3",
-   "lat": 17.967449,
-   "lon": 102.604053,
-   "reason": "no building polygon at this position (nearest building way 876605307, 0.6 m away)",
-   "sector": "A1"
-  },
-  {
-   "way": 374559004,
-   "id": "L2",
-   "reading": "homedeal",
-   "lat": 17.967743,
-   "lon": 102.603976,
-   "reason": "name annotation on this building (not a level): cursive as written under L1; possibly a business name (Home Deal?)",
-   "sector": "A1"
-  },
-  {
-   "way": 876611918,
-   "id": "L18",
-   "reading": "parking",
-   "lat": 17.967214,
-   "lon": 102.604022,
-   "reason": "name annotation on this building (not a level): cursive label along the street strip",
+   "way": 876605308,
+   "id": "L16",
+   "reading": "Construction (crossed out)",
+   "lat": 17.967388,
+   "lon": 102.604195,
+   "reason": "note annotation on this building (not a level): the writer wrote Construction then struck it through; a scribbled-out mark below; the group may not be a finished building",
    "sector": "A1"
   },
   {
    "way": 374559020,
    "id": "L21",
    "reading": "Commercial",
-   "lat": 17.967294,
-   "lon": 102.604517,
+   "lat": 17.967263,
+   "lon": 102.604565,
    "reason": "name annotation on this building (not a level): big building south-east of the Hengboun junction",
    "sector": "A1"
   }
