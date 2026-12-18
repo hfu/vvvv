@@ -10,13 +10,14 @@
   "confidence": "high",
   "comment": "big building in the north",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967803,
-  "lon": 102.603908,
+  "lat": 17.967801,
+  "lon": 102.603912,
   "ways": [
    374559004
   ],
   "sx": 35.7,
-  "sy": 22.9
+  "sy": 22.9,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L2",
@@ -29,13 +30,12 @@
   "confidence": "medium",
   "comment": "cursive as written under L1; possibly a business name (Home Deal?)",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967743,
-  "lon": 102.603976,
-  "ways": [
-   374559004
-  ],
+  "lat": 17.967738,
+  "lon": 102.603985,
+  "ways": [],
   "sx": 39.9,
-  "sy": 25.6
+  "sy": 25.6,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L3",
@@ -48,13 +48,14 @@
   "confidence": "high",
   "comment": "crossed-4 glyph; building east of Thanon Cao Anu",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967625,
-  "lon": 102.604156,
+  "lat": 17.967616,
+  "lon": 102.604178,
   "ways": [
    374559003
   ],
   "sx": 51.0,
-  "sy": 30.8
+  "sy": 30.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L4",
@@ -67,13 +68,14 @@
   "confidence": "high",
   "comment": "long building south of Chemin Hengboun",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967548,
-  "lon": 102.603832,
+  "lat": 17.96751,
+  "lon": 102.603839,
   "ways": [
    374559014
   ],
   "sx": 31.5,
-  "sy": 35.3
+  "sy": 35.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L5",
@@ -86,11 +88,12 @@
   "confidence": "medium",
   "comment": "long arrow drawn along the L4 building with a second 3; the whole building is 3",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967368,
-  "lon": 102.603867,
+  "lat": 17.96731,
+  "lon": 102.603881,
   "ways": [],
   "sx": 33.9,
-  "sy": 43.8
+  "sy": 43.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L6",
@@ -103,11 +106,14 @@
   "confidence": "high",
   "comment": "building at the top edge",
   "img": "hi-t0a1-02.png",
-  "lat": 17.968047,
-  "lon": 102.604699,
-  "ways": [],
+  "lat": 17.968121,
+  "lon": 102.604737,
+  "ways": [
+   877586640
+  ],
   "sx": 83.2,
-  "sy": 9.3
+  "sy": 9.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L7",
@@ -120,13 +126,14 @@
   "confidence": "high",
   "comment": "building complex north-east unit",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967799,
-  "lon": 102.604559,
+  "lat": 17.967834,
+  "lon": 102.604596,
   "ways": [
    876617449
   ],
   "sx": 75.1,
-  "sy": 21.5
+  "sy": 21.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L8",
@@ -139,13 +146,14 @@
   "confidence": "medium",
   "comment": "overwritten 4-like glyph; complex middle unit",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967691,
-  "lon": 102.604517,
+  "lat": 17.96771,
+  "lon": 102.604555,
   "ways": [
    876617450
   ],
   "sx": 72.7,
-  "sy": 26.8
+  "sy": 26.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L9",
@@ -158,13 +166,14 @@
   "confidence": "high",
   "comment": "complex unit",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967614,
-  "lon": 102.60447,
+  "lat": 17.96762,
+  "lon": 102.604508,
   "ways": [
    876617468
   ],
   "sx": 70.0,
-  "sy": 30.6
+  "sy": 30.6,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L10",
@@ -177,13 +186,14 @@
   "confidence": "high",
   "comment": "complex south unit",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967519,
-  "lon": 102.604408,
+  "lat": 17.96751,
+  "lon": 102.604445,
   "ways": [
    374559018
   ],
   "sx": 66.4,
-  "sy": 35.3
+  "sy": 35.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L11",
@@ -196,13 +206,14 @@
   "confidence": "high",
   "comment": "crossed-4 glyph; complex west unit",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967618,
-  "lon": 102.604138,
+  "lat": 17.967606,
+  "lon": 102.604159,
   "ways": [
    374559003
   ],
   "sx": 49.9,
-  "sy": 31.2
+  "sy": 31.2,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L12",
@@ -215,13 +226,14 @@
   "confidence": "high",
   "comment": "building east of Chemin Hanoi",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967722,
-  "lon": 102.604716,
+  "lat": 17.967757,
+  "lon": 102.604763,
   "ways": [
    876617461
   ],
   "sx": 84.7,
-  "sy": 24.8
+  "sy": 24.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L13",
@@ -234,13 +246,14 @@
   "confidence": "high",
   "comment": "same building east part",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967697,
-  "lon": 102.604799,
+  "lat": 17.967733,
+  "lon": 102.604852,
   "ways": [
    876617461
   ],
   "sx": 89.8,
-  "sy": 25.8
+  "sy": 25.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L14",
@@ -253,13 +266,14 @@
   "confidence": "low",
   "comment": "small loop glyph (alpha-like); possibly a loose 2 or an 8-form; single witness - do not use without verification",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967508,
-  "lon": 102.604616,
+  "lat": 17.96751,
+  "lon": 102.604664,
   "ways": [
    374559021
   ],
   "sx": 79.0,
-  "sy": 35.3
+  "sy": 35.3,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L15",
@@ -272,11 +286,14 @@
   "confidence": "high",
   "comment": "building group south of Hengboun west unit",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967449,
-  "lon": 102.604053,
-  "ways": [],
+  "lat": 17.967411,
+  "lon": 102.604074,
+  "ways": [
+   876605307
+  ],
   "sx": 45.0,
-  "sy": 39.5
+  "sy": 39.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L16",
@@ -289,11 +306,14 @@
   "confidence": "high",
   "comment": "the writer wrote Construction then struck it through; a scribbled-out mark below; the group may not be a finished building",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967422,
-  "lon": 102.604168,
-  "ways": [],
+  "lat": 17.967388,
+  "lon": 102.604195,
+  "ways": [
+   876605308
+  ],
   "sx": 52.0,
-  "sy": 40.5
+  "sy": 40.5,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L17",
@@ -306,13 +326,14 @@
   "confidence": "high",
   "comment": "same group east unit; a divider line is drawn at the group",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967362,
-  "lon": 102.60428,
+  "lat": 17.967326,
+  "lon": 102.604315,
   "ways": [
    876605310
   ],
   "sx": 58.9,
-  "sy": 43.1
+  "sy": 43.1,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L18",
@@ -325,13 +346,12 @@
   "confidence": "medium",
   "comment": "cursive label along the street strip",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967214,
-  "lon": 102.604022,
-  "ways": [
-   876611918
-  ],
+  "lat": 17.967145,
+  "lon": 102.604047,
+  "ways": [],
   "sx": 43.5,
-  "sy": 50.8
+  "sy": 50.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L19",
@@ -344,13 +364,14 @@
   "confidence": "high",
   "comment": "big building in the south-centre",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967108,
-  "lon": 102.603895,
+  "lat": 17.967018,
+  "lon": 102.603917,
   "ways": [
    374565110
   ],
   "sx": 36.0,
-  "sy": 56.2
+  "sy": 56.2,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L20",
@@ -363,13 +384,14 @@
   "confidence": "high",
   "comment": "same building east part",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967026,
-  "lon": 102.604116,
+  "lat": 17.966938,
+  "lon": 102.604152,
   "ways": [
    876605303
   ],
   "sx": 49.5,
-  "sy": 59.6
+  "sy": 59.6,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L21",
@@ -382,13 +404,14 @@
   "confidence": "high",
   "comment": "big building south-east of the Hengboun junction",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967294,
-  "lon": 102.604517,
+  "lat": 17.967263,
+  "lon": 102.604565,
   "ways": [
    374559020
   ],
   "sx": 73.3,
-  "sy": 45.8
+  "sy": 45.8,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "L22",
@@ -401,12 +424,13 @@
   "confidence": "medium",
   "comment": "crossed glyph under the Commercial text; same building",
   "img": "hi-t0a1-02.png",
-  "lat": 17.967245,
-  "lon": 102.604456,
+  "lat": 17.967204,
+  "lon": 102.604502,
   "ways": [
    374559020
   ],
   "sx": 69.7,
-  "sy": 48.3
+  "sy": 48.3,
+  "georef": "seam-grid-k10/9"
  }
 ]

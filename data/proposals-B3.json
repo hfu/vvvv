@@ -1,18 +1,6 @@
 {
  "proposals": [
   {
-   "way": 39349930,
-   "value": "1",
-   "conf": "high",
-   "evidence": [
-    "P1"
-   ],
-   "lat": 17.96604,
-   "lon": 102.606708,
-   "current": null,
-   "sector": "B3"
-  },
-  {
    "way": 773578410,
    "value": "1",
    "conf": "high",

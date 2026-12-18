@@ -49,9 +49,9 @@ comment.
 ## Statistics
 
 [Statistics — what this material adds to the map](statistics.md):
-147 buildings receive a `building:levels` value, out of 504 transcribed
+153 buildings receive a `building:levels` value, out of 504 transcribed
 annotations (399 floor-count readings); the page also breaks down the
-139 review-queue items by reason.
+133 review-queue items by reason.
 
 ## Upload proposals (all sectors)
 
@@ -71,7 +71,7 @@ annotation tables they were built from:
 - B3: [proposals](proposals-B3.json) · [matches](match-B3.json)
 - B4: [proposals](proposals-B4.json) · [matches](match-B4.json)
 
-147 proposals in total; see METHODOLOGY.md, "Proposals for all
+153 proposals in total; see METHODOLOGY.md, "Proposals for all
 sectors", for fit quality per sector.
 
 ## Single-witness sectors

@@ -6,7 +6,7 @@ position of the FIRST evidence note of the proposal. Page is rendered at
 300 dpi; the crop is centred on (x_pct, y_pct) of the page.
 Needs: pdftoppm (poppler), Pillow.  Run from the repository root:
 
-  python3 scripts/make_snippets.py B1 B2 B3 B4      # sectors to cut
+  python3 scripts/make_snippets.py A1 A2 A3 A4 B1 B2 B3 B4   # sectors to cut
   python3 scripts/make_snippets.py --check B1       # list stale/missing only
 
 Evidence ids: "N4" (single team on the sheet) or "2:H25" (team:id).
@@ -16,6 +16,11 @@ from PIL import Image
 
 # sector -> list of (team, pdf, page, transcription csv)
 SHEETS = {
+    "A1": [(0, "src/team0.pdf", 2, "data/team0-A1/transcription-team0-A1.csv")],
+    "A2": [(0, "src/team0.pdf", 3, "data/team0-A2/transcription-team0-A2.csv")],
+    "A3": [(3, "src/team3.pdf", 4, "data/team3-A3/transcription-team3-A3.csv"),
+           (4, "src/team4.pdf", 4, "data/team4-A3/transcription-team4-A3.csv")],
+    "A4": [(4, "src/team4.pdf", 5, "data/team4-A4/transcription-team4-A4.csv")],
     "B1": [(1, "src/team1.pdf", 6, "data/team1-B1/transcription-team1-B1.csv")],
     "B2": [(0, "src/team0.pdf", 7, "data/team0-B2/transcription-team0-B2.csv"),
            (2, "src/team2.pdf", 7, "data/team2-B2/transcription-team2-B2.csv")],
@@ -38,7 +43,8 @@ def main(argv):
     check = "--check" in argv
     sectors = [a for a in argv if a in SHEETS]
     for sec in sectors:
-        props = json.load(open(f"data/proposals-{sec}.json"))["proposals"]
+        pf = "data/team0-A2/proposals-team0-A2.json" if sec == "A2" else f"data/proposals-{sec}.json"
+        props = json.load(open(pf))["proposals"]
         sheets = {t: (pdf, pg, {r["id"]: r for r in csv.DictReader(open(c, encoding="utf-8"))})
                   for t, pdf, pg, c in SHEETS[sec]}
         single = len(sheets) == 1

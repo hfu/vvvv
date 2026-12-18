@@ -9,9 +9,14 @@
   "reading": "5",
   "confidence": "high",
   "comment": "curly 5 (Arabic or Lao - same value)",
-  "lat": 17.967907,
-  "lon": 102.605018,
-  "ways": []
+  "lat": 17.967985,
+  "lon": 102.605002,
+  "ways": [
+   922891468
+  ],
+  "sx": 12.0,
+  "sy": 15.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "2",
@@ -23,9 +28,14 @@
   "reading": "4",
   "confidence": "high",
   "comment": "",
-  "lat": 17.96784,
-  "lon": 102.605099,
-  "ways": []
+  "lat": 17.967915,
+  "lon": 102.605089,
+  "ways": [
+   922891467
+  ],
+  "sx": 17.0,
+  "sy": 18.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "3",
@@ -37,9 +47,12 @@
   "reading": "2",
   "confidence": "high",
   "comment": "",
-  "lat": 17.96795,
-  "lon": 102.605399,
-  "ways": []
+  "lat": 17.968056,
+  "lon": 102.605401,
+  "ways": [],
+  "sx": 35.0,
+  "sy": 12.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "4",
@@ -51,11 +64,14 @@
   "reading": "RUBY",
   "confidence": "high",
   "comment": "shop name; level is id 5",
-  "lat": 17.967872,
-  "lon": 102.605281,
+  "lat": 17.967962,
+  "lon": 102.60528,
   "ways": [
-   "922891465"
-  ]
+   922891465
+  ],
+  "sx": 28.0,
+  "sy": 16.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "5",
@@ -67,9 +83,14 @@
   "reading": "8-like glyph",
   "confidence": "low",
   "comment": "EXCEPTION: two-loop glyph reads as 8; implausible under 7-floor cap; recurs at ids 31 39 41",
-  "lat": 17.967811,
-  "lon": 102.605263,
-  "ways": []
+  "lat": 17.967891,
+  "lon": 102.605262,
+  "ways": [
+   922891465
+  ],
+  "sx": 27.0,
+  "sy": 19.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "6",
@@ -81,9 +102,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "Lao-style glyph",
-  "lat": 17.967657,
-  "lon": 102.605408,
-  "ways": []
+  "lat": 17.967727,
+  "lon": 102.605418,
+  "ways": [
+   202778198
+  ],
+  "sx": 36.0,
+  "sy": 26.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "7",
@@ -95,9 +121,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "",
-  "lat": 17.96763,
-  "lon": 102.605523,
-  "ways": []
+  "lat": 17.967703,
+  "lon": 102.60554,
+  "ways": [
+   906928884
+  ],
+  "sx": 43.0,
+  "sy": 27.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "8",
@@ -109,11 +140,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "",
-  "lat": 17.967582,
-  "lon": 102.605654,
+  "lat": 17.967656,
+  "lon": 102.605679,
   "ways": [
-   "906928885"
-  ]
+   906928885
+  ],
+  "sx": 51.0,
+  "sy": 29.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "9",
@@ -125,11 +159,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "",
-  "lat": 17.967536,
-  "lon": 102.605736,
+  "lat": 17.967609,
+  "lon": 102.605766,
   "ways": [
-   "906928886"
-  ]
+   906928886
+  ],
+  "sx": 56.0,
+  "sy": 31.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "10",
@@ -141,11 +178,14 @@
   "reading": "4",
   "confidence": "high",
   "comment": "building cut by sheet edge",
-  "lat": 17.967638,
-  "lon": 102.604962,
+  "lat": 17.96768,
+  "lon": 102.60495,
   "ways": [
-   "876617463"
-  ]
+   876617463
+  ],
+  "sx": 9.0,
+  "sy": 28.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "11",
@@ -157,11 +197,14 @@
   "reading": "5",
   "confidence": "high",
   "comment": "curly 5",
-  "lat": 17.967594,
-  "lon": 102.604993,
+  "lat": 17.967633,
+  "lon": 102.604984,
   "ways": [
-   "876617462"
-  ]
+   876617463
+  ],
+  "sx": 11.0,
+  "sy": 30.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "12",
@@ -173,11 +216,14 @@
   "reading": "2",
   "confidence": "high",
   "comment": "",
-  "lat": 17.967529,
-  "lon": 102.605041,
+  "lat": 17.967562,
+  "lon": 102.605036,
   "ways": [
-   "876617466"
-  ]
+   876617454
+  ],
+  "sx": 14.0,
+  "sy": 33.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "13",
@@ -189,11 +235,14 @@
   "reading": "2",
   "confidence": "high",
   "comment": "",
-  "lat": 17.967527,
-  "lon": 102.605091,
+  "lat": 17.967562,
+  "lon": 102.605089,
   "ways": [
-   "876617454"
-  ]
+   876617454
+  ],
+  "sx": 17.0,
+  "sy": 33.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "14",
@@ -205,11 +254,14 @@
   "reading": "2",
   "confidence": "high",
   "comment": "",
-  "lat": 17.967456,
-  "lon": 102.605254,
+  "lat": 17.967491,
+  "lon": 102.605262,
   "ways": [
-   "876617453"
-  ]
+   876617453
+  ],
+  "sx": 27.0,
+  "sy": 36.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "15",
@@ -221,11 +273,14 @@
   "reading": "2",
   "confidence": "high",
   "comment": "",
-  "lat": 17.967354,
-  "lon": 102.605202,
+  "lat": 17.967374,
+  "lon": 102.60521,
   "ways": [
-   "876617452"
-  ]
+   876617452
+  ],
+  "sx": 24.0,
+  "sy": 41.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "16",
@@ -237,11 +292,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "Lao-style glyph",
-  "lat": 17.967231,
-  "lon": 102.605166,
+  "lat": 17.967233,
+  "lon": 102.605175,
   "ways": [
-   "876617451"
-  ]
+   876617451
+  ],
+  "sx": 22.0,
+  "sy": 47.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "17",
@@ -253,11 +311,14 @@
   "reading": "MIMI",
   "confidence": "high",
   "comment": "shop name; level is id 18",
-  "lat": 17.96722,
-  "lon": 102.60538,
+  "lat": 17.967233,
+  "lon": 102.605401,
   "ways": [
-   "876617459"
-  ]
+   876617459
+  ],
+  "sx": 35.0,
+  "sy": 47.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "18",
@@ -269,11 +330,14 @@
   "reading": "1",
   "confidence": "high",
   "comment": "",
-  "lat": 17.967156,
-  "lon": 102.605412,
+  "lat": 17.967162,
+  "lon": 102.605436,
   "ways": [
-   "876617459"
-  ]
+   876617459
+  ],
+  "sx": 37.0,
+  "sy": 50.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "19",
@@ -285,9 +349,12 @@
   "reading": "-",
   "confidence": "high",
   "comment": "hand-drawn arrow along street pointing E/SE; not a level",
-  "lat": 17.967081,
-  "lon": 102.605228,
-  "ways": []
+  "lat": 17.967068,
+  "lon": 102.605245,
+  "ways": [],
+  "sx": 26.0,
+  "sy": 54.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "20",
@@ -299,11 +366,14 @@
   "reading": "Adidas",
   "confidence": "high",
   "comment": "shop name; level is id 21",
-  "lat": 17.967505,
-  "lon": 102.605933,
+  "lat": 17.967586,
+  "lon": 102.605974,
   "ways": [
-   "906928880"
-  ]
+   906928880
+  ],
+  "sx": 68.0,
+  "sy": 32.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "21",
@@ -315,9 +385,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "Lao-style glyph",
-  "lat": 17.967424,
-  "lon": 102.605898,
-  "ways": []
+  "lat": 17.967491,
+  "lon": 102.605939,
+  "ways": [
+   906928880
+  ],
+  "sx": 66.0,
+  "sy": 36.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "22",
@@ -329,11 +404,14 @@
   "reading": "2",
   "confidence": "high",
   "comment": "rowhouse row 1 of 9 W to E",
-  "lat": 17.967041,
-  "lon": 102.605607,
+  "lat": 17.967045,
+  "lon": 102.605644,
   "ways": [
-   "816933125"
-  ]
+   816933125
+  ],
+  "sx": 49.0,
+  "sy": 55.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "23",
@@ -345,11 +423,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "rowhouse row 2 of 9",
-  "lat": 17.967017,
-  "lon": 102.605673,
+  "lat": 17.967021,
+  "lon": 102.605714,
   "ways": [
-   "816933124"
-  ]
+   816933124
+  ],
+  "sx": 53.0,
+  "sy": 56.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "24",
@@ -361,11 +442,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "rowhouse row 3 of 9",
-  "lat": 17.967016,
-  "lon": 102.605706,
+  "lat": 17.967021,
+  "lon": 102.605748,
   "ways": [
-   "816933124"
-  ]
+   816933123
+  ],
+  "sx": 55.0,
+  "sy": 56.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "25",
@@ -377,11 +461,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "rowhouse row 4 of 9",
-  "lat": 17.966993,
-  "lon": 102.605738,
+  "lat": 17.966998,
+  "lon": 102.605783,
   "ways": [
-   "816933122"
-  ]
+   816933121
+  ],
+  "sx": 57.0,
+  "sy": 57.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "26",
@@ -393,11 +480,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "rowhouse row 5 of 9",
-  "lat": 17.966991,
-  "lon": 102.605771,
+  "lat": 17.966998,
+  "lon": 102.605818,
   "ways": [
-   "816933122"
-  ]
+   816933121
+  ],
+  "sx": 59.0,
+  "sy": 57.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "27",
@@ -409,11 +499,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "rowhouse row 6 of 9",
-  "lat": 17.966968,
-  "lon": 102.60582,
+  "lat": 17.966974,
+  "lon": 102.60587,
   "ways": [
-   "816933121"
-  ]
+   816933120
+  ],
+  "sx": 62.0,
+  "sy": 58.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "28",
@@ -425,11 +518,14 @@
   "reading": "4",
   "confidence": "high",
   "comment": "rowhouse row 7 of 9",
-  "lat": 17.966945,
-  "lon": 102.605869,
+  "lat": 17.966951,
+  "lon": 102.605922,
   "ways": [
-   "816933120"
-  ]
+   816933119
+  ],
+  "sx": 65.0,
+  "sy": 59.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "29",
@@ -441,11 +537,14 @@
   "reading": "3",
   "confidence": "medium",
   "comment": "small glyph; alternative reading is ?",
-  "lat": 17.96692,
-  "lon": 102.605935,
+  "lat": 17.966927,
+  "lon": 102.605992,
   "ways": [
-   "816933119"
-  ]
+   816933116
+  ],
+  "sx": 69.0,
+  "sy": 60.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "30",
@@ -457,11 +556,12 @@
   "reading": "2",
   "confidence": "high",
   "comment": "rowhouse row 9 of 9",
-  "lat": 17.966897,
-  "lon": 102.605984,
-  "ways": [
-   "816933116"
-  ]
+  "lat": 17.966904,
+  "lon": 102.606044,
+  "ways": [],
+  "sx": 72.0,
+  "sy": 61.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "31",
@@ -473,11 +573,14 @@
   "reading": "8-like glyph",
   "confidence": "low",
   "comment": "EXCEPTION: same two-loop glyph family as id 5",
-  "lat": 17.967043,
-  "lon": 102.605987,
+  "lat": 17.967068,
+  "lon": 102.606044,
   "ways": [
-   "816933126"
-  ]
+   816933126
+  ],
+  "sx": 72.0,
+  "sy": 54.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "32",
@@ -489,11 +592,14 @@
   "reading": "MANGO",
   "confidence": "high",
   "comment": "shop name; levels are ids 33-35",
-  "lat": 17.966951,
-  "lon": 102.60615,
+  "lat": 17.966974,
+  "lon": 102.606217,
   "ways": [
-   "808014764"
-  ]
+   808014764
+  ],
+  "sx": 82.0,
+  "sy": 58.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "33",
@@ -505,9 +611,12 @@
   "reading": "4",
   "confidence": "high",
   "comment": "",
-  "lat": 17.96685,
-  "lon": 102.606082,
-  "ways": []
+  "lat": 17.966857,
+  "lon": 102.606148,
+  "ways": [],
+  "sx": 78.0,
+  "sy": 63.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "34",
@@ -519,9 +628,14 @@
   "reading": "4",
   "confidence": "high",
   "comment": "",
-  "lat": 17.966803,
-  "lon": 102.606196,
-  "ways": []
+  "lat": 17.96681,
+  "lon": 102.606269,
+  "ways": [
+   808014763
+  ],
+  "sx": 85.0,
+  "sy": 65.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "35",
@@ -533,9 +647,14 @@
   "reading": "4",
   "confidence": "high",
   "comment": "",
-  "lat": 17.966779,
-  "lon": 102.606262,
-  "ways": []
+  "lat": 17.966786,
+  "lon": 102.606339,
+  "ways": [
+   808014762
+  ],
+  "sx": 89.0,
+  "sy": 66.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "36",
@@ -547,11 +666,14 @@
   "reading": "3",
   "confidence": "high",
   "comment": "Lao-style glyph",
-  "lat": 17.966836,
-  "lon": 102.605536,
+  "lat": 17.96681,
+  "lon": 102.605575,
   "ways": [
-   "816933117"
-  ]
+   816933108
+  ],
+  "sx": 45.0,
+  "sy": 65.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "37",
@@ -563,11 +685,14 @@
   "reading": "6",
   "confidence": "medium",
   "comment": "tall loopy 6 (or Lao - same value)",
-  "lat": 17.966788,
-  "lon": 102.605667,
+  "lat": 17.966763,
+  "lon": 102.605714,
   "ways": [
-   "816933104"
-  ]
+   816933104
+  ],
+  "sx": 53.0,
+  "sy": 67.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "38",
@@ -579,11 +704,14 @@
   "reading": "4",
   "confidence": "high",
   "comment": "",
-  "lat": 17.966741,
-  "lon": 102.605765,
+  "lat": 17.966716,
+  "lon": 102.605818,
   "ways": [
-   "816933103"
-  ]
+   816933103
+  ],
+  "sx": 59.0,
+  "sy": 69.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "39",
@@ -595,11 +723,14 @@
   "reading": "8-like glyph",
   "confidence": "low",
   "comment": "EXCEPTION: theta-shaped variant of the same glyph",
-  "lat": 17.96668,
-  "lon": 102.60573,
+  "lat": 17.966645,
+  "lon": 102.605783,
   "ways": [
-   "816933105"
-  ]
+   816933105
+  ],
+  "sx": 57.0,
+  "sy": 72.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "40",
@@ -611,11 +742,14 @@
   "reading": "1",
   "confidence": "high",
   "comment": "",
-  "lat": 17.966579,
-  "lon": 102.605662,
+  "lat": 17.966527,
+  "lon": 102.605714,
   "ways": [
-   "816933106"
-  ]
+   816933106
+  ],
+  "sx": 53.0,
+  "sy": 77.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "41",
@@ -627,11 +761,14 @@
   "reading": "8-like glyph",
   "confidence": "low",
   "comment": "EXCEPTION: clearest figure-8 form of the glyph",
-  "lat": 17.966519,
-  "lon": 102.605611,
+  "lat": 17.966457,
+  "lon": 102.605662,
   "ways": [
-   "816933107"
-  ]
+   816933107
+  ],
+  "sx": 50.0,
+  "sy": 80.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "42",
@@ -643,11 +780,14 @@
   "reading": "5",
   "confidence": "high",
   "comment": "curly 5",
-  "lat": 17.966624,
-  "lon": 102.60601,
+  "lat": 17.966598,
+  "lon": 102.606078,
   "ways": [
-   "808014766"
-  ]
+   808014766
+  ],
+  "sx": 74.0,
+  "sy": 74.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "43",
@@ -659,11 +799,14 @@
   "reading": "2",
   "confidence": "high",
   "comment": "",
-  "lat": 17.966511,
-  "lon": 102.606189,
+  "lat": 17.96648,
+  "lon": 102.606269,
   "ways": [
-   "808014765"
-  ]
+   808014765
+  ],
+  "sx": 85.0,
+  "sy": 79.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "44",
@@ -675,11 +818,14 @@
   "reading": "4",
   "confidence": "high",
   "comment": "",
-  "lat": 17.966368,
-  "lon": 102.606119,
+  "lat": 17.966316,
+  "lon": 102.6062,
   "ways": [
-   "808014769"
-  ]
+   808014769
+  ],
+  "sx": 81.0,
+  "sy": 86.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "45",
@@ -691,11 +837,14 @@
   "reading": "4",
   "confidence": "high",
   "comment": "",
-  "lat": 17.966286,
-  "lon": 102.6061,
+  "lat": 17.966222,
+  "lon": 102.606183,
   "ways": [
-   "808014768"
-  ]
+   808014775
+  ],
+  "sx": 80.0,
+  "sy": 90.0,
+  "georef": "seam-grid-k10/9"
  },
  {
   "id": "46",
@@ -707,10 +856,13 @@
   "reading": "cursive mark",
   "confidence": "medium",
   "comment": "probably the 0 of Team 0 in the header; not survey data",
-  "lat": 17.968087,
-  "lon": 102.606411,
+  "lat": 17.968267,
+  "lon": 102.60646,
   "ways": [
-   "718048246"
-  ]
+   974061696
+  ],
+  "sx": 96.0,
+  "sy": 3.0,
+  "georef": "seam-grid-k10/9"
  }
 ]

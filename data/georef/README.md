@@ -116,3 +116,31 @@ Bank of Laos inside; B3 Hotel inside DoubleTree.
 data/match-B*.json and data/proposals-B*.json are replaced;
 match-B*.new.json / proposals-B*.new.json are superseded drafts.
 No OpenStreetMap writes were made.
+
+## A sectors moved to the seam-grid model, 2026-12-19 (organiser decision)
+
+The organiser asked to improve A as well, accepting the risk, and to
+fix everything in one consistent way. A2 was checked by eye on the
+scan (OSM outlines drawn on team0.pdf p.3): the grid outlines follow
+the printed footprints and the old fit is shifted by about one
+building along the row of ways 816933116-122.
+
+- Same grid as B (same columns; one frame row up: N0 = B N0 + 222.56 m).
+  No A-specific fitting. Level readings inside a building: A1 17/17,
+  A2 37/40, A3 28/31, A4 15/15 (stored files before: 15, 30, 21, 10).
+- `scripts/rebuild_sector.py write A1 A2 A3 A4` recomputes lat/lon/ways
+  of `data/match-A*.json` (A2: `team0-A2/`) and rebuilds
+  `proposals-A*.json`. `check` mode rebuilds from the stored ways and
+  compares with the stored files: A1, A4 and all B proposals and queue
+  items are reproduced exactly; the differences are listed in the PR.
+- Reflected values stay as proposals (OSM is the record of progress).
+  If OSM now holds a different value for a building, the row goes to
+  the queue ("OSM already records ...").
+- A building proposed from two sheets with the same value is one row
+  (A2 note 35 + A3 3:U15 on way 808014762). A different value on two
+  sheets goes to the queue (Culture Hall 39349930: A3 4 vs B3 1; the
+  B3 proposal for it is removed, as the 12-02 design intended).
+- Found, not changed: the B replacement of 12-12 dropped proposals
+  whose value OSM already held, and dropped the name/note queue items.
+  Rebuilding B with the same rules as A would add 19 proposals and
+  about 28 queue items.
