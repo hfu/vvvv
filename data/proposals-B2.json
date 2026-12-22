@@ -1,6 +1,30 @@
 {
  "proposals": [
   {
+   "way": 373889333,
+   "value": "1",
+   "conf": "high",
+   "evidence": [
+    "2:H28"
+   ],
+   "lat": 17.965281,
+   "lon": 102.605184,
+   "current": null,
+   "sector": "B2"
+  },
+  {
+   "way": 374565102,
+   "value": "5",
+   "conf": "high",
+   "evidence": [
+    "2:H1"
+   ],
+   "lat": 17.965784,
+   "lon": 102.605007,
+   "current": null,
+   "sector": "B2"
+  },
+  {
    "way": 773853828,
    "value": "2",
    "conf": "high",
@@ -27,6 +51,90 @@
    "sector": "B2"
   },
   {
+   "way": 775079525,
+   "value": "1",
+   "conf": "medium",
+   "evidence": [
+    "2:H37"
+   ],
+   "lat": 17.96495,
+   "lon": 102.606139,
+   "current": null,
+   "sector": "B2"
+  },
+  {
+   "way": 775079531,
+   "value": "1",
+   "conf": "medium",
+   "evidence": [
+    "2:H33"
+   ],
+   "lat": 17.965067,
+   "lon": 102.605965,
+   "current": null,
+   "sector": "B2"
+  },
+  {
+   "way": 775079532,
+   "value": "1",
+   "conf": "medium",
+   "evidence": [
+    "2:H34"
+   ],
+   "lat": 17.965044,
+   "lon": 102.606018,
+   "current": null,
+   "sector": "B2"
+  },
+  {
+   "way": 775079533,
+   "value": "1",
+   "conf": "medium",
+   "evidence": [
+    "2:H35"
+   ],
+   "lat": 17.965008,
+   "lon": 102.606044,
+   "current": null,
+   "sector": "B2"
+  },
+  {
+   "way": 775079534,
+   "value": "1",
+   "conf": "medium",
+   "evidence": [
+    "2:H36"
+   ],
+   "lat": 17.964973,
+   "lon": 102.606096,
+   "current": null,
+   "sector": "B2"
+  },
+  {
+   "way": 808014770,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "2:H14"
+   ],
+   "lat": 17.966121,
+   "lon": 102.606092,
+   "current": null,
+   "sector": "B2"
+  },
+  {
+   "way": 808014772,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "2:H15"
+   ],
+   "lat": 17.966067,
+   "lon": 102.606077,
+   "current": null,
+   "sector": "B2"
+  },
+  {
    "way": 808014776,
    "value": "4",
    "conf": "high",
@@ -46,7 +154,7 @@
     "0:G16",
     "2:H13"
    ],
-   "lat": 17.965362,
+   "lat": 17.965361,
    "lon": 102.605801,
    "current": null,
    "sector": "B2"
@@ -58,8 +166,33 @@
    "evidence": [
     "2:H23"
    ],
-   "lat": 17.965623,
+   "lat": 17.965622,
    "lon": 102.605889,
+   "current": null,
+   "sector": "B2"
+  },
+  {
+   "way": 808014783,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "2:H16"
+   ],
+   "lat": 17.965989,
+   "lon": 102.606056,
+   "current": null,
+   "sector": "B2"
+  },
+  {
+   "way": 808014785,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "0:G14",
+    "2:H11"
+   ],
+   "lat": 17.965443,
+   "lon": 102.605679,
    "current": null,
    "sector": "B2"
   },
@@ -83,7 +216,7 @@
     "0:G5"
    ],
    "lat": 17.965773,
-   "lon": 102.605419,
+   "lon": 102.605418,
    "current": null,
    "sector": "B2"
   },
@@ -110,6 +243,18 @@
    "lon": 102.605358,
    "current": null,
    "sector": "B2"
+  },
+  {
+   "way": 1467271499,
+   "value": "3",
+   "conf": "high",
+   "evidence": [
+    "2:H30"
+   ],
+   "lat": 17.965265,
+   "lon": 102.606129,
+   "current": null,
+   "sector": "B2"
   }
  ],
  "queue": [
@@ -119,17 +264,15 @@
    "reading": "4 (team 0); 3 (team 0); 3 (team 2)",
    "lat": 17.965538,
    "lon": 102.605792,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B2"
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "way": 808014778,
    "id": "0:G10,2:H24",
    "reading": "2 (team 0); 4 (team 2)",
-   "lat": 17.965644,
+   "lat": 17.965643,
    "lon": 102.605809,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B2"
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "way": 808014780,
@@ -137,8 +280,7 @@
    "reading": "4 (team 0); 4 (team 2); 2 (team 2); 3 (team 2)",
    "lat": 17.965726,
    "lon": 102.605835,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B2"
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "way": 808014781,
@@ -146,8 +288,7 @@
    "reading": "1 (team 2); 3 (team 2)",
    "lat": 17.965874,
    "lon": 102.606014,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B2"
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "way": 808014782,
@@ -155,42 +296,38 @@
    "reading": "4 (team 2)",
    "lat": 17.965951,
    "lon": 102.60603,
-   "reason": "OSM already records building:levels=2; field reading is 4",
-   "sector": "B2"
+   "reason": "OSM already records building:levels=2; field reading is 4"
   },
   {
    "way": 808014786,
    "id": "0:G12,0:G13,2:H9,2:H10",
    "reading": "4 (team 0); 2 (team 0); 4 (team 2); 2 (team 2)",
-   "lat": 17.96555,
+   "lat": 17.965549,
    "lon": 102.605497,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B2"
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "way": 816936509,
    "id": "2:H2,2:H3,2:H4,2:H5,2:H6",
    "reading": "2 (team 2); 3 (team 2); 2 (team 2); 2 (team 2); 2 (team 2)",
    "lat": 17.965773,
-   "lon": 102.605124,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B2"
+   "lon": 102.605123,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "way": 816936510,
    "id": "0:G6,2:H7,2:H8",
    "reading": "2 (team 0); 4 (team 2); 2 (team 2)",
    "lat": 17.965679,
-   "lon": 102.605393,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B2"
+   "lon": 102.605392,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "id": "0:G7",
    "reading": "2",
    "lat": 17.965608,
    "lon": 102.605384,
-   "reason": "no building polygon at this position (nearest building 0.4 m away)",
+   "reason": "no building polygon at this position (nearest building way 816936510, 0.4 m away)",
    "sector": "B2"
   },
   {
@@ -198,15 +335,51 @@
    "reading": "1",
    "lat": 17.965103,
    "lon": 102.605879,
-   "reason": "no building polygon at this position (nearest building 0.1 m away)",
+   "reason": "no building polygon at this position (nearest building way 373889340, 0.1 m away)",
    "sector": "B2"
   },
   {
    "id": "2:H38",
    "reading": "1",
-   "lat": 17.964927,
+   "lat": 17.964926,
    "lon": 102.606174,
-   "reason": "no building polygon at this position (nearest building 4.0 m away)",
+   "reason": "no building polygon at this position (nearest building way 775079525, 4.1 m away)",
+   "sector": "B2"
+  },
+  {
+   "way": 808014776,
+   "id": "0:G2",
+   "reading": "W Hotel",
+   "lat": 17.966008,
+   "lon": 102.605757,
+   "reason": "name annotation on this building (not a level): name in the hotel building",
+   "sector": "B2"
+  },
+  {
+   "way": 39349930,
+   "id": "2:H26",
+   "reading": "Culture Hall",
+   "lat": 17.965975,
+   "lon": 102.606321,
+   "reason": "name annotation on this building (not a level): off-sheet landmark label with Lao text; the building itself is on sector A3",
+   "sector": "B2"
+  },
+  {
+   "way": 373889333,
+   "id": "2:H27",
+   "reading": "Mixay Temple",
+   "lat": 17.965349,
+   "lon": 102.605219,
+   "reason": "name annotation on this building (not a level): Lao name plus English; team0 wrote only Temple",
+   "sector": "B2"
+  },
+  {
+   "way": 1467271500,
+   "id": "2:H31",
+   "reading": "Under Construction / Not Sure",
+   "lat": 17.965293,
+   "lon": 102.606337,
+   "reason": "note annotation on this building (not a level): plus Lao text; east part of the same big building; team0 left it blank",
    "sector": "B2"
   }
  ]

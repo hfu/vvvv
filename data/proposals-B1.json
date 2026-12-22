@@ -7,8 +7,8 @@
    "evidence": [
     "N4"
    ],
-   "lat": 17.965613,
-   "lon": 102.603897,
+   "lat": 17.965612,
+   "lon": 102.603896,
    "current": null,
    "sector": "B1"
   },
@@ -19,8 +19,8 @@
    "evidence": [
     "N76"
    ],
-   "lat": 17.964314,
-   "lon": 102.603677,
+   "lat": 17.964312,
+   "lon": 102.603676,
    "current": null,
    "sector": "B1"
   },
@@ -31,7 +31,7 @@
    "evidence": [
     "N28"
    ],
-   "lat": 17.96457,
+   "lat": 17.964568,
    "lon": 102.603744,
    "current": null,
    "sector": "B1"
@@ -43,7 +43,7 @@
    "evidence": [
     "N30"
    ],
-   "lat": 17.964967,
+   "lat": 17.964966,
    "lon": 102.604067,
    "current": null,
    "sector": "B1"
@@ -55,7 +55,7 @@
    "evidence": [
     "N24"
    ],
-   "lat": 17.964767,
+   "lat": 17.964766,
    "lon": 102.603796,
    "current": null,
    "sector": "B1"
@@ -67,7 +67,7 @@
    "evidence": [
     "N21"
    ],
-   "lat": 17.965082,
+   "lat": 17.965081,
    "lon": 102.603756,
    "current": null,
    "sector": "B1"
@@ -80,7 +80,7 @@
     "N2"
    ],
    "lat": 17.965934,
-   "lon": 102.6036,
+   "lon": 102.603599,
    "current": null,
    "sector": "B1"
   },
@@ -91,7 +91,7 @@
    "evidence": [
     "N47"
    ],
-   "lat": 17.96488,
+   "lat": 17.964879,
    "lon": 102.604388,
    "current": null,
    "sector": "B1"
@@ -104,7 +104,7 @@
     "N16"
    ],
    "lat": 17.965603,
-   "lon": 102.604722,
+   "lon": 102.604721,
    "current": null,
    "sector": "B1"
   },
@@ -121,14 +121,26 @@
    "sector": "B1"
   },
   {
+   "way": 374565098,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "N29"
+   ],
+   "lat": 17.96518,
+   "lon": 102.604259,
+   "current": null,
+   "sector": "B1"
+  },
+  {
    "way": 374565099,
    "value": "3",
    "conf": "high",
    "evidence": [
     "N18"
    ],
-   "lat": 17.965343,
-   "lon": 102.60368,
+   "lat": 17.965342,
+   "lon": 102.603679,
    "current": null,
    "sector": "B1"
   },
@@ -139,20 +151,8 @@
    "evidence": [
     "N19"
    ],
-   "lat": 17.965284,
+   "lat": 17.965283,
    "lon": 102.603881,
-   "current": null,
-   "sector": "B1"
-  },
-  {
-   "way": 816933109,
-   "value": "1",
-   "conf": "high",
-   "evidence": [
-    "N13"
-   ],
-   "lat": 17.965862,
-   "lon": 102.604774,
    "current": null,
    "sector": "B1"
   },
@@ -176,7 +176,7 @@
     "N8"
    ],
    "lat": 17.966007,
-   "lon": 102.604512,
+   "lon": 102.604511,
    "current": null,
    "sector": "B1"
   },
@@ -188,7 +188,7 @@
     "N7"
    ],
    "lat": 17.966045,
-   "lon": 102.604437,
+   "lon": 102.604436,
    "current": null,
    "sector": "B1"
   },
@@ -199,8 +199,20 @@
    "evidence": [
     "N6"
    ],
-   "lat": 17.966075,
+   "lat": 17.966076,
    "lon": 102.604388,
+   "current": null,
+   "sector": "B1"
+  },
+  {
+   "way": 816936521,
+   "value": "1",
+   "conf": "high",
+   "evidence": [
+    "N13"
+   ],
+   "lat": 17.965862,
+   "lon": 102.604773,
    "current": null,
    "sector": "B1"
   },
@@ -225,7 +237,7 @@
     "N10"
    ],
    "lat": 17.965944,
-   "lon": 102.604628,
+   "lon": 102.604627,
    "current": null,
    "sector": "B1"
   },
@@ -236,7 +248,7 @@
    "evidence": [
     "N44"
    ],
-   "lat": 17.965204,
+   "lat": 17.965203,
    "lon": 102.604852,
    "current": null,
    "sector": "B1"
@@ -248,8 +260,8 @@
    "evidence": [
     "N46"
    ],
-   "lat": 17.964978,
-   "lon": 102.604774,
+   "lat": 17.964977,
+   "lon": 102.604773,
    "current": null,
    "sector": "B1"
   },
@@ -260,7 +272,7 @@
    "evidence": [
     "N51"
    ],
-   "lat": 17.96488,
+   "lat": 17.964879,
    "lon": 102.604704,
    "current": null,
    "sector": "B1"
@@ -272,7 +284,7 @@
    "evidence": [
     "N55"
    ],
-   "lat": 17.964593,
+   "lat": 17.964592,
    "lon": 102.604555,
    "current": null,
    "sector": "B1"
@@ -284,7 +296,7 @@
    "evidence": [
     "N60"
    ],
-   "lat": 17.964314,
+   "lat": 17.964312,
    "lon": 102.604574,
    "current": null,
    "sector": "B1"
@@ -296,7 +308,7 @@
    "evidence": [
     "N74"
    ],
-   "lat": 17.96417,
+   "lat": 17.964169,
    "lon": 102.604753,
    "current": null,
    "sector": "B1"
@@ -308,7 +320,7 @@
    "evidence": [
     "N75"
    ],
-   "lat": 17.964074,
+   "lat": 17.964072,
    "lon": 102.604711,
    "current": null,
    "sector": "B1"
@@ -320,8 +332,8 @@
    "evidence": [
     "N73"
    ],
-   "lat": 17.96425,
-   "lon": 102.604774,
+   "lat": 17.964249,
+   "lon": 102.604773,
    "current": null,
    "sector": "B1"
   },
@@ -332,7 +344,7 @@
    "evidence": [
     "N57"
    ],
-   "lat": 17.96457,
+   "lat": 17.964568,
    "lon": 102.604737,
    "current": null,
    "sector": "B1"
@@ -344,7 +356,7 @@
    "evidence": [
     "N52"
    ],
-   "lat": 17.964779,
+   "lat": 17.964778,
    "lon": 102.604664,
    "current": null,
    "sector": "B1"
@@ -356,8 +368,8 @@
    "evidence": [
     "N35"
    ],
-   "lat": 17.96449,
-   "lon": 102.603944,
+   "lat": 17.964488,
+   "lon": 102.603943,
    "current": null,
    "sector": "B1"
   },
@@ -368,7 +380,7 @@
    "evidence": [
     "N80"
    ],
-   "lat": 17.964431,
+   "lat": 17.96443,
    "lon": 102.604105,
    "current": null,
    "sector": "B1"
@@ -380,8 +392,8 @@
    "evidence": [
     "N81"
    ],
-   "lat": 17.964396,
-   "lon": 102.604239,
+   "lat": 17.964394,
+   "lon": 102.604238,
    "current": null,
    "sector": "B1"
   },
@@ -392,8 +404,8 @@
    "evidence": [
     "N36"
    ],
-   "lat": 17.964628,
-   "lon": 102.604043,
+   "lat": 17.964627,
+   "lon": 102.604042,
    "current": null,
    "sector": "B1"
   },
@@ -404,7 +416,7 @@
    "evidence": [
     "N17"
    ],
-   "lat": 17.965479,
+   "lat": 17.965478,
    "lon": 102.60468,
    "current": null,
    "sector": "B1"
@@ -416,8 +428,8 @@
    "evidence": [
     "N38"
    ],
-   "lat": 17.965333,
-   "lon": 102.604597,
+   "lat": 17.965332,
+   "lon": 102.604596,
    "current": null,
    "sector": "B1"
   },
@@ -428,8 +440,8 @@
    "evidence": [
     "N41"
    ],
-   "lat": 17.965082,
-   "lon": 102.604503,
+   "lat": 17.965081,
+   "lon": 102.604502,
    "current": null,
    "sector": "B1"
   },
@@ -440,7 +452,7 @@
    "evidence": [
     "N33"
    ],
-   "lat": 17.964708,
+   "lat": 17.964707,
    "lon": 102.604211,
    "current": null,
    "sector": "B1"
@@ -452,8 +464,8 @@
    "evidence": [
     "N48"
    ],
-   "lat": 17.964814,
-   "lon": 102.604472,
+   "lat": 17.964813,
+   "lon": 102.604471,
    "current": null,
    "sector": "B1"
   },
@@ -464,8 +476,8 @@
    "evidence": [
     "N31"
    ],
-   "lat": 17.964908,
-   "lon": 102.604229,
+   "lat": 17.964907,
+   "lon": 102.604228,
    "current": null,
    "sector": "B1"
   },
@@ -476,8 +488,8 @@
    "evidence": [
     "N32"
    ],
-   "lat": 17.964755,
-   "lon": 102.604043,
+   "lat": 17.964754,
+   "lon": 102.604042,
    "current": null,
    "sector": "B1"
   },
@@ -488,7 +500,7 @@
    "evidence": [
     "N50"
    ],
-   "lat": 17.964581,
+   "lat": 17.96458,
    "lon": 102.604256,
    "current": null,
    "sector": "B1"
@@ -500,8 +512,8 @@
    "evidence": [
     "N43"
    ],
-   "lat": 17.965192,
-   "lon": 102.604437,
+   "lat": 17.965191,
+   "lon": 102.604436,
    "current": null,
    "sector": "B1"
   },
@@ -513,7 +525,7 @@
     "N15"
    ],
    "lat": 17.965469,
-   "lon": 102.604503,
+   "lon": 102.604502,
    "current": null,
    "sector": "B1"
   },
@@ -525,7 +537,7 @@
     "N1"
    ],
    "lat": 17.965972,
-   "lon": 102.60347,
+   "lon": 102.603469,
    "current": null,
    "sector": "B1"
   },
@@ -536,8 +548,8 @@
    "evidence": [
     "N77"
    ],
-   "lat": 17.964199,
-   "lon": 102.603604,
+   "lat": 17.964197,
+   "lon": 102.603603,
    "current": null,
    "sector": "B1"
   },
@@ -548,7 +560,7 @@
    "evidence": [
     "N26"
    ],
-   "lat": 17.964767,
+   "lat": 17.964766,
    "lon": 102.603499,
    "current": null,
    "sector": "B1"
@@ -560,8 +572,8 @@
    "evidence": [
     "N25"
    ],
-   "lat": 17.964953,
-   "lon": 102.603531,
+   "lat": 17.964952,
+   "lon": 102.60353,
    "current": null,
    "sector": "B1"
   },
@@ -573,7 +585,7 @@
     "N20"
    ],
    "lat": 17.96518,
-   "lon": 102.603574,
+   "lon": 102.603573,
    "current": null,
    "sector": "B1"
   }
@@ -583,192 +595,202 @@
    "way": 373889351,
    "id": "N68,N69",
    "reading": "2 (team 1); 1 (team 1)",
-   "lat": 17.964297,
-   "lon": 102.603892,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B1"
+   "lat": 17.964296,
+   "lon": 102.603891,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "way": 875747379,
    "id": "N62",
    "reading": "6? (team 1)",
-   "lat": 17.964311,
+   "lat": 17.96431,
    "lon": 102.60443,
-   "reason": "unreadable / non-numeric level reading on this building",
-   "sector": "B1"
+   "reason": "unreadable / non-numeric level reading on this building"
   },
   {
    "way": 875747380,
    "id": "N64",
    "reading": "unsure (team 1)",
-   "lat": 17.964187,
-   "lon": 102.604394,
-   "reason": "unreadable / non-numeric level reading on this building",
-   "sector": "B1"
+   "lat": 17.964185,
+   "lon": 102.604393,
+   "reason": "unreadable / non-numeric level reading on this building"
   },
   {
    "way": 875747381,
    "id": "N61,N63",
    "reading": "2 (team 1); 9? (team 1)",
-   "lat": 17.964238,
-   "lon": 102.604536,
-   "reason": "unreadable / non-numeric level reading on this building",
-   "sector": "B1"
+   "lat": 17.964237,
+   "lon": 102.604535,
+   "reason": "unreadable / non-numeric level reading on this building"
   },
   {
    "way": 875747401,
    "id": "N53,N54",
    "reading": "3 (team 1); 4 (team 1)",
-   "lat": 17.964652,
+   "lat": 17.964651,
    "lon": 102.604584,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B1"
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "way": 875750322,
    "id": "N66",
    "reading": "9? (team 1)",
-   "lat": 17.964121,
-   "lon": 102.60409,
-   "reason": "unreadable / non-numeric level reading on this building",
-   "sector": "B1"
+   "lat": 17.964119,
+   "lon": 102.604089,
+   "reason": "unreadable / non-numeric level reading on this building"
   },
   {
    "way": 875750324,
    "id": "N65",
    "reading": "10 (team 1)",
-   "lat": 17.964274,
-   "lon": 102.604142,
-   "reason": "reading of 10 exceeds the local 7-floor prior; exception, editor to verify",
-   "sector": "B1"
+   "lat": 17.964272,
+   "lon": 102.604141,
+   "reason": "reading of 10 exceeds the local 7-floor prior; exception, editor to verify"
   },
   {
    "way": 875750337,
    "id": "N39,N40",
    "reading": "3 (team 1); 2 (team 1)",
-   "lat": 17.965251,
+   "lat": 17.96525,
    "lon": 102.604574,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B1"
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "id": "N22",
    "reading": "2",
-   "lat": 17.965018,
-   "lon": 102.603916,
-   "reason": "no building polygon at this position",
+   "lat": 17.965017,
+   "lon": 102.603915,
+   "reason": "no building polygon at this position (nearest building way 373889352, 9.5 m away)",
    "sector": "B1"
   },
   {
    "id": "N23",
    "reading": "1",
-   "lat": 17.964908,
-   "lon": 102.603887,
-   "reason": "no building polygon at this position (nearest building 1.1 m away)",
+   "lat": 17.964907,
+   "lon": 102.603886,
+   "reason": "no building polygon at this position (nearest building way 373889353, 1.0 m away)",
    "sector": "B1"
   },
   {
    "id": "N27",
    "reading": "2",
-   "lat": 17.964638,
-   "lon": 102.603555,
-   "reason": "no building polygon at this position (nearest building 3.9 m away)",
+   "lat": 17.964636,
+   "lon": 102.603554,
+   "reason": "no building polygon at this position (nearest building way 373889346, 4.1 m away)",
    "sector": "B1"
   },
   {
    "id": "N34",
    "reading": "2",
-   "lat": 17.964638,
-   "lon": 102.60396,
-   "reason": "no building polygon at this position (nearest building 4.7 m away)",
+   "lat": 17.964636,
+   "lon": 102.603959,
+   "reason": "no building polygon at this position (nearest building way 875750331, 4.7 m away)",
    "sector": "B1"
   },
   {
    "id": "N37",
    "reading": "unsure",
-   "lat": 17.964455,
+   "lat": 17.964453,
    "lon": 102.604291,
-   "reason": "no building polygon at this position (nearest building 0.5 m away)",
+   "reason": "no building polygon at this position (nearest building way 875750330, 0.3 m away)",
    "sector": "B1"
   },
   {
    "id": "N42",
    "reading": "2",
-   "lat": 17.964967,
-   "lon": 102.604477,
-   "reason": "no building polygon at this position (nearest building 3.6 m away)",
+   "lat": 17.964966,
+   "lon": 102.604476,
+   "reason": "no building polygon at this position (nearest building way 875750341, 3.5 m away)",
    "sector": "B1"
   },
   {
    "id": "N45",
    "reading": "4",
-   "lat": 17.965058,
+   "lat": 17.965057,
    "lon": 102.604763,
-   "reason": "no building polygon at this position (nearest building 1.2 m away)",
+   "reason": "no building polygon at this position (nearest building way 875743503, 1.4 m away)",
    "sector": "B1"
   },
   {
    "id": "N49",
    "reading": "5",
-   "lat": 17.964652,
-   "lon": 102.604451,
-   "reason": "no building polygon at this position (nearest building 1.9 m away)",
+   "lat": 17.964651,
+   "lon": 102.60445,
+   "reason": "no building polygon at this position (nearest building way 875750339, 1.9 m away)",
    "sector": "B1"
   },
   {
    "id": "N58",
    "reading": "2",
-   "lat": 17.964513,
-   "lon": 102.604722,
-   "reason": "no building polygon at this position (nearest building 5.8 m away)",
+   "lat": 17.964512,
+   "lon": 102.604721,
+   "reason": "no building polygon at this position (nearest building way 875747402, 5.9 m away)",
    "sector": "B1"
   },
   {
    "id": "N59",
    "reading": "5",
-   "lat": 17.964443,
+   "lat": 17.964441,
    "lon": 102.604541,
-   "reason": "no building polygon at this position (nearest building 3.2 m away)",
+   "reason": "no building polygon at this position (nearest building way 875743511, 3.4 m away)",
    "sector": "B1"
   },
   {
    "id": "N67",
    "reading": "2",
-   "lat": 17.964086,
+   "lat": 17.964084,
    "lon": 102.603836,
-   "reason": "no building polygon at this position (nearest building 3.0 m away)",
+   "reason": "no building polygon at this position (nearest building way 875750315, 3.2 m away)",
    "sector": "B1"
   },
   {
    "id": "N71",
    "reading": "2",
-   "lat": 17.964455,
+   "lat": 17.964453,
    "lon": 102.604789,
-   "reason": "no building polygon at this position (nearest building 3.8 m away)",
+   "reason": "no building polygon at this position (nearest building way 875743494, 3.7 m away)",
    "sector": "B1"
   },
   {
    "id": "N72",
    "reading": "2",
-   "lat": 17.964344,
+   "lat": 17.964343,
    "lon": 102.604784,
-   "reason": "no building polygon at this position (nearest building 0.1 m away)",
+   "reason": "no building polygon at this position (nearest building way 875747398, 0.1 m away)",
    "sector": "B1"
   },
   {
    "id": "N78",
    "reading": "2",
-   "lat": 17.964121,
-   "lon": 102.603635,
-   "reason": "no building polygon at this position (nearest building 0.1 m away)",
+   "lat": 17.964119,
+   "lon": 102.603634,
+   "reason": "no building polygon at this position (nearest building way 875752861, 0.1 m away)",
    "sector": "B1"
   },
   {
    "id": "N79",
    "reading": "2",
-   "lat": 17.964826,
-   "lon": 102.603847,
-   "reason": "no building polygon at this position (nearest building 0.9 m away)",
+   "lat": 17.964825,
+   "lon": 102.603846,
+   "reason": "no building polygon at this position (nearest building way 373889353, 1.0 m away)",
+   "sector": "B1"
+  },
+  {
+   "way": 876605294,
+   "id": "N3",
+   "reading": "(under construction)",
+   "lat": 17.965798,
+   "lon": 102.603952,
+   "reason": "note annotation on this building (not a level): plus Lao inside the small building and an arrow labeled Construction pointing to it",
+   "sector": "B1"
+  },
+  {
+   "way": 875743511,
+   "id": "N56",
+   "reading": "5/19 (boxed) - under Construction",
+   "lat": 17.964557,
+   "lon": 102.604516,
+   "reason": "note annotation on this building (not a level): boxed text with an under Construction note and arrow; the boxed text may be a date or a planned count - do not use as levels",
    "sector": "B1"
   }
  ]

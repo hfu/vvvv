@@ -140,7 +140,7 @@ building along the row of ways 816933116-122.
   (A2 note 35 + A3 3:U15 on way 808014762). A different value on two
   sheets goes to the queue (Culture Hall 39349930: A3 4 vs B3 1; the
   B3 proposal for it is removed, as the 12-02 design intended).
-- Found, not changed: the B replacement of 12-12 dropped proposals
-  whose value OSM already held, and dropped the name/note queue items.
-  Rebuilding B with the same rules as A would add 19 proposals and
-  about 28 queue items.
+- B rebuilt with the same rules (same day): the 12-12 B files had
+  dropped proposals whose value OSM already held (19 ways, edited
+  12-07) and the name/note queue items. Both are back. B match files
+  are unchanged. Result: 172 proposals, 162 queue items.

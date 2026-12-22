@@ -1,13 +1,25 @@
 {
  "proposals": [
   {
+   "way": 40306701,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "P11"
+   ],
+   "lat": 17.965521,
+   "lon": 102.607465,
+   "current": null,
+   "sector": "B3"
+  },
+  {
    "way": 773578410,
    "value": "1",
    "conf": "high",
    "evidence": [
     "P38"
    ],
-   "lat": 17.965286,
+   "lat": 17.965285,
    "lon": 102.607819,
    "current": null,
    "sector": "B3"
@@ -20,7 +32,7 @@
     "P4"
    ],
    "lat": 17.965826,
-   "lon": 102.607301,
+   "lon": 102.607302,
    "current": null,
    "sector": "B3"
   },
@@ -32,7 +44,7 @@
     "P3"
    ],
    "lat": 17.96593,
-   "lon": 102.607124,
+   "lon": 102.607125,
    "current": null,
    "sector": "B3"
   },
@@ -43,7 +55,7 @@
    "evidence": [
     "P12"
    ],
-   "lat": 17.965444,
+   "lat": 17.965443,
    "lon": 102.607649,
    "current": null,
    "sector": "B3"
@@ -55,7 +67,7 @@
    "evidence": [
     "P13"
    ],
-   "lat": 17.965411,
+   "lat": 17.96541,
    "lon": 102.607715,
    "current": null,
    "sector": "B3"
@@ -67,8 +79,20 @@
    "evidence": [
     "P61"
    ],
-   "lat": 17.964525,
+   "lat": 17.964524,
    "lon": 102.607522,
+   "current": null,
+   "sector": "B3"
+  },
+  {
+   "way": 773583696,
+   "value": "1",
+   "conf": "high",
+   "evidence": [
+    "P43"
+   ],
+   "lat": 17.964846,
+   "lon": 102.60759,
    "current": null,
    "sector": "B3"
   },
@@ -79,7 +103,7 @@
    "evidence": [
     "P47"
    ],
-   "lat": 17.964581,
+   "lat": 17.96458,
    "lon": 102.607423,
    "current": null,
    "sector": "B3"
@@ -91,8 +115,8 @@
    "evidence": [
     "P46"
    ],
-   "lat": 17.964626,
-   "lon": 102.607308,
+   "lat": 17.964625,
+   "lon": 102.607309,
    "current": null,
    "sector": "B3"
   },
@@ -103,7 +127,7 @@
    "evidence": [
     "P29"
    ],
-   "lat": 17.965018,
+   "lat": 17.965017,
    "lon": 102.606645,
    "current": null,
    "sector": "B3"
@@ -115,8 +139,8 @@
    "evidence": [
     "P21"
    ],
-   "lat": 17.965216,
-   "lon": 102.606624,
+   "lat": 17.965215,
+   "lon": 102.606625,
    "current": null,
    "sector": "B3"
   },
@@ -127,7 +151,7 @@
    "evidence": [
     "P28"
    ],
-   "lat": 17.965077,
+   "lat": 17.965076,
    "lon": 102.606666,
    "current": null,
    "sector": "B3"
@@ -139,8 +163,20 @@
    "evidence": [
     "P53"
    ],
-   "lat": 17.964401,
-   "lon": 102.607197,
+   "lat": 17.964399,
+   "lon": 102.607198,
+   "current": null,
+   "sector": "B3"
+  },
+  {
+   "way": 773809628,
+   "value": "2",
+   "conf": "high",
+   "evidence": [
+    "P51"
+   ],
+   "lat": 17.964448,
+   "lon": 102.607093,
    "current": null,
    "sector": "B3"
   },
@@ -151,7 +187,7 @@
    "evidence": [
     "P49"
    ],
-   "lat": 17.964537,
+   "lat": 17.964535,
    "lon": 102.606968,
    "current": null,
    "sector": "B3"
@@ -163,7 +199,7 @@
    "evidence": [
     "P48"
    ],
-   "lat": 17.964574,
+   "lat": 17.964573,
    "lon": 102.606916,
    "current": null,
    "sector": "B3"
@@ -175,8 +211,8 @@
    "evidence": [
     "P58"
    ],
-   "lat": 17.964196,
-   "lon": 102.606853,
+   "lat": 17.964194,
+   "lon": 102.606854,
    "current": null,
    "sector": "B3"
   },
@@ -187,8 +223,8 @@
    "evidence": [
     "P42"
    ],
-   "lat": 17.964915,
-   "lon": 102.607454,
+   "lat": 17.964914,
+   "lon": 102.607455,
    "current": null,
    "sector": "B3"
   },
@@ -200,7 +236,7 @@
     "P39"
    ],
    "lat": 17.96518,
-   "lon": 102.60785,
+   "lon": 102.607851,
    "current": null,
    "sector": "B3"
   }
@@ -210,19 +246,17 @@
    "way": 373889360,
    "id": "P44",
    "reading": "unsure (team 5)",
-   "lat": 17.964729,
-   "lon": 102.607657,
-   "reason": "unreadable / non-numeric level reading on this building",
-   "sector": "B3"
+   "lat": 17.964728,
+   "lon": 102.607658,
+   "reason": "unreadable / non-numeric level reading on this building"
   },
   {
    "way": 491889825,
    "id": "P9",
    "reading": "unsure (team 5)",
    "lat": 17.966071,
-   "lon": 102.607652,
-   "reason": "unreadable / non-numeric level reading on this building",
-   "sector": "B3"
+   "lon": 102.607653,
+   "reason": "unreadable / non-numeric level reading on this building"
   },
   {
    "way": 773578416,
@@ -230,35 +264,31 @@
    "reading": "unsure (team 5)",
    "lat": 17.965925,
    "lon": 102.607423,
-   "reason": "unreadable / non-numeric level reading on this building",
-   "sector": "B3"
+   "reason": "unreadable / non-numeric level reading on this building"
   },
   {
    "way": 773809626,
    "id": "P59,P60,P64",
    "reading": "3 (team 5); 3 (team 5); 2 (team 5)",
-   "lat": 17.964215,
-   "lon": 102.607197,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B3"
+   "lat": 17.964213,
+   "lon": 102.607198,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "way": 773809643,
    "id": "P54,P55",
    "reading": "2 (team 5); 4 (team 5)",
-   "lat": 17.964342,
+   "lat": 17.96434,
    "lon": 102.606937,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B3"
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "way": 773809644,
    "id": "P56,P57",
    "reading": "3 (team 5); 4 (team 5)",
-   "lat": 17.964274,
-   "lon": 102.606874,
-   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)",
-   "sector": "B3"
+   "lat": 17.964272,
+   "lon": 102.606875,
+   "reason": "conflicting level readings for one OSM building (witness conflict or printed subdivision)"
   },
   {
    "way": 1316917883,
@@ -266,33 +296,30 @@
    "reading": "unsure (team 5); 1 (team 5)",
    "lat": 17.96573,
    "lon": 102.60701,
-   "reason": "unreadable / non-numeric level reading on this building",
-   "sector": "B3"
+   "reason": "unreadable / non-numeric level reading on this building"
   },
   {
    "way": 1460006796,
    "id": "P36,P37",
    "reading": "unsure (team 5); 4 (team 5)",
-   "lat": 17.964537,
+   "lat": 17.964535,
    "lon": 102.606635,
-   "reason": "unreadable / non-numeric level reading on this building",
-   "sector": "B3"
+   "reason": "unreadable / non-numeric level reading on this building"
   },
   {
    "way": 1467624360,
    "id": "P40",
    "reading": "unsure (team 5)",
-   "lat": 17.965089,
-   "lon": 102.607683,
-   "reason": "unreadable / non-numeric level reading on this building",
-   "sector": "B3"
+   "lat": 17.965088,
+   "lon": 102.607684,
+   "reason": "unreadable / non-numeric level reading on this building"
   },
   {
    "id": "P14",
    "reading": "2",
-   "lat": 17.965425,
+   "lat": 17.965424,
    "lon": 102.606583,
-   "reason": "no building polygon at this position (nearest building 1.7 m away)",
+   "reason": "no building polygon at this position (nearest building way 773853824, 1.8 m away)",
    "sector": "B3"
   },
   {
@@ -306,39 +333,39 @@
   {
    "id": "P19",
    "reading": "unsure",
-   "lat": 17.965244,
+   "lat": 17.965243,
    "lon": 102.606531,
-   "reason": "no building polygon at this position (nearest building 6.5 m away)",
+   "reason": "no building polygon at this position (nearest building way 374198156, 6.6 m away)",
    "sector": "B3"
   },
   {
    "id": "P20",
    "reading": "1",
-   "lat": 17.965192,
+   "lat": 17.965191,
    "lon": 102.606505,
-   "reason": "no building polygon at this position (nearest building 6.6 m away)",
+   "reason": "no building polygon at this position (nearest building way 374198156, 6.7 m away)",
    "sector": "B3"
   },
   {
    "id": "P22",
    "reading": "unsure",
-   "lat": 17.965112,
+   "lat": 17.965111,
    "lon": 102.606468,
-   "reason": "no building polygon at this position (nearest building 7.1 m away)",
+   "reason": "no building polygon at this position (nearest building way 374198155, 7.1 m away)",
    "sector": "B3"
   },
   {
    "id": "P23",
    "reading": "4",
-   "lat": 17.965054,
+   "lat": 17.965053,
    "lon": 102.606447,
-   "reason": "no building polygon at this position (nearest building 6.2 m away)",
+   "reason": "no building polygon at this position (nearest building way 374198155, 6.2 m away)",
    "sector": "B3"
   },
   {
    "id": "P30",
    "reading": "2",
-   "lat": 17.964788,
+   "lat": 17.964787,
    "lon": 102.606692,
    "reason": "no building polygon at this position",
    "sector": "B3"
@@ -346,17 +373,89 @@
   {
    "id": "P31",
    "reading": "1",
-   "lat": 17.964729,
+   "lat": 17.964728,
    "lon": 102.606781,
-   "reason": "no building polygon at this position",
+   "reason": "no building polygon at this position (nearest building way 1460006796, 9.4 m away)",
    "sector": "B3"
   },
   {
    "id": "P33",
    "reading": "2",
-   "lat": 17.964708,
+   "lat": 17.964707,
    "lon": 102.606843,
    "reason": "no building polygon at this position",
+   "sector": "B3"
+  },
+  {
+   "way": 39349930,
+   "id": "P2",
+   "reading": "Lao text (unread)",
+   "lat": 17.965944,
+   "lon": 102.606611,
+   "reason": "note annotation on this building (not a level): faint Lao line in the same building",
+   "sector": "B3"
+  },
+  {
+   "way": 773853824,
+   "id": "P7",
+   "reading": "Hou (1)",
+   "lat": 17.965535,
+   "lon": 102.606567,
+   "reason": "name annotation on this building (not a level): 1 Hou written in the building; House or guest house?",
+   "sector": "B3"
+  },
+  {
+   "way": 773853827,
+   "id": "P8",
+   "reading": "Hou (1)",
+   "lat": 17.965535,
+   "lon": 102.606437,
+   "reason": "name annotation on this building (not a level): second Hou building at the west edge; heavy scribbles",
+   "sector": "B3"
+  },
+  {
+   "way": 773583711,
+   "id": "P16",
+   "reading": "Govt. office",
+   "lat": 17.965382,
+   "lon": 102.606708,
+   "reason": "name annotation on this building (not a level): plus Lao; complex east strip",
+   "sector": "B3"
+  },
+  {
+   "way": 773583714,
+   "id": "P27",
+   "reading": "3 HOU",
+   "lat": 17.96518,
+   "lon": 102.606708,
+   "reason": "name annotation on this building (not a level): annex strip east of the complex; a 3 with a HOU label",
+   "sector": "B3"
+  },
+  {
+   "way": 1460006796,
+   "id": "P35",
+   "reading": "Hotel",
+   "lat": 17.964636,
+   "lon": 102.606578,
+   "reason": "name annotation on this building (not a level): plus Lao; the big south-west building",
+   "sector": "B3"
+  },
+  {
+   "way": 773583686,
+   "id": "P45",
+   "reading": "Shop.",
+   "lat": 17.964752,
+   "lon": 102.60733,
+   "reason": "name annotation on this building (not a level): plus Lao; hand-outlined building south-centre",
+   "sector": "B3"
+  },
+  {
+   "way": 773809626,
+   "id": "P63",
+   "reading": "Services.",
+   "lat": 17.964331,
+   "lon": 102.607361,
+   "reason": "name annotation on this building (not a level): building south-east centre",
    "sector": "B3"
   }
  ]

@@ -158,13 +158,13 @@ queue) and `data/match-<sector>.json` (every annotation, transformed).
 | A1 | 3 | seam-grid model | 100% (17/17) | 13 | 4 |
 | A3 | 2 | seam-grid model | 90% (28/31) | 9 | 27 |
 | A4 | 1 | seam-grid model | 100% (15/15) | 7 | 13 |
-| B1 | 2 | seam-grid model | 81% (62/77) | 48 | 23 |
-| B2 | 5 | seam-grid model | 94% (49/52) | 9 | 11 |
-| B3 | 3 | seam-grid model | 80% (36/45) | 18 | 18 |
-| B4 | 2 | seam-grid model | 87% (55/63) | 26 | 20 |
+| B1 | 2 | seam-grid model | 81% (62/77) | 49 | 25 |
+| B2 | 5 | seam-grid model | 94% (49/52) | 21 | 15 |
+| B3 | 3 | seam-grid model | 80% (36/45) | 20 | 26 |
+| B4 | 2 | seam-grid model | 87% (55/63) | 29 | 35 |
 
 With A2's 24 (seam-grid model, 37/40 inside), the review page now holds
-**153 proposals** and 133 queue items (all 8 sectors use the grid since
+**172 proposals** and 162 queue items (all 8 sectors use the grid since
 2026-12-19). Notes on the weaker fits:
 
 - **B1** has the smallest buildings in the corpus; most of its misses
