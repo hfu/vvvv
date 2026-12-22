@@ -141,7 +141,7 @@ async function loadData() {
   }));
   for (const { s, proposals: ps, queue: qs } of parts) {
     for (const p of ps) proposals.push(Object.assign({ sector: s }, p));
-    qs.forEach((q, i) => queue.push(Object.assign({ sector: s, qid: s + ":" + i }, q)));
+    qs.forEach(q => queue.push(Object.assign({ sector: s, qid: s + ":" + (q.way || "-") + ":" + q.id }, q)));
   }
 }
 
